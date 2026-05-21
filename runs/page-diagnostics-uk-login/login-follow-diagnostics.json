@@ -1,0 +1,271 @@
+{
+  "pages": [
+    {
+      "label": "login-page-before-click",
+      "url": "https://uk.staging.epcastingportal.com/login",
+      "title": "Login | Entertainment Partners",
+      "screenshot": "ai-runs/page-diagnostics-uk-login/screenshots/login-page-before-click.png",
+      "elements": [
+        {
+          "tag": "nav",
+          "text": "FAQ Login",
+          "role": "navigation",
+          "ariaLabel": null,
+          "name": null,
+          "id": "",
+          "type": null,
+          "placeholder": null,
+          "label": "",
+          "href": null,
+          "enabled": true,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1366,
+            "height": 50
+          }
+        },
+        {
+          "tag": "a",
+          "text": "",
+          "role": null,
+          "ariaLabel": null,
+          "name": null,
+          "id": "",
+          "type": null,
+          "placeholder": null,
+          "label": "",
+          "href": "/",
+          "enabled": true,
+          "rect": {
+            "x": 98,
+            "y": 0,
+            "width": 150,
+            "height": 50
+          }
+        },
+        {
+          "tag": "a",
+          "text": "FAQ",
+          "role": null,
+          "ariaLabel": null,
+          "name": null,
+          "id": "nav-faq",
+          "type": null,
+          "placeholder": null,
+          "label": "",
+          "href": "/faq",
+          "enabled": true,
+          "rect": {
+            "x": 248,
+            "y": 0,
+            "width": 60,
+            "height": 50
+          }
+        },
+        {
+          "tag": "a",
+          "text": "Login",
+          "role": null,
+          "ariaLabel": null,
+          "name": null,
+          "id": "",
+          "type": null,
+          "placeholder": null,
+          "label": "",
+          "href": "/login",
+          "enabled": true,
+          "rect": {
+            "x": 1170,
+            "y": 0,
+            "width": 68,
+            "height": 50
+          }
+        },
+        {
+          "tag": "a",
+          "text": "Register Now",
+          "role": null,
+          "ariaLabel": null,
+          "name": null,
+          "id": "",
+          "type": null,
+          "placeholder": null,
+          "label": "",
+          "href": "https://auth-uat.ep.com/as/authorize?client_id=17004965-b0bd-40cb-83b7-78f29e8e83c0&response_type=code&scope=ep+openid&redirect_uri=https%3A%2F%2Fuk.staging.epcastingportal.com%2Foauth%2Fep%2Fcallback%3Fsite_id%3D1",
+          "enabled": true,
+          "rect": {
+            "x": 635,
+            "y": 272,
+            "width": 96,
+            "height": 19
+          }
+        },
+        {
+          "tag": "a",
+          "text": "Log In",
+          "role": null,
+          "ariaLabel": null,
+          "name": null,
+          "id": "",
+          "type": null,
+          "placeholder": null,
+          "label": "",
+          "href": "https://auth-uat.ep.com/as/authorize?client_id=17004965-b0bd-40cb-83b7-78f29e8e83c0&response_type=code&scope=ep+openid&redirect_uri=https%3A%2F%2Fuk.staging.epcastingportal.com%2Foauth%2Fep%2Fcallback%3Fsite_id%3D1",
+          "enabled": true,
+          "rect": {
+            "x": 514,
+            "y": 394,
+            "width": 59,
+            "height": 19
+          }
+        },
+        {
+          "tag": "a",
+          "text": "Reset Password",
+          "role": null,
+          "ariaLabel": null,
+          "name": null,
+          "id": "",
+          "type": null,
+          "placeholder": null,
+          "label": "",
+          "href": "https://auth-uat.ep.com/as/authorize?client_id=17004965-b0bd-40cb-83b7-78f29e8e83c0&response_type=code&scope=ep+openid&redirect_uri=https%3A%2F%2Fuk.staging.epcastingportal.com%2Foauth%2Fep%2Fcallback%3Fsite_id%3D1",
+          "enabled": true,
+          "rect": {
+            "x": 584,
+            "y": 394,
+            "width": 145,
+            "height": 19
+          }
+        },
+        {
+          "tag": "a",
+          "text": "Register Now",
+          "role": null,
+          "ariaLabel": null,
+          "name": null,
+          "id": "",
+          "type": null,
+          "placeholder": null,
+          "label": "",
+          "href": "https://auth-uat.ep.com/as/authorize?client_id=17004965-b0bd-40cb-83b7-78f29e8e83c0&response_type=code&scope=ep+openid&redirect_uri=https%3A%2F%2Fuk.staging.epcastingportal.com%2Foauth%2Fep%2Fcallback%3Fsite_id%3D1",
+          "enabled": true,
+          "rect": {
+            "x": 741,
+            "y": 394,
+            "width": 111,
+            "height": 19
+          }
+        }
+      ],
+      "errors": [],
+      "bodyText": "FAQ Login Welcome to Entertainment Partners Please login via our secure login app to access your Background Performer profile. Don't have a Background Performer profile? Register Now Log In | Reset Password | Register Now EP UK Ltd is registered in England and Wales, company no. 08667465. Registered office: 1010 Eskdale Road, Winnersh Triangle, Wokingham, United Kingdom, RG41 5TS."
+    },
+    {
+      "label": "after-log-in-click",
+      "url": "https://auth-uat.ep.com/as/authorize?client_id=17004965-b0bd-40cb-83b7-78f29e8e83c0&response_type=code&scope=ep+openid&redirect_uri=https%3A%2F%2Fuk.staging.epcastingportal.com%2Foauth%2Fep%2Fcallback%3Fsite_id%3D1",
+      "title": "Sign On",
+      "screenshot": "ai-runs/page-diagnostics-uk-login/screenshots/after-log-in-click.png",
+      "elements": [
+        {
+          "tag": "a",
+          "text": "Help",
+          "role": null,
+          "ariaLabel": null,
+          "name": null,
+          "id": "",
+          "type": null,
+          "placeholder": null,
+          "label": "",
+          "href": "https://www.ep.com/support/castingportal/",
+          "enabled": true,
+          "rect": {
+            "x": 80,
+            "y": 465,
+            "width": 55,
+            "height": 34
+          }
+        },
+        {
+          "tag": "input",
+          "text": "",
+          "role": null,
+          "ariaLabel": null,
+          "name": "email",
+          "id": "email",
+          "type": "text",
+          "placeholder": "name@company.com",
+          "label": "",
+          "href": null,
+          "enabled": true,
+          "rect": {
+            "x": 815,
+            "y": 371,
+            "width": 418,
+            "height": 48
+          }
+        },
+        {
+          "tag": "input",
+          "text": "",
+          "role": null,
+          "ariaLabel": null,
+          "name": "rememberMe",
+          "id": "rememberMe",
+          "type": "checkbox",
+          "placeholder": null,
+          "label": "Remember Me",
+          "href": null,
+          "enabled": true,
+          "rect": {
+            "x": 815,
+            "y": 434,
+            "width": 15,
+            "height": 15
+          }
+        },
+        {
+          "tag": "button",
+          "text": "Continue",
+          "role": null,
+          "ariaLabel": null,
+          "name": null,
+          "id": "btnSignon",
+          "type": "submit",
+          "placeholder": null,
+          "label": "",
+          "href": null,
+          "enabled": true,
+          "rect": {
+            "x": 815,
+            "y": 464,
+            "width": 418,
+            "height": 47
+          }
+        },
+        {
+          "tag": "a",
+          "text": "Go to sign-in support",
+          "role": null,
+          "ariaLabel": null,
+          "name": null,
+          "id": "",
+          "type": null,
+          "placeholder": null,
+          "label": "",
+          "href": "https://www.ep.com/support/login/",
+          "enabled": true,
+          "rect": {
+            "x": 815,
+            "y": 656,
+            "width": 418,
+            "height": 24
+          }
+        }
+      ],
+      "errors": [],
+      "bodyText": "Help \u00a9 2025 Entertainment Partners. All rights reserved. Welcome to the Casting Portal Sign in with your EP Account Email address Remember Me Continue Don't have a Background Performer profile? Enter your email and click Continue to create one. Need help signing in? Go to sign-in support"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "section": "Diary",
+    "targetUrl": "https://uks-qa-uk-feb5th.preprod.wegotpop.com/my/diary",
+    "finalUrl": "https://uks-qa-uk-feb5th.preprod.wegotpop.com/my/diary",
+    "title": "",
+    "status": "visited",
+    "screenshotPath": "/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/uk-artist-live-1779294969095/section-sweep/01-diary.png"
+  },
+  {
+    "section": "Payments",
+    "targetUrl": "https://uks-qa-uk-feb5th.preprod.wegotpop.com/my/payments",
+    "finalUrl": "https://uks-qa-uk-feb5th.preprod.wegotpop.com/my/payments",
+    "title": "",
+    "status": "visited",
+    "screenshotPath": "/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/uk-artist-live-1779294969095/section-sweep/02-payments.png"
+  },
+  {
+    "section": "Schedule",
+    "targetUrl": "https://uks-qa-uk-feb5th.preprod.wegotpop.com/my/schedule",
+    "finalUrl": "https://uks-qa-uk-feb5th.preprod.wegotpop.com/my/schedule",
+    "title": "",
+    "status": "visited",
+    "screenshotPath": "/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/uk-artist-live-1779294969095/section-sweep/03-schedule.png"
+  },
+  {
+    "section": "Contracts",
+    "targetUrl": "https://uks-qa-uk-feb5th.preprod.wegotpop.com/my/contracts",
+    "finalUrl": "https://uks-qa-uk-feb5th.preprod.wegotpop.com/my/contracts",
+    "title": "",
+    "status": "visited",
+    "screenshotPath": "/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/uk-artist-live-1779294969095/section-sweep/04-contracts.png"
+  },
+  {
+    "section": "Inbox",
+    "targetUrl": "https://uks-qa-uk-feb5th.preprod.wegotpop.com/messages",
+    "finalUrl": "https://uks-qa-uk-feb5th.preprod.wegotpop.com/messages",
+    "title": "",
+    "status": "visited",
+    "screenshotPath": "/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/uk-artist-live-1779294969095/section-sweep/05-inbox.png"
+  }
+]

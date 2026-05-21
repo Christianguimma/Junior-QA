@@ -1,0 +1,127 @@
+{
+  "sessionId": "uk-staging-artist-live-1779295115077",
+  "status": "stopped",
+  "stopReason": "The same page state was observed 3 times without meaningful progress.",
+  "currentUrl": "https://uk.staging.epcastingportal.com/my/profiles",
+  "memoryNotes": [
+    "Historical risk (100): accessibility — <html> element must have a lang attribute; Keyboard trap detected; Missing level 1 heading; Missing main landmark; Document should have one main landmark; Page should contain a level-one heading; All page content should be contained by landmarks; Focus disappears during keyboard navigation",
+    "Historical risk (52.5): functional — Functional risk detected during exploration; Navigation did not change URL; Action produced no observable page change; Repeated exploration loop detected; Navigation dead end detected",
+    "Historical risk (28): network-error — Blocked network request detected; Unexpected redirect detected; Repeated polling loop detected",
+    "Historical risk (22.5): console-error — Console error detected",
+    "Historical risk (9): visual — Overlapping elements detected",
+    "The same page state was observed 3 times without meaningful progress."
+  ],
+  "findingsCount": 60,
+  "generatedTestsCount": 7,
+  "sectionSweep": [
+    {
+      "section": "Diary",
+      "targetUrl": "https://uk.staging.epcastingportal.com/my/diary",
+      "finalUrl": "https://uk.staging.epcastingportal.com/my/diary",
+      "title": "My Diary | Entertainment Partners",
+      "status": "visited",
+      "screenshotPath": "/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/uk-staging-artist-live-1779295115077/section-sweep/01-diary.png"
+    },
+    {
+      "section": "Payments",
+      "targetUrl": "https://uk.staging.epcastingportal.com/my/payments",
+      "finalUrl": "https://uk.staging.epcastingportal.com/my/payments",
+      "title": "My Payments | Entertainment Partners",
+      "status": "visited",
+      "screenshotPath": "/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/uk-staging-artist-live-1779295115077/section-sweep/02-payments.png"
+    },
+    {
+      "section": "Schedule",
+      "targetUrl": "https://uk.staging.epcastingportal.com/my/schedule",
+      "finalUrl": "https://uk.staging.epcastingportal.com/my/schedule",
+      "title": "My Schedule | Entertainment Partners",
+      "status": "visited",
+      "screenshotPath": "/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/uk-staging-artist-live-1779295115077/section-sweep/03-schedule.png"
+    },
+    {
+      "section": "Contracts",
+      "targetUrl": "https://uk.staging.epcastingportal.com/my/contracts",
+      "finalUrl": "https://uk.staging.epcastingportal.com/my/contracts",
+      "title": "Contracts | Entertainment Partners",
+      "status": "visited",
+      "screenshotPath": "/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/uk-staging-artist-live-1779295115077/section-sweep/04-contracts.png"
+    },
+    {
+      "section": "Inbox",
+      "targetUrl": "https://uk.staging.epcastingportal.com/messages",
+      "finalUrl": "https://uk.staging.epcastingportal.com/messages",
+      "title": "Inbox | Entertainment Partners",
+      "status": "visited",
+      "screenshotPath": "/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/uk-staging-artist-live-1779295115077/section-sweep/05-inbox.png"
+    }
+  ],
+  "generatedTests": [
+    {
+      "id": "generated-castingportal-uk-staging-artist-live-1779295115077-1779295258612-successful-flow",
+      "title": "navigate to https://uk.staging.epcastingportal.com/my/profiles/dashboard flow regression test",
+      "filePath": "/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/uk-staging-artist-live-1779295115077/generated-tests/castingportal-uk-staging-artist-live-1779295115077-01-successful-flow.generated.spec.ts",
+      "status": "draft",
+      "flowCategory": "successful-flow",
+      "confidence": "high"
+    },
+    {
+      "id": "generated-castingportal-uk-staging-artist-live-1779295115077-1779295258612-navigation-path",
+      "title": "navigation path regression to My Profiles | Entertainment Partners",
+      "filePath": "/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/uk-staging-artist-live-1779295115077/generated-tests/castingportal-uk-staging-artist-live-1779295115077-02-navigation-path.generated.spec.ts",
+      "status": "draft",
+      "flowCategory": "navigation-path",
+      "confidence": "high"
+    },
+    {
+      "id": "generated-castingportal-uk-staging-artist-live-1779295115077-1779295258612-bug-network-failure-blocked-request-https--uk.stagin",
+      "title": "Reproduce bug: Blocked network request detected",
+      "filePath": "/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/uk-staging-artist-live-1779295115077/generated-tests/castingportal-uk-staging-artist-live-1779295115077-03-bug-network-failure-blocked-request-https--uk.stagin.generated.spec.ts",
+      "status": "draft",
+      "flowCategory": "reproduced-bug",
+      "confidence": "high"
+    },
+    {
+      "id": "generated-castingportal-uk-staging-artist-live-1779295115077-1779295258612-bug-explorer-https--uk.staging.epcastingportal.com-m",
+      "title": "Reproduce bug: Functional risk detected during exploration",
+      "filePath": "/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/uk-staging-artist-live-1779295115077/generated-tests/castingportal-uk-staging-artist-live-1779295115077-04-bug-explorer-https--uk.staging.epcastingportal.com-m.generated.spec.ts",
+      "status": "draft",
+      "flowCategory": "reproduced-bug",
+      "confidence": "high"
+    },
+    {
+      "id": "generated-castingportal-uk-staging-artist-live-1779295115077-1779295258612-bug-console-error-step-001-new-console-error-after-a",
+      "title": "Reproduce bug: New console error after action",
+      "filePath": "/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/uk-staging-artist-live-1779295115077/generated-tests/castingportal-uk-staging-artist-live-1779295115077-05-bug-console-error-step-001-new-console-error-after-a.generated.spec.ts",
+      "status": "draft",
+      "flowCategory": "reproduced-bug",
+      "confidence": "high"
+    },
+    {
+      "id": "generated-castingportal-uk-staging-artist-live-1779295115077-1779295258612-bug-network-failure-blocked-request-https--uk.stagin",
+      "title": "Reproduce bug: Blocked network request detected",
+      "filePath": "/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/uk-staging-artist-live-1779295115077/generated-tests/castingportal-uk-staging-artist-live-1779295115077-06-bug-network-failure-blocked-request-https--uk.stagin.generated.spec.ts",
+      "status": "draft",
+      "flowCategory": "reproduced-bug",
+      "confidence": "high"
+    },
+    {
+      "id": "generated-castingportal-uk-staging-artist-live-1779295115077-1779295258612-bug-network-failure-polling-loop-https--uk.staging.e",
+      "title": "Reproduce bug: Repeated polling loop detected",
+      "filePath": "/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/uk-staging-artist-live-1779295115077/generated-tests/castingportal-uk-staging-artist-live-1779295115077-07-bug-network-failure-polling-loop-https--uk.staging.e.generated.spec.ts",
+      "status": "draft",
+      "flowCategory": "reproduced-bug",
+      "confidence": "high"
+    }
+  ],
+  "activeCapabilities": {
+    "accessibility": true,
+    "network": true,
+    "visual": true,
+    "security": true,
+    "tests": true,
+    "recovery": true,
+    "learning": true,
+    "keyboard": true,
+    "multiViewport": true
+  }
+}

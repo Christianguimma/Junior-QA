@@ -1,0 +1,107 @@
+{
+  "run_id": "ai-f6a40dd0d9",
+  "goal": "Explore login workflow",
+  "started_at": "2026-05-08T16:24:23.886105Z",
+  "completed_at": "2026-05-08T16:24:31.993160Z",
+  "status": "passed",
+  "actions": [
+    {
+      "action": {
+        "action_type": "click",
+        "description": "Click Log In Log In",
+        "locators": [
+          {
+            "strategy": "text",
+            "value": "Log In",
+            "role": null,
+            "name": null,
+            "confidence": 0.9,
+            "source": "dom"
+          },
+          {
+            "strategy": "text",
+            "value": "Log In",
+            "role": null,
+            "name": null,
+            "confidence": 0.9,
+            "source": "dom"
+          },
+          {
+            "strategy": "text",
+            "value": "Log In",
+            "role": null,
+            "name": null,
+            "confidence": 0.65,
+            "source": "dom"
+          },
+          {
+            "strategy": "css",
+            "value": "a",
+            "role": null,
+            "name": null,
+            "confidence": 0.55,
+            "source": "dom"
+          }
+        ],
+        "value": null,
+        "url": null,
+        "key": null,
+        "timeout_ms": null,
+        "expected_text": null,
+        "rationale": "Heuristic control discovery ranked actionable elements above layout containers.",
+        "risk": "low"
+      },
+      "success": true,
+      "message": "Action completed",
+      "screenshot_path": null,
+      "selector_used": {
+        "strategy": "text",
+        "value": "Log In",
+        "role": null,
+        "name": null,
+        "confidence": 0.9,
+        "source": "dom"
+      },
+      "playwright_command": "locator('text:Log In').click()",
+      "elapsed_ms": 1710,
+      "metadata": {}
+    },
+    {
+      "action": {
+        "action_type": "complete",
+        "description": "Stop exploration because no safe next action is available.",
+        "locators": [],
+        "value": null,
+        "url": null,
+        "key": null,
+        "timeout_ms": null,
+        "expected_text": null,
+        "rationale": "",
+        "risk": "low"
+      },
+      "success": true,
+      "message": "Action completed",
+      "screenshot_path": null,
+      "selector_used": null,
+      "playwright_command": "agent.complete()",
+      "elapsed_ms": 0,
+      "metadata": {}
+    }
+  ],
+  "generated_test_path": "ai-generated-tests/explore-login-workflow.generated.spec.ts",
+  "screenshots": [
+    "ai-runs/ai-f6a40dd0d9/screenshots/observe-001.png",
+    "ai-runs/ai-f6a40dd0d9/screenshots/observe-002.png"
+  ],
+  "page_summaries": [
+    "Login | Entertainment Partners - https://uk.staging.epcastingportal.com/login",
+    "Sign On - https://auth-uat.ep.com/as/authorize?client_id=17004965-b0bd-40cb-83b7-78f29e8e83c0&response_type=code&scope=ep+openid&redirect_uri=https%3A%2F%2Fuk.staging.epcastingportal.com%2Foauth%2Fep%2Fcallback%3Fsite_id%3D1"
+  ],
+  "detected_anomalies": [],
+  "console_errors": [],
+  "network_errors": [],
+  "failure_analysis": null,
+  "metadata": {
+    "base_url": "https://uk.staging.epcastingportal.com/login"
+  }
+}

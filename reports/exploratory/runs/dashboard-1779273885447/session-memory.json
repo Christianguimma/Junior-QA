@@ -1,0 +1,14 @@
+{
+  "sessionId": "dashboard-1779273885447",
+  "goalId": "castingportal-dashboard-1779273885447",
+  "status": "failed",
+  "savedAt": "2026-05-20T10:47:28.084Z",
+  "stopReason": "Exploration process failed with code null",
+  "currentUrl": "https://uk.staging.epcastingportal.com",
+  "memoryNotes": [
+    "Exploration process failed with code null"
+  ],
+  "findingsCount": 0,
+  "generatedTestsCount": 0,
+  "generatedTests": []
+}

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8" />
+<title>AI Workflow Report - ai-832f62e341</title>
+<style>body{font-family:Arial,sans-serif;margin:32px;color:#202124}table{border-collapse:collapse;width:100%}th,td{border:1px solid #d9dce1;padding:8px;vertical-align:top;font-size:13px}th{background:#f4f6f8;text-align:left}code,pre{white-space:pre-wrap;word-break:break-word}</style>
+</head><body>
+<h1>AI Workflow Report</h1>
+<p><strong>Goal:</strong> login as a production accountant and inspect voucher workflow</p>
+<p><strong>Status:</strong> blocked | <strong>Run:</strong> ai-832f62e341</p>
+<p><strong>Generated test:</strong> ai-generated-tests/login-as-a-production-accountant-and-inspect-voucher-workflow.generated.spec.ts</p>
+<h2>SDET Review Summary</h2>
+<pre>{
+  &quot;environment&quot;: &quot;https://uk.staging.epcastingportal.com/login&quot;,
+  &quot;requested_role&quot;: &quot;production accountant&quot;,
+  &quot;authenticated_role&quot;: null,
+  &quot;credential_source&quot;: null,
+  &quot;credential_country&quot;: null,
+  &quot;credential_username&quot;: &quot;***&quot;,
+  &quot;started_at&quot;: &quot;2026-05-08 16:48:16.179539+00:00&quot;,
+  &quot;completed_at&quot;: &quot;2026-05-08 16:48:16.180650+00:00&quot;,
+  &quot;status&quot;: &quot;blocked&quot;,
+  &quot;workflow_coverage_summary&quot;: [],
+  &quot;failed_interactions&quot;: [],
+  &quot;explored_voucher_paths&quot;: []
+}</pre>
+<h2>Action Timeline</h2>
+<table><thead><tr><th>#</th><th>Action</th><th>Description</th><th>Status</th><th>Message</th><th>Playwright Command</th><th>Selector</th><th>Screenshot</th></tr></thead><tbody></tbody></table>
+<h2>Page Summaries</h2><pre>[]</pre>
+<h2>Detected Anomalies</h2><pre>[]</pre>
+<h2>Console Errors</h2><pre>[]</pre>
+<h2>Network Errors</h2><pre>[]</pre>
+<h2>Failure Analysis and Regression Suggestions</h2><pre>{
+  &quot;summary&quot;: &quot;Missing credentials for requested role: production accountant. Configure the role user and passKey in the existing framework credential resources.&quot;,
+  &quot;likely_causes&quot;: [
+    &quot;Workflow objective was not conclusively reached&quot;,
+    &quot;Authentication or test data prerequisite may be missing&quot;,
+    &quot;Dynamic overlay, iframe, or canvas interaction may require OmniParser fallback&quot;
+  ],
+  &quot;suggested_regression_areas&quot;: [
+    &quot;Role-based authentication setup&quot;,
+    &quot;Credential passKey configuration&quot;,
+    &quot;Environment-specific user mapping&quot;
+  ],
+  &quot;impacted_components&quot;: []
+}</pre>
+</body></html>

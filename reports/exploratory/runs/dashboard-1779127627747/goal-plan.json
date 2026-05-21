@@ -1,0 +1,51 @@
+{
+  "primaryObjective": "perform exploratory test for uk artist login and explore the web app and take screenshots of issues you find too",
+  "explorationTasks": [
+    "perform exploratory test for uk artist login and explore the web app and take screenshots of issues you find too"
+  ],
+  "focusAreas": [
+    "login",
+    "form"
+  ],
+  "avoidAreas": [
+    "checkout",
+    "payment",
+    "delete"
+  ],
+  "acceptanceCriteria": [
+    "Complete the primary objective: \"perform exploratory test for uk artist login and explore the web app and take sc…\"",
+    "Verify the \"login\" area loads without errors",
+    "Verify the \"form\" area loads without errors",
+    "All images have descriptive alt text",
+    "Form inputs have visible, associated labels",
+    "No colour contrast failures (4.5:1 minimum for text)",
+    "Screenshot captured at every step for session replay",
+    "No broken or missing images reported",
+    "No unexpected 4xx/5xx API responses",
+    "All API calls complete within 2 seconds",
+    "No CORS errors",
+    "At least one generated test per major flow",
+    "Generated tests are syntactically valid TypeScript",
+    "No reflected XSS vulnerabilities found",
+    "No open redirect vectors",
+    "No API keys or tokens exposed in page source",
+    "CSP headers present on all pages",
+    "No auth tokens stored in localStorage",
+    "All session cookies have HttpOnly and Secure flags",
+    "Storage cleared on logout",
+    "All protected routes enforce authentication",
+    "Session persists across reloads",
+    "Unprivileged users cannot access restricted routes",
+    "Logout properly invalidates the session"
+  ],
+  "activeCapabilities": [
+    "Accessibility audit (WCAG 2.1)",
+    "Visual capture & screenshot replay",
+    "Network & API monitoring",
+    "Playwright test generation",
+    "Security smoke testing",
+    "Storage & cookies audit",
+    "Auth state & session validation"
+  ],
+  "promptDirective": "# Autonomous Exploration Directive\n\n## Primary Objective\nperform exploratory test for uk artist login and explore the web app and take screenshots of issues you find too\n\n## Exploration Tasks (execute in order)\n1. perform exploratory test for uk artist login and explore the web app and take screenshots of issues you find too\n\n## Target\n- URL: https://uk.staging.epcastingportal.com\n- Persona: uk-artist\n- Cluster: uk-staging\n- Browser: chromium / desktop\n\n## Focus Areas\n- login\n- form\n\n## Forbidden Actions\n- checkout\n- payment\n- delete\n\n## Active Capabilities (7)\n1. Accessibility audit (WCAG 2.1)\n2. Visual capture & screenshot replay\n3. Network & API monitoring\n4. Playwright test generation\n5. Security smoke testing\n6. Storage & cookies audit\n7. Auth state & session validation\n\n---\n\n## Capability Instructions\n\n### Accessibility audit (WCAG 2.1)\n- On every page visited, check for WCAG 2.1 AA violations\n- Flag: missing alt text, insufficient colour contrast, unlabelled form inputs, missing ARIA roles\n- Test keyboard-only navigation: all interactive elements must be reachable via Tab\n- Report each violation as a finding with severity: Critical (A failures), High (AA), Medium (AAA)\n\n### Visual capture & screenshot replay\n- Capture a full-page screenshot after every navigation or significant interaction\n- Name each screenshot step-NN.png and save to snapshotsDir\n- Flag visible layout issues: overlapping elements, truncated text, broken images\n\n### Network & API monitoring\n- Intercept all XHR and fetch requests during exploration\n- Flag any response with status 4xx or 5xx as a finding\n- Flag any API call that takes longer than 2000ms as a performance finding\n- Report CORS errors and blocked requests\n- Check for API calls leaking sensitive data in request parameters\n\n### Playwright test generation\n- For every critical user flow covered, generate a self-contained Playwright test\n- Each test must include: navigate → assert → screenshot → cleanup\n- Tests must be runnable without manual intervention\n- Output test files to the session outputDir\n\n### Security smoke testing\n- Check for reflected XSS: inject <script>alert(1)</script> into URL parameters and search fields — do NOT submit destructive payloads\n- Check for open redirects: test ?redirect= and ?next= parameters with external URLs\n- Check for exposed sensitive data: scan page source for API keys, tokens, passwords in plain text\n- Check for IDOR patterns: increment/decrement IDs in URLs and observe response differences\n- Check Content-Security-Policy headers are present and restrictive\n- Flag any page serving mixed HTTP/HTTPS content\n- Check that error pages do not expose stack traces or system paths\n\n### Storage & cookies audit\n- Inspect localStorage and sessionStorage for sensitive data (tokens, passwords, PII)\n- List all cookies set and check security flags: HttpOnly, Secure, SameSite\n- Flag any session token stored in localStorage (should be HttpOnly cookie)\n- Check that tokens are cleared on logout\n- Report storage quota usage\n\n### Auth state & session validation\n- Verify authenticated routes redirect to login when accessed without a valid session\n- Test that the session persists correctly across page reloads\n- Attempt to access admin/restricted routes as an unprivileged persona\n- Check that the auth token is refreshed before expiry without user interruption\n- Verify that logging out invalidates the session server-side (token cannot be reused)\n\n---\n\n## Acceptance Criteria\n- [ ] Complete the primary objective: \"perform exploratory test for uk artist login and explore the web app and take sc…\"\n- [ ] Verify the \"login\" area loads without errors\n- [ ] Verify the \"form\" area loads without errors\n- [ ] All images have descriptive alt text\n- [ ] Form inputs have visible, associated labels\n- [ ] No colour contrast failures (4.5:1 minimum for text)\n- [ ] Screenshot captured at every step for session replay\n- [ ] No broken or missing images reported\n- [ ] No unexpected 4xx/5xx API responses\n- [ ] All API calls complete within 2 seconds\n- [ ] No CORS errors\n- [ ] At least one generated test per major flow\n- [ ] Generated tests are syntactically valid TypeScript\n- [ ] No reflected XSS vulnerabilities found\n- [ ] No open redirect vectors\n- [ ] No API keys or tokens exposed in page source\n- [ ] CSP headers present on all pages\n- [ ] No auth tokens stored in localStorage\n- [ ] All session cookies have HttpOnly and Secure flags\n- [ ] Storage cleared on logout\n- [ ] All protected routes enforce authentication\n- [ ] Session persists across reloads\n- [ ] Unprivileged users cannot access restricted routes\n- [ ] Logout properly invalidates the session\n\n## Step Budget\nMaximum 200 steps total. Allocate steps proportionally across active capabilities.\nWhen all acceptance criteria are met, stop and write the final report."
+}

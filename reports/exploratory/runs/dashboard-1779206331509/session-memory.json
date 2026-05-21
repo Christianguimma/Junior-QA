@@ -1,0 +1,22 @@
+{
+  "sessionId": "dashboard-1779206331509",
+  "status": "failed",
+  "stopReason": "page.evaluate: Target page, context or browser has been closed",
+  "memoryNotes": [
+    "page.evaluate: Target page, context or browser has been closed"
+  ],
+  "findingsCount": 0,
+  "generatedTestsCount": 0,
+  "generatedTests": [],
+  "activeCapabilities": {
+    "accessibility": true,
+    "network": true,
+    "visual": true,
+    "security": false,
+    "tests": true,
+    "recovery": false,
+    "learning": false,
+    "keyboard": false,
+    "multiViewport": false
+  }
+}

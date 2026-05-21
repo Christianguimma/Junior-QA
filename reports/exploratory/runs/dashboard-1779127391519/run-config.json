@@ -1,0 +1,40 @@
+{
+  "goalDescription": "Login as a uk artist and perform accessibility testing",
+  "baseUrl": "https://uk.staging.epcastingportal.com",
+  "environmentId": "uk-staging",
+  "personaId": "uk-artist",
+  "browser": "chromium",
+  "viewport": "desktop",
+  "maxSteps": 20,
+  "maxDurationMinutes": 10,
+  "forbiddenActions": [
+    "checkout",
+    "payment",
+    "delete"
+  ],
+  "visualIntelligenceEnabled": true,
+  "networkIntelligenceEnabled": true,
+  "accessibilityAuditEnabled": true,
+  "generateTests": true,
+  "securitySmokeEnabled": false,
+  "storageAuditEnabled": false,
+  "authStateValidationEnabled": false,
+  "performanceMonitoringEnabled": false,
+  "brokenLinkDetectionEnabled": false,
+  "formValidationEnabled": false,
+  "consoleErrorCaptureEnabled": false,
+  "keyboardNavigationEnabled": false,
+  "multiViewportEnabled": false,
+  "apiContractValidationEnabled": false,
+  "learningEnabled": false,
+  "recoveryEnabled": false,
+  "goal": "# Autonomous Exploration Directive\n\n## Primary Objective\nLogin as a uk artist and perform accessibility testing\n\n## Exploration Tasks (execute in order)\n1. Login as a uk artist and perform accessibility testing\n\n## Target\n- URL: https://uk.staging.epcastingportal.com\n- Persona: uk-artist\n- Cluster: uk-staging\n- Browser: chromium / desktop\n\n## Focus Areas\n- login\n- form\n\n## Forbidden Actions\n- checkout\n- payment\n- delete\n\n## Active Capabilities (4)\n1. Accessibility audit (WCAG 2.1)\n2. Visual capture & screenshot replay\n3. Network & API monitoring\n4. Playwright test generation\n\n---\n\n## Capability Instructions\n\n### Accessibility audit (WCAG 2.1)\n- On every page visited, check for WCAG 2.1 AA violations\n- Flag: missing alt text, insufficient colour contrast, unlabelled form inputs, missing ARIA roles\n- Test keyboard-only navigation: all interactive elements must be reachable via Tab\n- Report each violation as a finding with severity: Critical (A failures), High (AA), Medium (AAA)\n\n### Visual capture & screenshot replay\n- Capture a full-page screenshot after every navigation or significant interaction\n- Name each screenshot step-NN.png and save to snapshotsDir\n- Flag visible layout issues: overlapping elements, truncated text, broken images\n\n### Network & API monitoring\n- Intercept all XHR and fetch requests during exploration\n- Flag any response with status 4xx or 5xx as a finding\n- Flag any API call that takes longer than 2000ms as a performance finding\n- Report CORS errors and blocked requests\n- Check for API calls leaking sensitive data in request parameters\n\n### Playwright test generation\n- For every critical user flow covered, generate a self-contained Playwright test\n- Each test must include: navigate → assert → screenshot → cleanup\n- Tests must be runnable without manual intervention\n- Output test files to the session outputDir\n\n---\n\n## Acceptance Criteria\n- [ ] Complete the primary objective: \"Login as a uk artist and perform accessibility testing\"\n- [ ] Verify the \"login\" area loads without errors\n- [ ] Verify the \"form\" area loads without errors\n- [ ] All images have descriptive alt text\n- [ ] Form inputs have visible, associated labels\n- [ ] No colour contrast failures (4.5:1 minimum for text)\n- [ ] Screenshot captured at every step for session replay\n- [ ] No broken or missing images reported\n- [ ] No unexpected 4xx/5xx API responses\n- [ ] All API calls complete within 2 seconds\n- [ ] No CORS errors\n- [ ] At least one generated test per major flow\n- [ ] Generated tests are syntactically valid TypeScript\n\n## Step Budget\nMaximum 20 steps total. Allocate steps proportionally across active capabilities.\nWhen all acceptance criteria are met, stop and write the final report.",
+  "outputDir": "/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779127391519",
+  "sessionId": "dashboard-1779127391519",
+  "viewportSize": {
+    "width": 1440,
+    "height": 900
+  },
+  "snapshotsDir": "/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779127391519/snapshots",
+  "captureSnapshots": true
+}

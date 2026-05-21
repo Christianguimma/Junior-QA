@@ -1,0 +1,74 @@
+{
+  "sessionId": "dashboard-1779297848013",
+  "status": "stopped",
+  "stopReason": "The same page state was observed 3 times without meaningful progress.",
+  "currentUrl": "https://auth-uat.ep.com/as/authorize?client_id=17004965-b0bd-40cb-83b7-78f29e8e83c0&response_type=code&scope=ep+openid&redirect_uri=https%3A%2F%2Fuk.staging.epcastingportal.com%2Foauth%2Fep%2Fcallback%3Fsite_id%3D1%26came_from%3D%252Fmy%252Fdiary",
+  "memoryNotes": [
+    "The same page state was observed 3 times without meaningful progress."
+  ],
+  "findingsCount": 25,
+  "generatedTestsCount": 5,
+  "sectionSweep": [
+    {
+      "section": "Diary",
+      "targetUrl": "https://uk.staging.epcastingportal.com/my/diary",
+      "finalUrl": "https://auth-uat.ep.com/as/authorize?client_id=17004965-b0bd-40cb-83b7-78f29e8e83c0&response_type=code&scope=ep+openid&redirect_uri=https%3A%2F%2Fuk.staging.epcastingportal.com%2Foauth%2Fep%2Fcallback%3Fsite_id%3D1",
+      "title": "Loading https://uk.staging.epcastingportal.com/login?came_from=%2Fmy%2Fdiary",
+      "status": "error",
+      "issue": "Diary navigation failed: page.goto: Timeout 45000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://uk.staging.epcastingportal.com/my/diary\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    }
+  ],
+  "generatedTests": [
+    {
+      "id": "generated-castingportal-dashboard-1779297848013-1779298022720-bug-network-failure-performance-degradation-https--a",
+      "title": "Reproduce bug: Slow API response detected",
+      "filePath": "/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779297848013/generated-tests/castingportal-dashboard-1779297848013-01-bug-network-failure-performance-degradation-https--a.generated.spec.ts",
+      "status": "draft",
+      "flowCategory": "reproduced-bug",
+      "confidence": "high"
+    },
+    {
+      "id": "generated-castingportal-dashboard-1779297848013-1779298022720-bug-network-failure-blocked-request-https--auth-uat.",
+      "title": "Reproduce bug: Blocked network request detected",
+      "filePath": "/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779297848013/generated-tests/castingportal-dashboard-1779297848013-02-bug-network-failure-blocked-request-https--auth-uat..generated.spec.ts",
+      "status": "draft",
+      "flowCategory": "reproduced-bug",
+      "confidence": "high"
+    },
+    {
+      "id": "generated-castingportal-dashboard-1779297848013-1779298022720-bug-explorer-https--auth-uat.ep.com-as-authorize-cli",
+      "title": "Reproduce bug: Functional risk detected during exploration",
+      "filePath": "/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779297848013/generated-tests/castingportal-dashboard-1779297848013-03-bug-explorer-https--auth-uat.ep.com-as-authorize-cli.generated.spec.ts",
+      "status": "draft",
+      "flowCategory": "reproduced-bug",
+      "confidence": "high"
+    },
+    {
+      "id": "generated-castingportal-dashboard-1779297848013-1779298022720-bug-console-error-step-001-new-console-error-after-a",
+      "title": "Reproduce bug: New console error after action",
+      "filePath": "/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779297848013/generated-tests/castingportal-dashboard-1779297848013-04-bug-console-error-step-001-new-console-error-after-a.generated.spec.ts",
+      "status": "draft",
+      "flowCategory": "reproduced-bug",
+      "confidence": "high"
+    },
+    {
+      "id": "generated-castingportal-dashboard-1779297848013-1779298022720-bug-network-failure-auth-session-issue-https--auth-u",
+      "title": "Reproduce bug: Authentication or session issue detected",
+      "filePath": "/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779297848013/generated-tests/castingportal-dashboard-1779297848013-05-bug-network-failure-auth-session-issue-https--auth-u.generated.spec.ts",
+      "status": "draft",
+      "flowCategory": "reproduced-bug",
+      "confidence": "high"
+    }
+  ],
+  "activeCapabilities": {
+    "accessibility": true,
+    "network": true,
+    "visual": true,
+    "security": false,
+    "tests": true,
+    "recovery": false,
+    "learning": false,
+    "keyboard": false,
+    "multiViewport": false
+  }
+}

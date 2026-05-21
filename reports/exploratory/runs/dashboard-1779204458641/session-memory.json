@@ -1,0 +1,16 @@
+{
+  "sessionId": "dashboard-1779204458641",
+  "status": "stopped",
+  "findingsCount": 21,
+  "activeCapabilities": {
+    "accessibility": true,
+    "network": true,
+    "visual": true,
+    "security": false,
+    "tests": true,
+    "recovery": false,
+    "learning": false,
+    "keyboard": false,
+    "multiViewport": false
+  }
+}

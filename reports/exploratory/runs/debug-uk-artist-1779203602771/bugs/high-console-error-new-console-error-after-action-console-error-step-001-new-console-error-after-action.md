@@ -1,0 +1,108 @@
+# New console error after action
+
+## Overview
+
+| Field | Value |
+| --- | --- |
+| Severity | **High** |
+| Category | Console Error |
+| Reproducibility | high |
+| URL | https://auth-uat.ep.com/as/authorize?client_id=17004965-b0bd-40cb-83b7-78f29e8e83c0&response_type=code&scope=ep+openid&redirect_uri=https%3A%2F%2Fuk.staging.epcastingportal.com%2Foauth%2Fep%2Fcallback%3Fsite_id%3D1 |
+| Session ID | castingportal-debug-uk-artist-1779203602771-1779203685561 |
+| Step | #1 |
+
+## Environment & Browser
+
+| Field | Value |
+| --- | --- |
+| Environment | local |
+| Browser | chromium |
+| Viewport | [object Object] |
+| Persona | uk_artist_matthew |
+
+## Timestamps
+
+| Event | Time |
+| --- | --- |
+| Session started | 2026-05-19T15:14:45.559Z |
+| Issue discovered | 2026-05-19T15:14:47.236Z |
+
+## Summary
+
+Access to XMLHttpRequest at 'https://apps.pingone.com/signals/sdk/pong.css?body=H0kaJgZiVxYYAC0DFghGOyAMKhlhICBEFChmYS0kJ289eHMnLiENIXB3NklFYB1YUxANBjAAFghGJgghJFpGAQdLPw%3D%3D&e=2' from origin 'https://auth-uat.ep.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.
+
+## Steps To Reproduce
+
+1. Open https://auth-uat.ep.com/as/authorize?client_id=17004965-b0bd-40cb-83b7-78f29e8e83c0&response_type=code&scope=ep+openid&redirect_uri=https%3A%2F%2Fuk.staging.epcastingportal.com%2Foauth%2Fep%2Fcallback%3Fsite_id%3D1
+2. Execute click on Sign in.
+3. Compare the before and after observations.
+
+## Expected Result
+
+The visitor can reach signup, login, or paywall entry points.
+
+## Actual Result
+
+click executed by MCP client.
+
+## Video Recording
+
+- No video recording available for this session.
+  Enable **Screenshot capture** in the Command Center → Advanced Settings to record sessions.
+
+## Screenshots
+
+- [Before screenshot](/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/debug-uk-artist-1779203602771/evidence/001-standalone-https-auth-uat.ep.com-as-authorize-client-id-17004965-b0bd-40cb-83b7-78f29e8e83c.png)
+  ![Before screenshot](/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/debug-uk-artist-1779203602771/evidence/001-standalone-https-auth-uat.ep.com-as-authorize-client-id-17004965-b0bd-40cb-83b7-78f29e8e83c.png)
+- [After screenshot](/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/debug-uk-artist-1779203602771/evidence/001-standalone-https-auth-uat.ep.com-as-authorize-client-id-17004965-b0bd-40cb-83b7-78f29e8e83c.png)
+  ![After screenshot](/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/debug-uk-artist-1779203602771/evidence/001-standalone-https-auth-uat.ep.com-as-authorize-client-id-17004965-b0bd-40cb-83b7-78f29e8e83c.png)
+
+## Evidence
+
+- [Before screenshot](/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/debug-uk-artist-1779203602771/evidence/001-standalone-https-auth-uat.ep.com-as-authorize-client-id-17004965-b0bd-40cb-83b7-78f29e8e83c.png) `screenshot`
+- [After screenshot](/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/debug-uk-artist-1779203602771/evidence/001-standalone-https-auth-uat.ep.com-as-authorize-client-id-17004965-b0bd-40cb-83b7-78f29e8e83c.png) `screenshot`
+
+## Console Logs
+
+- `ERROR` Access to XMLHttpRequest at 'https://apps.pingone.com/signals/sdk/pong.css?body=H0kaJgZiVxYYAC0DFghGOyAMKhlhICBEFChmYS0kJ289eHMnLiENIXB3NklFYB1YUxANBjAAFghGJgghJFpGAQdLPw%3D%3D&e=2' from origin 'https://auth-uat.ep.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.  
+  *at https://auth-uat.ep.com/as/authorize?client_id=17004965-b0bd-40cb-83b7-78f29e8e83c0&response_type=code&scope=ep+openid&redirect_uri=https%3A%2F%2Fuk.staging.epcastingportal.com%2Foauth%2Fep%2Fcallback%3Fsite_id%3D1:0*  
+  *2026-05-19T15:14:45.759Z*
+- `WARNING` Couldn't load preload assets:  ProgressEvent  
+  *at :11*  
+  *2026-05-19T15:14:45.759Z*
+- `ERROR` Failed to load resource: net::ERR_FAILED  
+  *at https://apps.pingone.com/signals/sdk/pong.css?body=H0kaJgZiVxYYAC0DFghGOyAMKhlhICBEFChmYS0kJ289eHMnLiENIXB3NklFYB1YUxANBjAAFghGJgghJFpGAQdLPw%3D%3D&e=2:0*  
+  *2026-05-19T15:14:45.759Z*
+- `DEBUG` apiRoot=https://auth-uat.ep.com was provided  
+  *at https://assets.pingone.com/davinci/latest/davinci.js:5*  
+  *2026-05-19T15:14:47.270Z*
+- `DEBUG` Set daVinciBaseUrl=https://auth-uat.ep.com/davinci  
+  *at https://assets.pingone.com/davinci/latest/davinci.js:5*  
+  *2026-05-19T15:14:47.270Z*
+- `DEBUG` Fetching apiPath=https://auth-uat.ep.com/davinci/connections/867ed4363b2bc21c860085ad2baa817d/capabilities/customHTMLTemplate  
+  *at https://assets.pingone.com/davinci/latest/davinci.js:5*  
+  *2026-05-19T15:14:47.270Z*
+
+## Failed Network Requests
+
+- `GET` https://apps.pingone.com/signals/sdk/pong.css?body=H0kaJgZiVxYYAC0DFghGOyAMKhlhICBEFChmYS0kJ289eHMnLiENIXB3NklFYB1YUxANBjAAFghGJgghJFpGAQdLPw%3D%3D&e=2 → net::ERR_FAILED
+
+## All Network Activity (Step Context)
+
+| Method | URL | Status |
+| --- | --- | --- |
+| GET | https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500;1,600;1,700&display=swap | 200 (70ms) |
+| GET | https://apps.pingone.com/signals/sdk/pong.css?body=H0kaJgZiVxYYAC0DFghGOyAMKhlhICBEFChmYS0kJ289eHMnLiENIXB3NklFYB1YUxANBjAAFghGJgghJFpGAQdLPw%3D%3D&e=2 | net::ERR_FAILED |
+| POST | https://auth-uat.ep.com/davinci/connections/867ed4363b2bc21c860085ad2baa817d/capabilities/customHTMLTemplate | ? |
+
+## Suspected Cause
+
+https://auth-uat.ep.com/as/authorize?client_id=17004965-b0bd-40cb-83b7-78f29e8e83c0&response_type=code&scope=ep+openid&redirect_uri=https%3A%2F%2Fuk.staging.epcastingportal.com%2Foauth%2Fep%2Fcallback%3Fsite_id%3D1:0
+
+
+
+
+
+## Generated Playwright Tests
+
+- None recorded.

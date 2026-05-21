@@ -1,0 +1,2429 @@
+{
+  "version": 1,
+  "lastUpdatedAt": "2026-05-20T16:41:31.225Z",
+  "stableFlows": [
+    {
+      "flowKey": "/my/profiles::navigate::profiles",
+      "summary": "navigate on Profiles",
+      "route": "/my/profiles",
+      "sessionIds": [
+        "castingportal-dashboard-1779280586591-1779280715453",
+        "castingportal-dashboard-1779280593937-1779280748159",
+        "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+      ],
+      "lastSeenAt": "2026-05-20T16:41:31.215Z",
+      "successCount": 3
+    },
+    {
+      "flowKey": "/my/profiles::navigate::dashboard",
+      "summary": "navigate on Dashboard",
+      "route": "/my/profiles",
+      "sessionIds": [
+        "castingportal-dashboard-1779280586591-1779280715453",
+        "castingportal-dashboard-1779280593937-1779280748159",
+        "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+      ],
+      "lastSeenAt": "2026-05-20T16:41:31.217Z",
+      "successCount": 3
+    },
+    {
+      "flowKey": "/my/profiles::navigate::https uk staging epcastingportal com my profiles",
+      "summary": "navigate on https://uk.staging.epcastingportal.com/my/profiles#",
+      "route": "/my/profiles",
+      "sessionIds": [
+        "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+      ],
+      "lastSeenAt": "2026-05-20T16:41:31.217Z",
+      "successCount": 1
+    }
+  ],
+  "flakyFlows": [],
+  "recurringBugs": [
+    {
+      "fingerprint": "accessibility::missing accessible name::/my/application_hub",
+      "title": "Missing accessible name",
+      "type": "accessibility",
+      "severity": "medium",
+      "occurrences": 2,
+      "firstSeenAt": "2026-05-20T12:38:38.200Z",
+      "lastSeenAt": "2026-05-20T12:39:11.007Z",
+      "routes": [
+        "/my/application_hub"
+      ],
+      "sessionIds": [
+        "castingportal-dashboard-1779280586591-1779280715453",
+        "castingportal-dashboard-1779280593937-1779280748159"
+      ]
+    },
+    {
+      "fingerprint": "accessibility::link without useful text::/my/application_hub",
+      "title": "Link without useful text",
+      "type": "accessibility",
+      "severity": "medium",
+      "occurrences": 2,
+      "firstSeenAt": "2026-05-20T12:38:38.200Z",
+      "lastSeenAt": "2026-05-20T12:39:11.007Z",
+      "routes": [
+        "/my/application_hub"
+      ],
+      "sessionIds": [
+        "castingportal-dashboard-1779280586591-1779280715453",
+        "castingportal-dashboard-1779280593937-1779280748159"
+      ]
+    },
+    {
+      "fingerprint": "accessibility::missing main landmark::/my/application_hub",
+      "title": "Missing main landmark",
+      "type": "accessibility",
+      "severity": "medium",
+      "occurrences": 2,
+      "firstSeenAt": "2026-05-20T12:38:38.200Z",
+      "lastSeenAt": "2026-05-20T12:39:11.007Z",
+      "routes": [
+        "/my/application_hub"
+      ],
+      "sessionIds": [
+        "castingportal-dashboard-1779280586591-1779280715453",
+        "castingportal-dashboard-1779280593937-1779280748159"
+      ]
+    },
+    {
+      "fingerprint": "accessibility::possible low contrast text::/my/application_hub",
+      "title": "Possible low contrast text",
+      "type": "accessibility",
+      "severity": "medium",
+      "occurrences": 2,
+      "firstSeenAt": "2026-05-20T12:38:38.200Z",
+      "lastSeenAt": "2026-05-20T12:39:11.007Z",
+      "routes": [
+        "/my/application_hub"
+      ],
+      "sessionIds": [
+        "castingportal-dashboard-1779280586591-1779280715453",
+        "castingportal-dashboard-1779280593937-1779280748159"
+      ]
+    },
+    {
+      "fingerprint": "accessibility::document should have one main landmark::/my/application_hub",
+      "title": "Document should have one main landmark",
+      "type": "accessibility",
+      "severity": "medium",
+      "occurrences": 2,
+      "firstSeenAt": "2026-05-20T12:38:38.200Z",
+      "lastSeenAt": "2026-05-20T12:39:11.007Z",
+      "routes": [
+        "/my/application_hub"
+      ],
+      "sessionIds": [
+        "castingportal-dashboard-1779280586591-1779280715453",
+        "castingportal-dashboard-1779280593937-1779280748159"
+      ]
+    },
+    {
+      "fingerprint": "accessibility::all page content should be contained by landmarks::/my/application_hub",
+      "title": "All page content should be contained by landmarks",
+      "type": "accessibility",
+      "severity": "medium",
+      "occurrences": 2,
+      "firstSeenAt": "2026-05-20T12:38:38.200Z",
+      "lastSeenAt": "2026-05-20T12:39:11.007Z",
+      "routes": [
+        "/my/application_hub"
+      ],
+      "sessionIds": [
+        "castingportal-dashboard-1779280586591-1779280715453",
+        "castingportal-dashboard-1779280593937-1779280748159"
+      ]
+    },
+    {
+      "fingerprint": "visual-anomaly::overlapping elements detected::/my/application_hub",
+      "title": "Overlapping elements detected",
+      "type": "visual-anomaly",
+      "severity": "low",
+      "occurrences": 2,
+      "firstSeenAt": "2026-05-20T12:38:38.200Z",
+      "lastSeenAt": "2026-05-20T12:39:11.007Z",
+      "routes": [
+        "/my/application_hub"
+      ],
+      "sessionIds": [
+        "castingportal-dashboard-1779280586591-1779280715453",
+        "castingportal-dashboard-1779280593937-1779280748159"
+      ]
+    },
+    {
+      "fingerprint": "accessibility::missing accessible name::/my/profiles",
+      "title": "Missing accessible name",
+      "type": "accessibility",
+      "severity": "medium",
+      "occurrences": 4,
+      "firstSeenAt": "2026-05-20T12:38:38.200Z",
+      "lastSeenAt": "2026-05-20T16:41:31.223Z",
+      "routes": [
+        "/my/profiles"
+      ],
+      "sessionIds": [
+        "castingportal-dashboard-1779280586591-1779280715453",
+        "castingportal-dashboard-1779280593937-1779280748159",
+        "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+      ]
+    },
+    {
+      "fingerprint": "accessibility::link without useful text::/my/profiles",
+      "title": "Link without useful text",
+      "type": "accessibility",
+      "severity": "medium",
+      "occurrences": 4,
+      "firstSeenAt": "2026-05-20T12:38:38.200Z",
+      "lastSeenAt": "2026-05-20T16:41:31.223Z",
+      "routes": [
+        "/my/profiles"
+      ],
+      "sessionIds": [
+        "castingportal-dashboard-1779280586591-1779280715453",
+        "castingportal-dashboard-1779280593937-1779280748159",
+        "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+      ]
+    },
+    {
+      "fingerprint": "accessibility::missing main landmark::/my/profiles",
+      "title": "Missing main landmark",
+      "type": "accessibility",
+      "severity": "medium",
+      "occurrences": 4,
+      "firstSeenAt": "2026-05-20T12:38:38.200Z",
+      "lastSeenAt": "2026-05-20T16:41:31.223Z",
+      "routes": [
+        "/my/profiles"
+      ],
+      "sessionIds": [
+        "castingportal-dashboard-1779280586591-1779280715453",
+        "castingportal-dashboard-1779280593937-1779280748159",
+        "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+      ]
+    },
+    {
+      "fingerprint": "accessibility::possible low contrast text::/my/profiles",
+      "title": "Possible low contrast text",
+      "type": "accessibility",
+      "severity": "medium",
+      "occurrences": 4,
+      "firstSeenAt": "2026-05-20T12:38:38.200Z",
+      "lastSeenAt": "2026-05-20T16:41:31.223Z",
+      "routes": [
+        "/my/profiles"
+      ],
+      "sessionIds": [
+        "castingportal-dashboard-1779280586591-1779280715453",
+        "castingportal-dashboard-1779280593937-1779280748159",
+        "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+      ]
+    },
+    {
+      "fingerprint": "accessibility::elements must meet minimum color contrast ratio thresholds::/my/profiles",
+      "title": "Elements must meet minimum color contrast ratio thresholds",
+      "type": "accessibility",
+      "severity": "high",
+      "occurrences": 6,
+      "firstSeenAt": "2026-05-20T12:38:38.200Z",
+      "lastSeenAt": "2026-05-20T16:41:31.223Z",
+      "routes": [
+        "/my/profiles"
+      ],
+      "sessionIds": [
+        "castingportal-dashboard-1779280586591-1779280715453",
+        "castingportal-dashboard-1779280593937-1779280748159",
+        "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+      ]
+    },
+    {
+      "fingerprint": "accessibility::document should have one main landmark::/my/profiles",
+      "title": "Document should have one main landmark",
+      "type": "accessibility",
+      "severity": "medium",
+      "occurrences": 4,
+      "firstSeenAt": "2026-05-20T12:38:38.200Z",
+      "lastSeenAt": "2026-05-20T16:41:31.223Z",
+      "routes": [
+        "/my/profiles"
+      ],
+      "sessionIds": [
+        "castingportal-dashboard-1779280586591-1779280715453",
+        "castingportal-dashboard-1779280593937-1779280748159",
+        "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+      ]
+    },
+    {
+      "fingerprint": "accessibility::ul and ol must only directly contain li script or template elements::/my/profiles",
+      "title": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+      "type": "accessibility",
+      "severity": "high",
+      "occurrences": 4,
+      "firstSeenAt": "2026-05-20T12:38:38.200Z",
+      "lastSeenAt": "2026-05-20T16:41:31.223Z",
+      "routes": [
+        "/my/profiles"
+      ],
+      "sessionIds": [
+        "castingportal-dashboard-1779280586591-1779280715453",
+        "castingportal-dashboard-1779280593937-1779280748159",
+        "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+      ]
+    },
+    {
+      "fingerprint": "accessibility::all page content should be contained by landmarks::/my/profiles",
+      "title": "All page content should be contained by landmarks",
+      "type": "accessibility",
+      "severity": "medium",
+      "occurrences": 6,
+      "firstSeenAt": "2026-05-20T12:38:38.200Z",
+      "lastSeenAt": "2026-05-20T16:41:31.223Z",
+      "routes": [
+        "/my/profiles"
+      ],
+      "sessionIds": [
+        "castingportal-dashboard-1779280586591-1779280715453",
+        "castingportal-dashboard-1779280593937-1779280748159",
+        "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+      ]
+    },
+    {
+      "fingerprint": "visual-anomaly::overlapping elements detected::/my/profiles",
+      "title": "Overlapping elements detected",
+      "type": "visual-anomaly",
+      "severity": "low",
+      "occurrences": 8,
+      "firstSeenAt": "2026-05-20T12:38:38.200Z",
+      "lastSeenAt": "2026-05-20T16:41:31.224Z",
+      "routes": [
+        "/my/profiles"
+      ],
+      "sessionIds": [
+        "castingportal-dashboard-1779280586591-1779280715453",
+        "castingportal-dashboard-1779280593937-1779280748159",
+        "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+      ]
+    },
+    {
+      "fingerprint": "console-error::console error detected::/my/profiles",
+      "title": "Console error detected",
+      "type": "console-error",
+      "severity": "high",
+      "occurrences": 3,
+      "firstSeenAt": "2026-05-20T12:38:38.200Z",
+      "lastSeenAt": "2026-05-20T16:41:31.223Z",
+      "routes": [
+        "/my/profiles"
+      ],
+      "sessionIds": [
+        "castingportal-dashboard-1779280586591-1779280715453",
+        "castingportal-dashboard-1779280593937-1779280748159",
+        "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+      ]
+    },
+    {
+      "fingerprint": "network-failure::blocked network request detected::/my/profiles",
+      "title": "Blocked network request detected",
+      "type": "network-failure",
+      "severity": "medium",
+      "occurrences": 4,
+      "firstSeenAt": "2026-05-20T12:38:38.200Z",
+      "lastSeenAt": "2026-05-20T16:41:31.223Z",
+      "routes": [
+        "/my/profiles"
+      ],
+      "sessionIds": [
+        "castingportal-dashboard-1779280586591-1779280715453",
+        "castingportal-dashboard-1779280593937-1779280748159",
+        "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+      ]
+    },
+    {
+      "fingerprint": "flow-failure::functional risk detected during exploration::/my/profiles",
+      "title": "Functional risk detected during exploration",
+      "type": "flow-failure",
+      "severity": "medium",
+      "occurrences": 3,
+      "firstSeenAt": "2026-05-20T12:38:38.200Z",
+      "lastSeenAt": "2026-05-20T16:41:31.223Z",
+      "routes": [
+        "/my/profiles"
+      ],
+      "sessionIds": [
+        "castingportal-dashboard-1779280586591-1779280715453",
+        "castingportal-dashboard-1779280593937-1779280748159",
+        "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+      ]
+    },
+    {
+      "fingerprint": "network-failure::unexpected redirect detected::/my/profiles",
+      "title": "Unexpected redirect detected",
+      "type": "network-failure",
+      "severity": "medium",
+      "occurrences": 3,
+      "firstSeenAt": "2026-05-20T12:38:38.200Z",
+      "lastSeenAt": "2026-05-20T16:41:31.224Z",
+      "routes": [
+        "/my/profiles"
+      ],
+      "sessionIds": [
+        "castingportal-dashboard-1779280586591-1779280715453",
+        "castingportal-dashboard-1779280593937-1779280748159",
+        "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+      ]
+    },
+    {
+      "fingerprint": "network-failure::repeated polling loop detected::/my/profiles",
+      "title": "Repeated polling loop detected",
+      "type": "network-failure",
+      "severity": "medium",
+      "occurrences": 4,
+      "firstSeenAt": "2026-05-20T12:38:38.200Z",
+      "lastSeenAt": "2026-05-20T16:41:31.224Z",
+      "routes": [
+        "/my/profiles"
+      ],
+      "sessionIds": [
+        "castingportal-dashboard-1779280586591-1779280715453",
+        "castingportal-dashboard-1779280593937-1779280748159",
+        "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+      ]
+    },
+    {
+      "fingerprint": "flow-failure::navigation did not change url::/my/profiles",
+      "title": "Navigation did not change URL",
+      "type": "flow-failure",
+      "severity": "high",
+      "occurrences": 2,
+      "firstSeenAt": "2026-05-20T12:38:38.200Z",
+      "lastSeenAt": "2026-05-20T12:39:11.007Z",
+      "routes": [
+        "/my/profiles"
+      ],
+      "sessionIds": [
+        "castingportal-dashboard-1779280586591-1779280715453",
+        "castingportal-dashboard-1779280593937-1779280748159"
+      ]
+    },
+    {
+      "fingerprint": "flow-failure::action produced no observable page change::/my/profiles",
+      "title": "Action produced no observable page change",
+      "type": "flow-failure",
+      "severity": "low",
+      "occurrences": 2,
+      "firstSeenAt": "2026-05-20T12:38:38.200Z",
+      "lastSeenAt": "2026-05-20T12:39:11.007Z",
+      "routes": [
+        "/my/profiles"
+      ],
+      "sessionIds": [
+        "castingportal-dashboard-1779280586591-1779280715453",
+        "castingportal-dashboard-1779280593937-1779280748159"
+      ]
+    },
+    {
+      "fingerprint": "loop-detected::repeated exploration loop detected::/my/profiles",
+      "title": "Repeated exploration loop detected",
+      "type": "loop-detected",
+      "severity": "high",
+      "occurrences": 3,
+      "firstSeenAt": "2026-05-20T12:38:38.200Z",
+      "lastSeenAt": "2026-05-20T16:41:31.224Z",
+      "routes": [
+        "/my/profiles"
+      ],
+      "sessionIds": [
+        "castingportal-dashboard-1779280586591-1779280715453",
+        "castingportal-dashboard-1779280593937-1779280748159",
+        "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+      ]
+    },
+    {
+      "fingerprint": "accessibility::documents must have title element to aid in navigation::/messages",
+      "title": "Documents must have <title> element to aid in navigation",
+      "type": "accessibility",
+      "severity": "high",
+      "occurrences": 1,
+      "firstSeenAt": "2026-05-20T16:37:48.620Z",
+      "lastSeenAt": "2026-05-20T16:37:48.620Z",
+      "routes": [
+        "/messages"
+      ],
+      "sessionIds": [
+        "castingportal-uk-artist-live-1779294969095-1779295065814"
+      ]
+    },
+    {
+      "fingerprint": "accessibility::html element must have a lang attribute::/messages",
+      "title": "<html> element must have a lang attribute",
+      "type": "accessibility",
+      "severity": "high",
+      "occurrences": 1,
+      "firstSeenAt": "2026-05-20T16:37:48.620Z",
+      "lastSeenAt": "2026-05-20T16:37:48.620Z",
+      "routes": [
+        "/messages"
+      ],
+      "sessionIds": [
+        "castingportal-uk-artist-live-1779294969095-1779295065814"
+      ]
+    },
+    {
+      "fingerprint": "accessibility::keyboard trap detected::/messages",
+      "title": "Keyboard trap detected",
+      "type": "accessibility",
+      "severity": "high",
+      "occurrences": 2,
+      "firstSeenAt": "2026-05-20T16:37:48.620Z",
+      "lastSeenAt": "2026-05-20T16:41:31.222Z",
+      "routes": [
+        "/messages"
+      ],
+      "sessionIds": [
+        "castingportal-uk-artist-live-1779294969095-1779295065814",
+        "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+      ]
+    },
+    {
+      "fingerprint": "navigation-dead-end::navigation dead end detected::/messages",
+      "title": "Navigation dead end detected",
+      "type": "navigation-dead-end",
+      "severity": "high",
+      "occurrences": 1,
+      "firstSeenAt": "2026-05-20T16:37:48.620Z",
+      "lastSeenAt": "2026-05-20T16:37:48.620Z",
+      "routes": [
+        "/messages"
+      ],
+      "sessionIds": [
+        "castingportal-uk-artist-live-1779294969095-1779295065814"
+      ]
+    },
+    {
+      "fingerprint": "accessibility::missing level 1 heading::/messages",
+      "title": "Missing level 1 heading",
+      "type": "accessibility",
+      "severity": "medium",
+      "occurrences": 2,
+      "firstSeenAt": "2026-05-20T16:37:48.620Z",
+      "lastSeenAt": "2026-05-20T16:41:31.223Z",
+      "routes": [
+        "/messages"
+      ],
+      "sessionIds": [
+        "castingportal-uk-artist-live-1779294969095-1779295065814",
+        "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+      ]
+    },
+    {
+      "fingerprint": "accessibility::missing main landmark::/messages",
+      "title": "Missing main landmark",
+      "type": "accessibility",
+      "severity": "medium",
+      "occurrences": 1,
+      "firstSeenAt": "2026-05-20T16:37:48.620Z",
+      "lastSeenAt": "2026-05-20T16:37:48.620Z",
+      "routes": [
+        "/messages"
+      ],
+      "sessionIds": [
+        "castingportal-uk-artist-live-1779294969095-1779295065814"
+      ]
+    },
+    {
+      "fingerprint": "accessibility::document should have one main landmark::/messages",
+      "title": "Document should have one main landmark",
+      "type": "accessibility",
+      "severity": "medium",
+      "occurrences": 1,
+      "firstSeenAt": "2026-05-20T16:37:48.620Z",
+      "lastSeenAt": "2026-05-20T16:37:48.620Z",
+      "routes": [
+        "/messages"
+      ],
+      "sessionIds": [
+        "castingportal-uk-artist-live-1779294969095-1779295065814"
+      ]
+    },
+    {
+      "fingerprint": "accessibility::page should contain a level one heading::/messages",
+      "title": "Page should contain a level-one heading",
+      "type": "accessibility",
+      "severity": "medium",
+      "occurrences": 2,
+      "firstSeenAt": "2026-05-20T16:37:48.620Z",
+      "lastSeenAt": "2026-05-20T16:41:31.223Z",
+      "routes": [
+        "/messages"
+      ],
+      "sessionIds": [
+        "castingportal-uk-artist-live-1779294969095-1779295065814",
+        "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+      ]
+    },
+    {
+      "fingerprint": "accessibility::all page content should be contained by landmarks::/messages",
+      "title": "All page content should be contained by landmarks",
+      "type": "accessibility",
+      "severity": "medium",
+      "occurrences": 2,
+      "firstSeenAt": "2026-05-20T16:37:48.620Z",
+      "lastSeenAt": "2026-05-20T16:41:31.223Z",
+      "routes": [
+        "/messages"
+      ],
+      "sessionIds": [
+        "castingportal-uk-artist-live-1779294969095-1779295065814",
+        "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+      ]
+    },
+    {
+      "fingerprint": "accessibility::focus disappears during keyboard navigation::/messages",
+      "title": "Focus disappears during keyboard navigation",
+      "type": "accessibility",
+      "severity": "medium",
+      "occurrences": 1,
+      "firstSeenAt": "2026-05-20T16:37:48.620Z",
+      "lastSeenAt": "2026-05-20T16:37:48.620Z",
+      "routes": [
+        "/messages"
+      ],
+      "sessionIds": [
+        "castingportal-uk-artist-live-1779294969095-1779295065814"
+      ]
+    },
+    {
+      "fingerprint": "visual-anomaly::overlapping elements detected::/messages",
+      "title": "Overlapping elements detected",
+      "type": "visual-anomaly",
+      "severity": "low",
+      "occurrences": 2,
+      "firstSeenAt": "2026-05-20T16:37:48.620Z",
+      "lastSeenAt": "2026-05-20T16:41:31.223Z",
+      "routes": [
+        "/messages"
+      ],
+      "sessionIds": [
+        "castingportal-uk-artist-live-1779294969095-1779295065814",
+        "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+      ]
+    },
+    {
+      "fingerprint": "accessibility::form input without label::/messages",
+      "title": "Form input without label",
+      "type": "accessibility",
+      "severity": "high",
+      "occurrences": 1,
+      "firstSeenAt": "2026-05-20T16:41:31.222Z",
+      "lastSeenAt": "2026-05-20T16:41:31.222Z",
+      "routes": [
+        "/messages"
+      ],
+      "sessionIds": [
+        "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+      ]
+    },
+    {
+      "fingerprint": "accessibility::elements must meet minimum color contrast ratio thresholds::/messages",
+      "title": "Elements must meet minimum color contrast ratio thresholds",
+      "type": "accessibility",
+      "severity": "high",
+      "occurrences": 2,
+      "firstSeenAt": "2026-05-20T16:41:31.222Z",
+      "lastSeenAt": "2026-05-20T16:41:31.222Z",
+      "routes": [
+        "/messages"
+      ],
+      "sessionIds": [
+        "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+      ]
+    },
+    {
+      "fingerprint": "accessibility::form elements must have labels::/messages",
+      "title": "Form elements must have labels",
+      "type": "accessibility",
+      "severity": "critical",
+      "occurrences": 1,
+      "firstSeenAt": "2026-05-20T16:41:31.222Z",
+      "lastSeenAt": "2026-05-20T16:41:31.222Z",
+      "routes": [
+        "/messages"
+      ],
+      "sessionIds": [
+        "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+      ]
+    },
+    {
+      "fingerprint": "accessibility::links must have discernible text::/messages",
+      "title": "Links must have discernible text",
+      "type": "accessibility",
+      "severity": "high",
+      "occurrences": 1,
+      "firstSeenAt": "2026-05-20T16:41:31.222Z",
+      "lastSeenAt": "2026-05-20T16:41:31.222Z",
+      "routes": [
+        "/messages"
+      ],
+      "sessionIds": [
+        "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+      ]
+    },
+    {
+      "fingerprint": "accessibility::select element must have an accessible name::/messages",
+      "title": "Select element must have an accessible name",
+      "type": "accessibility",
+      "severity": "critical",
+      "occurrences": 1,
+      "firstSeenAt": "2026-05-20T16:41:31.222Z",
+      "lastSeenAt": "2026-05-20T16:41:31.222Z",
+      "routes": [
+        "/messages"
+      ],
+      "sessionIds": [
+        "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+      ]
+    },
+    {
+      "fingerprint": "accessibility::missing accessible name::/messages",
+      "title": "Missing accessible name",
+      "type": "accessibility",
+      "severity": "medium",
+      "occurrences": 1,
+      "firstSeenAt": "2026-05-20T16:41:31.222Z",
+      "lastSeenAt": "2026-05-20T16:41:31.222Z",
+      "routes": [
+        "/messages"
+      ],
+      "sessionIds": [
+        "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+      ]
+    },
+    {
+      "fingerprint": "accessibility::link without useful text::/messages",
+      "title": "Link without useful text",
+      "type": "accessibility",
+      "severity": "medium",
+      "occurrences": 1,
+      "firstSeenAt": "2026-05-20T16:41:31.222Z",
+      "lastSeenAt": "2026-05-20T16:41:31.222Z",
+      "routes": [
+        "/messages"
+      ],
+      "sessionIds": [
+        "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+      ]
+    },
+    {
+      "fingerprint": "accessibility::possible low contrast text::/messages",
+      "title": "Possible low contrast text",
+      "type": "accessibility",
+      "severity": "medium",
+      "occurrences": 1,
+      "firstSeenAt": "2026-05-20T16:41:31.223Z",
+      "lastSeenAt": "2026-05-20T16:41:31.223Z",
+      "routes": [
+        "/messages"
+      ],
+      "sessionIds": [
+        "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+      ]
+    },
+    {
+      "fingerprint": "accessibility::table header text should not be empty::/messages",
+      "title": "Table header text should not be empty",
+      "type": "accessibility",
+      "severity": "low",
+      "occurrences": 1,
+      "firstSeenAt": "2026-05-20T16:41:31.223Z",
+      "lastSeenAt": "2026-05-20T16:41:31.223Z",
+      "routes": [
+        "/messages"
+      ],
+      "sessionIds": [
+        "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+      ]
+    },
+    {
+      "fingerprint": "visual-anomaly::clipped text candidate detected::/messages",
+      "title": "Clipped text candidate detected",
+      "type": "visual-anomaly",
+      "severity": "low",
+      "occurrences": 1,
+      "firstSeenAt": "2026-05-20T16:41:31.223Z",
+      "lastSeenAt": "2026-05-20T16:41:31.223Z",
+      "routes": [
+        "/messages"
+      ],
+      "sessionIds": [
+        "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+      ]
+    },
+    {
+      "fingerprint": "accessibility::links must have discernible text::/my/profiles",
+      "title": "Links must have discernible text",
+      "type": "accessibility",
+      "severity": "high",
+      "occurrences": 2,
+      "firstSeenAt": "2026-05-20T16:41:31.223Z",
+      "lastSeenAt": "2026-05-20T16:41:31.223Z",
+      "routes": [
+        "/my/profiles"
+      ],
+      "sessionIds": [
+        "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+      ]
+    },
+    {
+      "fingerprint": "accessibility::keyboard trap detected::/my/profiles",
+      "title": "Keyboard trap detected",
+      "type": "accessibility",
+      "severity": "high",
+      "occurrences": 2,
+      "firstSeenAt": "2026-05-20T16:41:31.223Z",
+      "lastSeenAt": "2026-05-20T16:41:31.224Z",
+      "routes": [
+        "/my/profiles"
+      ],
+      "sessionIds": [
+        "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+      ]
+    },
+    {
+      "fingerprint": "visual-anomaly::clipped text candidate detected::/my/profiles",
+      "title": "Clipped text candidate detected",
+      "type": "visual-anomaly",
+      "severity": "low",
+      "occurrences": 2,
+      "firstSeenAt": "2026-05-20T16:41:31.223Z",
+      "lastSeenAt": "2026-05-20T16:41:31.224Z",
+      "routes": [
+        "/my/profiles"
+      ],
+      "sessionIds": [
+        "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+      ]
+    },
+    {
+      "fingerprint": "console-error::new console error after action::/my/profiles",
+      "title": "New console error after action",
+      "type": "console-error",
+      "severity": "high",
+      "occurrences": 1,
+      "firstSeenAt": "2026-05-20T16:41:31.223Z",
+      "lastSeenAt": "2026-05-20T16:41:31.223Z",
+      "routes": [
+        "/my/profiles"
+      ],
+      "sessionIds": [
+        "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+      ]
+    },
+    {
+      "fingerprint": "accessibility::focus disappears during keyboard navigation::/my/profiles",
+      "title": "Focus disappears during keyboard navigation",
+      "type": "accessibility",
+      "severity": "medium",
+      "occurrences": 2,
+      "firstSeenAt": "2026-05-20T16:41:31.223Z",
+      "lastSeenAt": "2026-05-20T16:41:31.224Z",
+      "routes": [
+        "/my/profiles"
+      ],
+      "sessionIds": [
+        "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+      ]
+    },
+    {
+      "fingerprint": "flow-failure::flow degraded on https uk staging epcastingportal com my profiles::/my/profiles",
+      "title": "Flow degraded on https://uk.staging.epcastingportal.com/my/profiles#",
+      "type": "flow-failure",
+      "severity": "high",
+      "occurrences": 1,
+      "firstSeenAt": "2026-05-20T16:41:31.224Z",
+      "lastSeenAt": "2026-05-20T16:41:31.224Z",
+      "routes": [
+        "/my/profiles"
+      ],
+      "sessionIds": [
+        "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+      ]
+    }
+  ],
+  "testedAreas": [
+    {
+      "areaKey": "/my/profiles::authentication",
+      "route": "/my/profiles",
+      "featureArea": "authentication",
+      "timesTested": 3,
+      "lastTestedAt": "2026-05-20T16:41:31.225Z"
+    },
+    {
+      "areaKey": "/messages::authentication",
+      "route": "/messages",
+      "featureArea": "authentication",
+      "timesTested": 1,
+      "lastTestedAt": "2026-05-20T16:37:48.620Z"
+    }
+  ],
+  "highRiskPages": [
+    {
+      "key": "/my/application_hub",
+      "dimension": "route",
+      "score": 100,
+      "scoreDelta": 8,
+      "reasons": [
+        "medium finding: Missing accessible name",
+        "medium finding: Link without useful text",
+        "medium finding: Missing main landmark",
+        "medium finding: Possible low contrast text",
+        "medium finding: Document should have one main landmark",
+        "medium finding: All page content should be contained by landmarks",
+        "low finding: Overlapping elements detected"
+      ],
+      "lastUpdatedAt": "2026-05-20T12:39:11.007Z"
+    },
+    {
+      "key": "/my/profiles",
+      "dimension": "route",
+      "score": 100,
+      "scoreDelta": 8,
+      "reasons": [
+        "high finding: Keyboard trap detected",
+        "low finding: Clipped text candidate detected",
+        "low finding: Overlapping elements detected",
+        "medium finding: Focus disappears during keyboard navigation",
+        "medium finding: Unexpected redirect detected",
+        "medium finding: Repeated polling loop detected",
+        "high finding: Repeated exploration loop detected",
+        "high finding: Flow degraded on https://uk.staging.epcastingportal.com/my/profiles#"
+      ],
+      "lastUpdatedAt": "2026-05-20T16:41:31.221Z"
+    },
+    {
+      "key": "/messages",
+      "dimension": "route",
+      "score": 100,
+      "scoreDelta": 15,
+      "reasons": [
+        "medium finding: Link without useful text",
+        "medium finding: Missing level 1 heading",
+        "medium finding: Possible low contrast text",
+        "low finding: Table header text should not be empty",
+        "medium finding: Page should contain a level-one heading",
+        "medium finding: All page content should be contained by landmarks",
+        "low finding: Clipped text candidate detected",
+        "low finding: Overlapping elements detected"
+      ],
+      "lastUpdatedAt": "2026-05-20T16:41:31.220Z"
+    }
+  ],
+  "reliableSelectors": [
+    {
+      "selectorKey": "url::https://us.staging.epcastingportal.com/my/profiles",
+      "strategy": "url",
+      "value": "https://us.staging.epcastingportal.com/my/profiles",
+      "successCount": 2,
+      "failureCount": 0,
+      "reliability": 1,
+      "lastUsedAt": "2026-05-20T12:39:11.005Z"
+    },
+    {
+      "selectorKey": "url::https://us.staging.epcastingportal.com/my/profiles/dashboard",
+      "strategy": "url",
+      "value": "https://us.staging.epcastingportal.com/my/profiles/dashboard",
+      "successCount": 2,
+      "failureCount": 0,
+      "reliability": 1,
+      "lastUsedAt": "2026-05-20T12:39:11.005Z"
+    },
+    {
+      "selectorKey": "url::https://uk.staging.epcastingportal.com/my/profiles",
+      "strategy": "url",
+      "value": "https://uk.staging.epcastingportal.com/my/profiles",
+      "successCount": 1,
+      "failureCount": 0,
+      "reliability": 1,
+      "lastUsedAt": "2026-05-20T16:41:31.217Z"
+    },
+    {
+      "selectorKey": "url::https://uk.staging.epcastingportal.com/my/profiles#",
+      "strategy": "url",
+      "value": "https://uk.staging.epcastingportal.com/my/profiles#",
+      "successCount": 1,
+      "failureCount": 0,
+      "reliability": 1,
+      "lastUsedAt": "2026-05-20T16:41:31.217Z"
+    },
+    {
+      "selectorKey": "url::https://uk.staging.epcastingportal.com/my/profiles/dashboard",
+      "strategy": "url",
+      "value": "https://uk.staging.epcastingportal.com/my/profiles/dashboard",
+      "successCount": 1,
+      "failureCount": 0,
+      "reliability": 1,
+      "lastUsedAt": "2026-05-20T16:41:31.217Z"
+    }
+  ],
+  "healedSelectors": [],
+  "falsePositives": [],
+  "environmentBehaviours": {
+    "us-staging": {
+      "environmentId": "us-staging",
+      "notes": [
+        "Historical risk (16): network-error — Blocked network request detected; Unexpected redirect detected; Repeated polling loop detected",
+        "Historical risk (15): console-error — Console error detected",
+        "Historical risk (4.5): visual — Overlapping elements detected"
+      ],
+      "slowApiEndpoints": [],
+      "lastUpdatedAt": "2026-05-20T12:39:11.007Z"
+    },
+    "uk-staging": {
+      "environmentId": "uk-staging",
+      "notes": [
+        "Historical risk (28): network-error — Blocked network request detected; Unexpected redirect detected; Repeated polling loop detected",
+        "Historical risk (22.5): console-error — Console error detected",
+        "Historical risk (7.5): visual — Overlapping elements detected",
+        "Historical risk (22.5): console-error — Console error detected",
+        "Historical risk (9): visual — Overlapping elements detected",
+        "The same page state was observed 3 times without meaningful progress."
+      ],
+      "slowApiEndpoints": [],
+      "lastUpdatedAt": "2026-05-20T16:41:31.225Z"
+    }
+  },
+  "personaBehaviours": {
+    "us_artist_amy": {
+      "personaId": "us_artist_amy",
+      "preferredFlows": [
+        "diary",
+        "payments",
+        "schedule",
+        "contracts",
+        "inbox",
+        "profile",
+        "applications"
+      ],
+      "blockedPatterns": [],
+      "notes": [
+        "Historical risk (67): accessibility — Missing accessible name; Link without useful text; Missing main landmark; Possible low contrast text; Document should have one main landmark; All page content should be contained by landmarks; Elements must meet minimum color contrast ratio thresholds; <ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+        "Historical risk (24.5): functional — Functional risk detected during exploration; Navigation did not change URL; Action produced no observable page change; Repeated exploration loop detected",
+        "Historical risk (16): network-error — Blocked network request detected; Unexpected redirect detected; Repeated polling loop detected",
+        "Historical risk (15): console-error — Console error detected",
+        "Historical risk (4.5): visual — Overlapping elements detected"
+      ],
+      "lastUpdatedAt": "2026-05-20T12:39:11.007Z"
+    },
+    "uk_artist_matthew": {
+      "personaId": "uk_artist_matthew",
+      "preferredFlows": [
+        "diary",
+        "payments",
+        "schedule",
+        "contracts",
+        "inbox",
+        "profile",
+        "applications"
+      ],
+      "blockedPatterns": [],
+      "notes": [
+        "Historical risk (52.5): functional — Functional risk detected during exploration; Navigation did not change URL; Action produced no observable page change; Repeated exploration loop detected; Navigation dead end detected",
+        "Historical risk (28): network-error — Blocked network request detected; Unexpected redirect detected; Repeated polling loop detected",
+        "Historical risk (22.5): console-error — Console error detected",
+        "Historical risk (9): visual — Overlapping elements detected",
+        "The same page state was observed 3 times without meaningful progress."
+      ],
+      "lastUpdatedAt": "2026-05-20T16:41:31.225Z"
+    }
+  },
+  "pastGeneratedTests": [
+    {
+      "id": "generated-castingportal-dashboard-1779280586591-1779280715453-bug-network-failure-blocked-request-https--us.stagin",
+      "title": "Reproduce bug: Blocked network request detected",
+      "filePath": "/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779280586591/generated-tests/castingportal-dashboard-1779280586591-01-bug-network-failure-blocked-request-https--us.stagin.generated.spec.ts",
+      "sessionId": "castingportal-dashboard-1779280586591-1779280715453",
+      "flowCategory": "reproduced-bug",
+      "recordedAt": "2026-05-20T12:38:38.200Z"
+    },
+    {
+      "id": "generated-castingportal-dashboard-1779280586591-1779280715453-bug-explorer-https--us.staging.epcastingportal.com-m",
+      "title": "Reproduce bug: Functional risk detected during exploration",
+      "filePath": "/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779280586591/generated-tests/castingportal-dashboard-1779280586591-02-bug-explorer-https--us.staging.epcastingportal.com-m.generated.spec.ts",
+      "sessionId": "castingportal-dashboard-1779280586591-1779280715453",
+      "flowCategory": "reproduced-bug",
+      "recordedAt": "2026-05-20T12:38:38.200Z"
+    },
+    {
+      "id": "generated-castingportal-dashboard-1779280586591-1779280715453-bug-network-failure-unexpected-redirect-https--us.st",
+      "title": "Reproduce bug: Unexpected redirect detected",
+      "filePath": "/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779280586591/generated-tests/castingportal-dashboard-1779280586591-03-bug-network-failure-unexpected-redirect-https--us.st.generated.spec.ts",
+      "sessionId": "castingportal-dashboard-1779280586591-1779280715453",
+      "flowCategory": "reproduced-bug",
+      "recordedAt": "2026-05-20T12:38:38.200Z"
+    },
+    {
+      "id": "generated-castingportal-dashboard-1779280586591-1779280715453-bug-network-failure-polling-loop-https--us.staging.e",
+      "title": "Reproduce bug: Repeated polling loop detected",
+      "filePath": "/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779280586591/generated-tests/castingportal-dashboard-1779280586591-04-bug-network-failure-polling-loop-https--us.staging.e.generated.spec.ts",
+      "sessionId": "castingportal-dashboard-1779280586591-1779280715453",
+      "flowCategory": "reproduced-bug",
+      "recordedAt": "2026-05-20T12:38:38.200Z"
+    },
+    {
+      "id": "generated-castingportal-dashboard-1779280586591-1779280715453-bug-flow-failure-step-002-navigation-did-not-change",
+      "title": "Reproduce bug: Navigation did not change URL",
+      "filePath": "/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779280586591/generated-tests/castingportal-dashboard-1779280586591-05-bug-flow-failure-step-002-navigation-did-not-change.generated.spec.ts",
+      "sessionId": "castingportal-dashboard-1779280586591-1779280715453",
+      "flowCategory": "reproduced-bug",
+      "recordedAt": "2026-05-20T12:38:38.200Z"
+    },
+    {
+      "id": "generated-castingportal-dashboard-1779280593937-1779280748159-bug-network-failure-blocked-request-https--us.stagin",
+      "title": "Reproduce bug: Blocked network request detected",
+      "filePath": "/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779280593937/generated-tests/castingportal-dashboard-1779280593937-01-bug-network-failure-blocked-request-https--us.stagin.generated.spec.ts",
+      "sessionId": "castingportal-dashboard-1779280593937-1779280748159",
+      "flowCategory": "reproduced-bug",
+      "recordedAt": "2026-05-20T12:39:11.007Z"
+    },
+    {
+      "id": "generated-castingportal-dashboard-1779280593937-1779280748159-bug-explorer-https--us.staging.epcastingportal.com-m",
+      "title": "Reproduce bug: Functional risk detected during exploration",
+      "filePath": "/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779280593937/generated-tests/castingportal-dashboard-1779280593937-02-bug-explorer-https--us.staging.epcastingportal.com-m.generated.spec.ts",
+      "sessionId": "castingportal-dashboard-1779280593937-1779280748159",
+      "flowCategory": "reproduced-bug",
+      "recordedAt": "2026-05-20T12:39:11.007Z"
+    },
+    {
+      "id": "generated-castingportal-dashboard-1779280593937-1779280748159-bug-network-failure-unexpected-redirect-https--us.st",
+      "title": "Reproduce bug: Unexpected redirect detected",
+      "filePath": "/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779280593937/generated-tests/castingportal-dashboard-1779280593937-03-bug-network-failure-unexpected-redirect-https--us.st.generated.spec.ts",
+      "sessionId": "castingportal-dashboard-1779280593937-1779280748159",
+      "flowCategory": "reproduced-bug",
+      "recordedAt": "2026-05-20T12:39:11.007Z"
+    },
+    {
+      "id": "generated-castingportal-dashboard-1779280593937-1779280748159-bug-network-failure-polling-loop-https--us.staging.e",
+      "title": "Reproduce bug: Repeated polling loop detected",
+      "filePath": "/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779280593937/generated-tests/castingportal-dashboard-1779280593937-04-bug-network-failure-polling-loop-https--us.staging.e.generated.spec.ts",
+      "sessionId": "castingportal-dashboard-1779280593937-1779280748159",
+      "flowCategory": "reproduced-bug",
+      "recordedAt": "2026-05-20T12:39:11.007Z"
+    },
+    {
+      "id": "generated-castingportal-dashboard-1779280593937-1779280748159-bug-flow-failure-step-002-navigation-did-not-change",
+      "title": "Reproduce bug: Navigation did not change URL",
+      "filePath": "/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779280593937/generated-tests/castingportal-dashboard-1779280593937-05-bug-flow-failure-step-002-navigation-did-not-change.generated.spec.ts",
+      "sessionId": "castingportal-dashboard-1779280593937-1779280748159",
+      "flowCategory": "reproduced-bug",
+      "recordedAt": "2026-05-20T12:39:11.007Z"
+    },
+    {
+      "id": "generated-castingportal-uk-staging-artist-live-1779295115077-1779295258612-successful-flow",
+      "title": "navigate to https://uk.staging.epcastingportal.com/my/profiles/dashboard flow regression test",
+      "filePath": "/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/uk-staging-artist-live-1779295115077/generated-tests/castingportal-uk-staging-artist-live-1779295115077-01-successful-flow.generated.spec.ts",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612",
+      "flowCategory": "successful-flow",
+      "recordedAt": "2026-05-20T16:41:31.225Z"
+    },
+    {
+      "id": "generated-castingportal-uk-staging-artist-live-1779295115077-1779295258612-navigation-path",
+      "title": "navigation path regression to My Profiles | Entertainment Partners",
+      "filePath": "/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/uk-staging-artist-live-1779295115077/generated-tests/castingportal-uk-staging-artist-live-1779295115077-02-navigation-path.generated.spec.ts",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612",
+      "flowCategory": "navigation-path",
+      "recordedAt": "2026-05-20T16:41:31.225Z"
+    },
+    {
+      "id": "generated-castingportal-uk-staging-artist-live-1779295115077-1779295258612-bug-network-failure-blocked-request-https--uk.stagin",
+      "title": "Reproduce bug: Blocked network request detected",
+      "filePath": "/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/uk-staging-artist-live-1779295115077/generated-tests/castingportal-uk-staging-artist-live-1779295115077-03-bug-network-failure-blocked-request-https--uk.stagin.generated.spec.ts",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612",
+      "flowCategory": "reproduced-bug",
+      "recordedAt": "2026-05-20T16:41:31.225Z"
+    },
+    {
+      "id": "generated-castingportal-uk-staging-artist-live-1779295115077-1779295258612-bug-explorer-https--uk.staging.epcastingportal.com-m",
+      "title": "Reproduce bug: Functional risk detected during exploration",
+      "filePath": "/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/uk-staging-artist-live-1779295115077/generated-tests/castingportal-uk-staging-artist-live-1779295115077-04-bug-explorer-https--uk.staging.epcastingportal.com-m.generated.spec.ts",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612",
+      "flowCategory": "reproduced-bug",
+      "recordedAt": "2026-05-20T16:41:31.225Z"
+    },
+    {
+      "id": "generated-castingportal-uk-staging-artist-live-1779295115077-1779295258612-bug-console-error-step-001-new-console-error-after-a",
+      "title": "Reproduce bug: New console error after action",
+      "filePath": "/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/uk-staging-artist-live-1779295115077/generated-tests/castingportal-uk-staging-artist-live-1779295115077-05-bug-console-error-step-001-new-console-error-after-a.generated.spec.ts",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612",
+      "flowCategory": "reproduced-bug",
+      "recordedAt": "2026-05-20T16:41:31.225Z"
+    },
+    {
+      "id": "generated-castingportal-uk-staging-artist-live-1779295115077-1779295258612-bug-network-failure-polling-loop-https--uk.staging.e",
+      "title": "Reproduce bug: Repeated polling loop detected",
+      "filePath": "/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/uk-staging-artist-live-1779295115077/generated-tests/castingportal-uk-staging-artist-live-1779295115077-07-bug-network-failure-polling-loop-https--uk.staging.e.generated.spec.ts",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612",
+      "flowCategory": "reproduced-bug",
+      "recordedAt": "2026-05-20T16:41:31.225Z"
+    }
+  ],
+  "riskScores": [
+    {
+      "key": "/my/application_hub",
+      "dimension": "route",
+      "score": 100,
+      "scoreDelta": 8,
+      "reasons": [
+        "medium finding: Missing accessible name",
+        "medium finding: Link without useful text",
+        "medium finding: Missing main landmark",
+        "medium finding: Possible low contrast text",
+        "medium finding: Document should have one main landmark",
+        "medium finding: All page content should be contained by landmarks",
+        "low finding: Overlapping elements detected"
+      ],
+      "lastUpdatedAt": "2026-05-20T12:39:11.007Z"
+    },
+    {
+      "key": "accessibility",
+      "dimension": "feature-area",
+      "score": 100,
+      "scoreDelta": 4,
+      "reasons": [
+        "Possible low contrast text",
+        "Elements must meet minimum color contrast ratio thresholds",
+        "Document should have one main landmark",
+        "Links must have discernible text",
+        "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+        "All page content should be contained by landmarks",
+        "Keyboard trap detected",
+        "Focus disappears during keyboard navigation"
+      ],
+      "lastUpdatedAt": "2026-05-20T16:41:31.221Z"
+    },
+    {
+      "key": "visual",
+      "dimension": "feature-area",
+      "score": 24,
+      "scoreDelta": 1.5,
+      "reasons": [
+        "Overlapping elements detected",
+        "Clipped text candidate detected"
+      ],
+      "lastUpdatedAt": "2026-05-20T16:41:31.221Z"
+    },
+    {
+      "key": "/my/profiles",
+      "dimension": "route",
+      "score": 100,
+      "scoreDelta": 8,
+      "reasons": [
+        "high finding: Keyboard trap detected",
+        "low finding: Clipped text candidate detected",
+        "low finding: Overlapping elements detected",
+        "medium finding: Focus disappears during keyboard navigation",
+        "medium finding: Unexpected redirect detected",
+        "medium finding: Repeated polling loop detected",
+        "high finding: Repeated exploration loop detected",
+        "high finding: Flow degraded on https://uk.staging.epcastingportal.com/my/profiles#"
+      ],
+      "lastUpdatedAt": "2026-05-20T16:41:31.221Z"
+    },
+    {
+      "key": "console-error",
+      "dimension": "feature-area",
+      "score": 37.5,
+      "scoreDelta": 7.5,
+      "reasons": [
+        "Console error detected",
+        "New console error after action"
+      ],
+      "lastUpdatedAt": "2026-05-20T16:41:31.221Z"
+    },
+    {
+      "key": "network-error",
+      "dimension": "feature-area",
+      "score": 48,
+      "scoreDelta": 4,
+      "reasons": [
+        "Blocked network request detected",
+        "Unexpected redirect detected",
+        "Repeated polling loop detected"
+      ],
+      "lastUpdatedAt": "2026-05-20T16:41:31.221Z"
+    },
+    {
+      "key": "https://js.epcastingportal.com/ce42bc3d1ad3b31eb7a24801eed3fc21/js/lib_doNothing_ts-lib_modal_tsx-views_profile_index_js-node_modules_scriptjs_dist_script_js.css",
+      "dimension": "api-endpoint",
+      "score": 32,
+      "scoreDelta": 8,
+      "reasons": [
+        "blocked-request",
+        "polling-loop"
+      ],
+      "lastUpdatedAt": "2026-05-20T12:39:11.007Z"
+    },
+    {
+      "key": "functional",
+      "dimension": "feature-area",
+      "score": 71.5,
+      "scoreDelta": 4,
+      "reasons": [
+        "Functional risk detected during exploration",
+        "Navigation did not change URL",
+        "Action produced no observable page change",
+        "Repeated exploration loop detected",
+        "Navigation dead end detected",
+        "Flow degraded on https://uk.staging.epcastingportal.com/my/profiles#"
+      ],
+      "lastUpdatedAt": "2026-05-20T16:41:31.221Z"
+    },
+    {
+      "key": "https://us.staging.epcastingportal.com/my/profiles/dashboard",
+      "dimension": "api-endpoint",
+      "score": 16,
+      "scoreDelta": 8,
+      "reasons": [
+        "unexpected-redirect"
+      ],
+      "lastUpdatedAt": "2026-05-20T12:39:11.007Z"
+    },
+    {
+      "key": "us_artist_amy",
+      "dimension": "persona",
+      "score": 15,
+      "scoreDelta": 5,
+      "reasons": [
+        "Findings observed for persona"
+      ],
+      "lastUpdatedAt": "2026-05-20T12:39:11.007Z"
+    },
+    {
+      "key": "us-staging",
+      "dimension": "environment",
+      "score": 44,
+      "scoreDelta": 4,
+      "reasons": [
+        "Session findings in environment"
+      ],
+      "lastUpdatedAt": "2026-05-20T12:39:11.007Z"
+    },
+    {
+      "key": "/messages",
+      "dimension": "route",
+      "score": 100,
+      "scoreDelta": 15,
+      "reasons": [
+        "medium finding: Link without useful text",
+        "medium finding: Missing level 1 heading",
+        "medium finding: Possible low contrast text",
+        "low finding: Table header text should not be empty",
+        "medium finding: Page should contain a level-one heading",
+        "medium finding: All page content should be contained by landmarks",
+        "low finding: Clipped text candidate detected",
+        "low finding: Overlapping elements detected"
+      ],
+      "lastUpdatedAt": "2026-05-20T16:41:31.220Z"
+    },
+    {
+      "key": "uk_artist_matthew",
+      "dimension": "persona",
+      "score": 15,
+      "scoreDelta": 5,
+      "reasons": [
+        "Findings observed for persona"
+      ],
+      "lastUpdatedAt": "2026-05-20T16:41:31.221Z"
+    },
+    {
+      "key": "uk-staging",
+      "dimension": "environment",
+      "score": 36,
+      "scoreDelta": 4,
+      "reasons": [
+        "Session findings in environment"
+      ],
+      "lastUpdatedAt": "2026-05-20T16:41:31.221Z"
+    },
+    {
+      "key": "https://js.epcastingportal.com/16df2b6536ba55226c08ab1a89d3f1d5/js/views_shared_portals_my_message_inbox_index_ts-views_shared_portals_my_message_inbox_MessageI-9ec1d4.css",
+      "dimension": "api-endpoint",
+      "score": 16,
+      "scoreDelta": 8,
+      "reasons": [
+        "blocked-request"
+      ],
+      "lastUpdatedAt": "2026-05-20T16:41:31.221Z"
+    },
+    {
+      "key": "https://js.epcastingportal.com/16df2b6536ba55226c08ab1a89d3f1d5/js/lib_doNothing_ts-lib_modal_tsx-views_profile_index_js-node_modules_scriptjs_dist_script_js.css",
+      "dimension": "api-endpoint",
+      "score": 16,
+      "scoreDelta": 8,
+      "reasons": [
+        "polling-loop"
+      ],
+      "lastUpdatedAt": "2026-05-20T16:41:31.221Z"
+    },
+    {
+      "key": "https://uk.staging.epcastingportal.com/my/profiles/dashboard",
+      "dimension": "api-endpoint",
+      "score": 8,
+      "scoreDelta": 8,
+      "reasons": [
+        "unexpected-redirect"
+      ],
+      "lastUpdatedAt": "2026-05-20T16:41:31.221Z"
+    }
+  ],
+  "learningSignals": [
+    {
+      "id": "signal-1779280718199-296e",
+      "timestamp": "2026-05-20T12:38:38.199Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "Missing accessible name",
+      "route": "/my/application_hub",
+      "sessionId": "castingportal-dashboard-1779280586591-1779280715453"
+    },
+    {
+      "id": "signal-1779280718199-a81f",
+      "timestamp": "2026-05-20T12:38:38.199Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "Link without useful text",
+      "route": "/my/application_hub",
+      "sessionId": "castingportal-dashboard-1779280586591-1779280715453"
+    },
+    {
+      "id": "signal-1779280718199-6aa9",
+      "timestamp": "2026-05-20T12:38:38.199Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "Missing main landmark",
+      "route": "/my/application_hub",
+      "sessionId": "castingportal-dashboard-1779280586591-1779280715453"
+    },
+    {
+      "id": "signal-1779280718199-4488",
+      "timestamp": "2026-05-20T12:38:38.199Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "Possible low contrast text",
+      "route": "/my/application_hub",
+      "sessionId": "castingportal-dashboard-1779280586591-1779280715453"
+    },
+    {
+      "id": "signal-1779280718199-1d44",
+      "timestamp": "2026-05-20T12:38:38.199Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "Document should have one main landmark",
+      "route": "/my/application_hub",
+      "sessionId": "castingportal-dashboard-1779280586591-1779280715453"
+    },
+    {
+      "id": "signal-1779280718199-eb23",
+      "timestamp": "2026-05-20T12:38:38.199Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "All page content should be contained by landmarks",
+      "route": "/my/application_hub",
+      "sessionId": "castingportal-dashboard-1779280586591-1779280715453"
+    },
+    {
+      "id": "signal-1779280718199-a09e",
+      "timestamp": "2026-05-20T12:38:38.199Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "Missing accessible name",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-dashboard-1779280586591-1779280715453"
+    },
+    {
+      "id": "signal-1779280718199-e633",
+      "timestamp": "2026-05-20T12:38:38.199Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "Link without useful text",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-dashboard-1779280586591-1779280715453"
+    },
+    {
+      "id": "signal-1779280718199-e4ef",
+      "timestamp": "2026-05-20T12:38:38.199Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "Missing main landmark",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-dashboard-1779280586591-1779280715453"
+    },
+    {
+      "id": "signal-1779280718199-9591",
+      "timestamp": "2026-05-20T12:38:38.199Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "Possible low contrast text",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-dashboard-1779280586591-1779280715453"
+    },
+    {
+      "id": "signal-1779280718199-2348",
+      "timestamp": "2026-05-20T12:38:38.199Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "Elements must meet minimum color contrast ratio thresholds",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-dashboard-1779280586591-1779280715453"
+    },
+    {
+      "id": "signal-1779280718199-4d41",
+      "timestamp": "2026-05-20T12:38:38.199Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "Document should have one main landmark",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-dashboard-1779280586591-1779280715453"
+    },
+    {
+      "id": "signal-1779280718199-eedb",
+      "timestamp": "2026-05-20T12:38:38.199Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-dashboard-1779280586591-1779280715453"
+    },
+    {
+      "id": "signal-1779280718199-9791",
+      "timestamp": "2026-05-20T12:38:38.199Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "All page content should be contained by landmarks",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-dashboard-1779280586591-1779280715453"
+    },
+    {
+      "id": "signal-1779280718199-9e50",
+      "timestamp": "2026-05-20T12:38:38.199Z",
+      "signalType": "visual-regression-hotspot",
+      "summary": "Overlapping elements detected",
+      "route": "/my/application_hub",
+      "sessionId": "castingportal-dashboard-1779280586591-1779280715453"
+    },
+    {
+      "id": "signal-1779280718199-29a4",
+      "timestamp": "2026-05-20T12:38:38.199Z",
+      "signalType": "visual-regression-hotspot",
+      "summary": "Overlapping elements detected",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-dashboard-1779280586591-1779280715453"
+    },
+    {
+      "id": "signal-1779280751006-d52d",
+      "timestamp": "2026-05-20T12:39:11.006Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "Missing accessible name",
+      "route": "/my/application_hub",
+      "sessionId": "castingportal-dashboard-1779280593937-1779280748159"
+    },
+    {
+      "id": "signal-1779280751006-ffca",
+      "timestamp": "2026-05-20T12:39:11.006Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "Link without useful text",
+      "route": "/my/application_hub",
+      "sessionId": "castingportal-dashboard-1779280593937-1779280748159"
+    },
+    {
+      "id": "signal-1779280751006-1903",
+      "timestamp": "2026-05-20T12:39:11.006Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "Missing main landmark",
+      "route": "/my/application_hub",
+      "sessionId": "castingportal-dashboard-1779280593937-1779280748159"
+    },
+    {
+      "id": "signal-1779280751006-9e73",
+      "timestamp": "2026-05-20T12:39:11.006Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "Possible low contrast text",
+      "route": "/my/application_hub",
+      "sessionId": "castingportal-dashboard-1779280593937-1779280748159"
+    },
+    {
+      "id": "signal-1779280751006-045f",
+      "timestamp": "2026-05-20T12:39:11.006Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "Document should have one main landmark",
+      "route": "/my/application_hub",
+      "sessionId": "castingportal-dashboard-1779280593937-1779280748159"
+    },
+    {
+      "id": "signal-1779280751006-7546",
+      "timestamp": "2026-05-20T12:39:11.006Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "All page content should be contained by landmarks",
+      "route": "/my/application_hub",
+      "sessionId": "castingportal-dashboard-1779280593937-1779280748159"
+    },
+    {
+      "id": "signal-1779280751006-1869",
+      "timestamp": "2026-05-20T12:39:11.006Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "Missing accessible name",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-dashboard-1779280593937-1779280748159"
+    },
+    {
+      "id": "signal-1779280751006-e903",
+      "timestamp": "2026-05-20T12:39:11.006Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "Link without useful text",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-dashboard-1779280593937-1779280748159"
+    },
+    {
+      "id": "signal-1779280751006-f980",
+      "timestamp": "2026-05-20T12:39:11.006Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "Missing main landmark",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-dashboard-1779280593937-1779280748159"
+    },
+    {
+      "id": "signal-1779280751006-e536",
+      "timestamp": "2026-05-20T12:39:11.006Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "Possible low contrast text",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-dashboard-1779280593937-1779280748159"
+    },
+    {
+      "id": "signal-1779280751006-f0c3",
+      "timestamp": "2026-05-20T12:39:11.006Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "Elements must meet minimum color contrast ratio thresholds",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-dashboard-1779280593937-1779280748159"
+    },
+    {
+      "id": "signal-1779280751006-3f9a",
+      "timestamp": "2026-05-20T12:39:11.006Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "Document should have one main landmark",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-dashboard-1779280593937-1779280748159"
+    },
+    {
+      "id": "signal-1779280751006-6dc8",
+      "timestamp": "2026-05-20T12:39:11.006Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-dashboard-1779280593937-1779280748159"
+    },
+    {
+      "id": "signal-1779280751006-cc63",
+      "timestamp": "2026-05-20T12:39:11.006Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "All page content should be contained by landmarks",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-dashboard-1779280593937-1779280748159"
+    },
+    {
+      "id": "signal-1779280751006-daa8",
+      "timestamp": "2026-05-20T12:39:11.006Z",
+      "signalType": "visual-regression-hotspot",
+      "summary": "Overlapping elements detected",
+      "route": "/my/application_hub",
+      "sessionId": "castingportal-dashboard-1779280593937-1779280748159"
+    },
+    {
+      "id": "signal-1779280751006-6a3a",
+      "timestamp": "2026-05-20T12:39:11.006Z",
+      "signalType": "visual-regression-hotspot",
+      "summary": "Overlapping elements detected",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-dashboard-1779280593937-1779280748159"
+    },
+    {
+      "id": "signal-1779295068619-ef19",
+      "timestamp": "2026-05-20T16:37:48.619Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "Documents must have <title> element to aid in navigation",
+      "route": "/messages",
+      "sessionId": "castingportal-uk-artist-live-1779294969095-1779295065814"
+    },
+    {
+      "id": "signal-1779295068619-d4ba",
+      "timestamp": "2026-05-20T16:37:48.619Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "<html> element must have a lang attribute",
+      "route": "/messages",
+      "sessionId": "castingportal-uk-artist-live-1779294969095-1779295065814"
+    },
+    {
+      "id": "signal-1779295068619-bf70",
+      "timestamp": "2026-05-20T16:37:48.619Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "Keyboard trap detected",
+      "route": "/messages",
+      "sessionId": "castingportal-uk-artist-live-1779294969095-1779295065814"
+    },
+    {
+      "id": "signal-1779295068619-75f0",
+      "timestamp": "2026-05-20T16:37:48.619Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "Missing level 1 heading",
+      "route": "/messages",
+      "sessionId": "castingportal-uk-artist-live-1779294969095-1779295065814"
+    },
+    {
+      "id": "signal-1779295068619-8660",
+      "timestamp": "2026-05-20T16:37:48.619Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "Missing main landmark",
+      "route": "/messages",
+      "sessionId": "castingportal-uk-artist-live-1779294969095-1779295065814"
+    },
+    {
+      "id": "signal-1779295068619-860c",
+      "timestamp": "2026-05-20T16:37:48.619Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "Document should have one main landmark",
+      "route": "/messages",
+      "sessionId": "castingportal-uk-artist-live-1779294969095-1779295065814"
+    },
+    {
+      "id": "signal-1779295068619-5cfb",
+      "timestamp": "2026-05-20T16:37:48.619Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "Page should contain a level-one heading",
+      "route": "/messages",
+      "sessionId": "castingportal-uk-artist-live-1779294969095-1779295065814"
+    },
+    {
+      "id": "signal-1779295068619-8887",
+      "timestamp": "2026-05-20T16:37:48.619Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "All page content should be contained by landmarks",
+      "route": "/messages",
+      "sessionId": "castingportal-uk-artist-live-1779294969095-1779295065814"
+    },
+    {
+      "id": "signal-1779295068619-a2cd",
+      "timestamp": "2026-05-20T16:37:48.619Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "Focus disappears during keyboard navigation",
+      "route": "/messages",
+      "sessionId": "castingportal-uk-artist-live-1779294969095-1779295065814"
+    },
+    {
+      "id": "signal-1779295068619-d51c",
+      "timestamp": "2026-05-20T16:37:48.619Z",
+      "signalType": "visual-regression-hotspot",
+      "summary": "Overlapping elements detected",
+      "route": "/messages",
+      "sessionId": "castingportal-uk-artist-live-1779294969095-1779295065814"
+    },
+    {
+      "id": "signal-1779295291214-00d7",
+      "timestamp": "2026-05-20T16:41:31.214Z",
+      "signalType": "repeated-finding",
+      "summary": "Repeated finding: Elements must meet minimum color contrast ratio thresholds",
+      "route": "/messages",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612",
+      "metadata": {
+        "fingerprint": "accessibility::elements must meet minimum color contrast ratio thresholds::/messages"
+      }
+    },
+    {
+      "id": "signal-1779295291214-e444",
+      "timestamp": "2026-05-20T16:41:31.214Z",
+      "signalType": "repeated-finding",
+      "summary": "Repeated finding: Elements must meet minimum color contrast ratio thresholds",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612",
+      "metadata": {
+        "fingerprint": "accessibility::elements must meet minimum color contrast ratio thresholds::/my/profiles"
+      }
+    },
+    {
+      "id": "signal-1779295291214-47db",
+      "timestamp": "2026-05-20T16:41:31.214Z",
+      "signalType": "repeated-finding",
+      "summary": "Repeated finding: All page content should be contained by landmarks",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612",
+      "metadata": {
+        "fingerprint": "accessibility::all page content should be contained by landmarks::/my/profiles"
+      }
+    },
+    {
+      "id": "signal-1779295291214-cb16",
+      "timestamp": "2026-05-20T16:41:31.214Z",
+      "signalType": "repeated-finding",
+      "summary": "Repeated finding: Overlapping elements detected",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612",
+      "metadata": {
+        "fingerprint": "visual-anomaly::overlapping elements detected::/my/profiles"
+      }
+    },
+    {
+      "id": "signal-1779295291214-c817",
+      "timestamp": "2026-05-20T16:41:31.214Z",
+      "signalType": "repeated-finding",
+      "summary": "Repeated finding: Overlapping elements detected",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612",
+      "metadata": {
+        "fingerprint": "visual-anomaly::overlapping elements detected::/my/profiles"
+      }
+    },
+    {
+      "id": "signal-1779295291214-2611",
+      "timestamp": "2026-05-20T16:41:31.214Z",
+      "signalType": "repeated-finding",
+      "summary": "Repeated finding: Blocked network request detected",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612",
+      "metadata": {
+        "fingerprint": "network-failure::blocked network request detected::/my/profiles"
+      }
+    },
+    {
+      "id": "signal-1779295291214-f858",
+      "timestamp": "2026-05-20T16:41:31.214Z",
+      "signalType": "repeated-finding",
+      "summary": "Repeated finding: Missing accessible name",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612",
+      "metadata": {
+        "fingerprint": "accessibility::missing accessible name::/my/profiles"
+      }
+    },
+    {
+      "id": "signal-1779295291214-44d8",
+      "timestamp": "2026-05-20T16:41:31.214Z",
+      "signalType": "repeated-finding",
+      "summary": "Repeated finding: Link without useful text",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612",
+      "metadata": {
+        "fingerprint": "accessibility::link without useful text::/my/profiles"
+      }
+    },
+    {
+      "id": "signal-1779295291214-aac0",
+      "timestamp": "2026-05-20T16:41:31.214Z",
+      "signalType": "repeated-finding",
+      "summary": "Repeated finding: Missing main landmark",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612",
+      "metadata": {
+        "fingerprint": "accessibility::missing main landmark::/my/profiles"
+      }
+    },
+    {
+      "id": "signal-1779295291215-0b05",
+      "timestamp": "2026-05-20T16:41:31.215Z",
+      "signalType": "repeated-finding",
+      "summary": "Repeated finding: Possible low contrast text",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612",
+      "metadata": {
+        "fingerprint": "accessibility::possible low contrast text::/my/profiles"
+      }
+    },
+    {
+      "id": "signal-1779295291215-4591",
+      "timestamp": "2026-05-20T16:41:31.215Z",
+      "signalType": "repeated-finding",
+      "summary": "Repeated finding: Elements must meet minimum color contrast ratio thresholds",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612",
+      "metadata": {
+        "fingerprint": "accessibility::elements must meet minimum color contrast ratio thresholds::/my/profiles"
+      }
+    },
+    {
+      "id": "signal-1779295291215-530c",
+      "timestamp": "2026-05-20T16:41:31.215Z",
+      "signalType": "repeated-finding",
+      "summary": "Repeated finding: Elements must meet minimum color contrast ratio thresholds",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612",
+      "metadata": {
+        "fingerprint": "accessibility::elements must meet minimum color contrast ratio thresholds::/my/profiles"
+      }
+    },
+    {
+      "id": "signal-1779295291215-4da1",
+      "timestamp": "2026-05-20T16:41:31.215Z",
+      "signalType": "repeated-finding",
+      "summary": "Repeated finding: Document should have one main landmark",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612",
+      "metadata": {
+        "fingerprint": "accessibility::document should have one main landmark::/my/profiles"
+      }
+    },
+    {
+      "id": "signal-1779295291215-9aff",
+      "timestamp": "2026-05-20T16:41:31.215Z",
+      "signalType": "repeated-finding",
+      "summary": "Repeated finding: Links must have discernible text",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612",
+      "metadata": {
+        "fingerprint": "accessibility::links must have discernible text::/my/profiles"
+      }
+    },
+    {
+      "id": "signal-1779295291215-57b0",
+      "timestamp": "2026-05-20T16:41:31.215Z",
+      "signalType": "repeated-finding",
+      "summary": "Repeated finding: <ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612",
+      "metadata": {
+        "fingerprint": "accessibility::ul and ol must only directly contain li script or template elements::/my/profiles"
+      }
+    },
+    {
+      "id": "signal-1779295291215-3c51",
+      "timestamp": "2026-05-20T16:41:31.215Z",
+      "signalType": "repeated-finding",
+      "summary": "Repeated finding: All page content should be contained by landmarks",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612",
+      "metadata": {
+        "fingerprint": "accessibility::all page content should be contained by landmarks::/my/profiles"
+      }
+    },
+    {
+      "id": "signal-1779295291215-c041",
+      "timestamp": "2026-05-20T16:41:31.215Z",
+      "signalType": "repeated-finding",
+      "summary": "Repeated finding: All page content should be contained by landmarks",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612",
+      "metadata": {
+        "fingerprint": "accessibility::all page content should be contained by landmarks::/my/profiles"
+      }
+    },
+    {
+      "id": "signal-1779295291215-09a7",
+      "timestamp": "2026-05-20T16:41:31.215Z",
+      "signalType": "repeated-finding",
+      "summary": "Repeated finding: Keyboard trap detected",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612",
+      "metadata": {
+        "fingerprint": "accessibility::keyboard trap detected::/my/profiles"
+      }
+    },
+    {
+      "id": "signal-1779295291215-8d0b",
+      "timestamp": "2026-05-20T16:41:31.215Z",
+      "signalType": "repeated-finding",
+      "summary": "Repeated finding: Clipped text candidate detected",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612",
+      "metadata": {
+        "fingerprint": "visual-anomaly::clipped text candidate detected::/my/profiles"
+      }
+    },
+    {
+      "id": "signal-1779295291215-e9f8",
+      "timestamp": "2026-05-20T16:41:31.215Z",
+      "signalType": "repeated-finding",
+      "summary": "Repeated finding: Overlapping elements detected",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612",
+      "metadata": {
+        "fingerprint": "visual-anomaly::overlapping elements detected::/my/profiles"
+      }
+    },
+    {
+      "id": "signal-1779295291215-f094",
+      "timestamp": "2026-05-20T16:41:31.215Z",
+      "signalType": "repeated-finding",
+      "summary": "Repeated finding: Overlapping elements detected",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612",
+      "metadata": {
+        "fingerprint": "visual-anomaly::overlapping elements detected::/my/profiles"
+      }
+    },
+    {
+      "id": "signal-1779295291215-6f59",
+      "timestamp": "2026-05-20T16:41:31.215Z",
+      "signalType": "repeated-finding",
+      "summary": "Repeated finding: Overlapping elements detected",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612",
+      "metadata": {
+        "fingerprint": "visual-anomaly::overlapping elements detected::/my/profiles"
+      }
+    },
+    {
+      "id": "signal-1779295291215-2819",
+      "timestamp": "2026-05-20T16:41:31.215Z",
+      "signalType": "repeated-finding",
+      "summary": "Repeated finding: Focus disappears during keyboard navigation",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612",
+      "metadata": {
+        "fingerprint": "accessibility::focus disappears during keyboard navigation::/my/profiles"
+      }
+    },
+    {
+      "id": "signal-1779295291215-1701",
+      "timestamp": "2026-05-20T16:41:31.215Z",
+      "signalType": "repeated-finding",
+      "summary": "Repeated finding: Repeated polling loop detected",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612",
+      "metadata": {
+        "fingerprint": "network-failure::repeated polling loop detected::/my/profiles"
+      }
+    },
+    {
+      "id": "signal-1779295291219-ef87",
+      "timestamp": "2026-05-20T16:41:31.219Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "Form input without label",
+      "route": "/messages",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+    },
+    {
+      "id": "signal-1779295291219-afa0",
+      "timestamp": "2026-05-20T16:41:31.219Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "Elements must meet minimum color contrast ratio thresholds",
+      "route": "/messages",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+    },
+    {
+      "id": "signal-1779295291219-6151",
+      "timestamp": "2026-05-20T16:41:31.219Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "Elements must meet minimum color contrast ratio thresholds",
+      "route": "/messages",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+    },
+    {
+      "id": "signal-1779295291219-d03b",
+      "timestamp": "2026-05-20T16:41:31.219Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "Form elements must have labels",
+      "route": "/messages",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+    },
+    {
+      "id": "signal-1779295291219-40e4",
+      "timestamp": "2026-05-20T16:41:31.219Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "Links must have discernible text",
+      "route": "/messages",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+    },
+    {
+      "id": "signal-1779295291219-ee7f",
+      "timestamp": "2026-05-20T16:41:31.219Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "Select element must have an accessible name",
+      "route": "/messages",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+    },
+    {
+      "id": "signal-1779295291219-1088",
+      "timestamp": "2026-05-20T16:41:31.219Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "Keyboard trap detected",
+      "route": "/messages",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+    },
+    {
+      "id": "signal-1779295291219-43aa",
+      "timestamp": "2026-05-20T16:41:31.219Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "Missing accessible name",
+      "route": "/messages",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+    },
+    {
+      "id": "signal-1779295291219-a0db",
+      "timestamp": "2026-05-20T16:41:31.219Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "Link without useful text",
+      "route": "/messages",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+    },
+    {
+      "id": "signal-1779295291219-50be",
+      "timestamp": "2026-05-20T16:41:31.219Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "Missing level 1 heading",
+      "route": "/messages",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+    },
+    {
+      "id": "signal-1779295291219-a24b",
+      "timestamp": "2026-05-20T16:41:31.219Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "Possible low contrast text",
+      "route": "/messages",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+    },
+    {
+      "id": "signal-1779295291219-7fab",
+      "timestamp": "2026-05-20T16:41:31.219Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "Table header text should not be empty",
+      "route": "/messages",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+    },
+    {
+      "id": "signal-1779295291219-4280",
+      "timestamp": "2026-05-20T16:41:31.219Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "Page should contain a level-one heading",
+      "route": "/messages",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+    },
+    {
+      "id": "signal-1779295291219-c3f4",
+      "timestamp": "2026-05-20T16:41:31.219Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "All page content should be contained by landmarks",
+      "route": "/messages",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+    },
+    {
+      "id": "signal-1779295291219-d82a",
+      "timestamp": "2026-05-20T16:41:31.219Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "Missing accessible name",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+    },
+    {
+      "id": "signal-1779295291219-e7a6",
+      "timestamp": "2026-05-20T16:41:31.219Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "Link without useful text",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+    },
+    {
+      "id": "signal-1779295291219-8f48",
+      "timestamp": "2026-05-20T16:41:31.219Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "Missing main landmark",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+    },
+    {
+      "id": "signal-1779295291219-794b",
+      "timestamp": "2026-05-20T16:41:31.219Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "Possible low contrast text",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+    },
+    {
+      "id": "signal-1779295291219-0018",
+      "timestamp": "2026-05-20T16:41:31.219Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "Elements must meet minimum color contrast ratio thresholds",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+    },
+    {
+      "id": "signal-1779295291219-df2c",
+      "timestamp": "2026-05-20T16:41:31.219Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "Elements must meet minimum color contrast ratio thresholds",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+    },
+    {
+      "id": "signal-1779295291219-bc7f",
+      "timestamp": "2026-05-20T16:41:31.219Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "Document should have one main landmark",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+    },
+    {
+      "id": "signal-1779295291219-8194",
+      "timestamp": "2026-05-20T16:41:31.219Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "Links must have discernible text",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+    },
+    {
+      "id": "signal-1779295291219-19c7",
+      "timestamp": "2026-05-20T16:41:31.219Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+    },
+    {
+      "id": "signal-1779295291219-ff29",
+      "timestamp": "2026-05-20T16:41:31.219Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "All page content should be contained by landmarks",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+    },
+    {
+      "id": "signal-1779295291219-1b3f",
+      "timestamp": "2026-05-20T16:41:31.219Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "All page content should be contained by landmarks",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+    },
+    {
+      "id": "signal-1779295291219-5a1d",
+      "timestamp": "2026-05-20T16:41:31.219Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "Keyboard trap detected",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+    },
+    {
+      "id": "signal-1779295291219-815b",
+      "timestamp": "2026-05-20T16:41:31.219Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "Focus disappears during keyboard navigation",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+    },
+    {
+      "id": "signal-1779295291219-e643",
+      "timestamp": "2026-05-20T16:41:31.219Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "Missing accessible name",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+    },
+    {
+      "id": "signal-1779295291219-c427",
+      "timestamp": "2026-05-20T16:41:31.219Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "Link without useful text",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+    },
+    {
+      "id": "signal-1779295291219-cd74",
+      "timestamp": "2026-05-20T16:41:31.219Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "Missing main landmark",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+    },
+    {
+      "id": "signal-1779295291219-be72",
+      "timestamp": "2026-05-20T16:41:31.219Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "Possible low contrast text",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+    },
+    {
+      "id": "signal-1779295291219-78de",
+      "timestamp": "2026-05-20T16:41:31.219Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "Elements must meet minimum color contrast ratio thresholds",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+    },
+    {
+      "id": "signal-1779295291219-57b9",
+      "timestamp": "2026-05-20T16:41:31.219Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "Elements must meet minimum color contrast ratio thresholds",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+    },
+    {
+      "id": "signal-1779295291219-41c8",
+      "timestamp": "2026-05-20T16:41:31.219Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "Document should have one main landmark",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+    },
+    {
+      "id": "signal-1779295291219-418e",
+      "timestamp": "2026-05-20T16:41:31.219Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "Links must have discernible text",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+    },
+    {
+      "id": "signal-1779295291219-ab80",
+      "timestamp": "2026-05-20T16:41:31.219Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+    },
+    {
+      "id": "signal-1779295291219-fd74",
+      "timestamp": "2026-05-20T16:41:31.219Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "All page content should be contained by landmarks",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+    },
+    {
+      "id": "signal-1779295291219-77b2",
+      "timestamp": "2026-05-20T16:41:31.219Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "All page content should be contained by landmarks",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+    },
+    {
+      "id": "signal-1779295291219-b677",
+      "timestamp": "2026-05-20T16:41:31.219Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "Keyboard trap detected",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+    },
+    {
+      "id": "signal-1779295291219-a149",
+      "timestamp": "2026-05-20T16:41:31.219Z",
+      "signalType": "accessibility-hotspot",
+      "summary": "Focus disappears during keyboard navigation",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+    },
+    {
+      "id": "signal-1779295291219-d00f",
+      "timestamp": "2026-05-20T16:41:31.219Z",
+      "signalType": "visual-regression-hotspot",
+      "summary": "Clipped text candidate detected",
+      "route": "/messages",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+    },
+    {
+      "id": "signal-1779295291219-78c2",
+      "timestamp": "2026-05-20T16:41:31.219Z",
+      "signalType": "visual-regression-hotspot",
+      "summary": "Overlapping elements detected",
+      "route": "/messages",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+    },
+    {
+      "id": "signal-1779295291219-e212",
+      "timestamp": "2026-05-20T16:41:31.219Z",
+      "signalType": "visual-regression-hotspot",
+      "summary": "Clipped text candidate detected",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+    },
+    {
+      "id": "signal-1779295291219-a260",
+      "timestamp": "2026-05-20T16:41:31.219Z",
+      "signalType": "visual-regression-hotspot",
+      "summary": "Overlapping elements detected",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+    },
+    {
+      "id": "signal-1779295291219-b09b",
+      "timestamp": "2026-05-20T16:41:31.219Z",
+      "signalType": "visual-regression-hotspot",
+      "summary": "Overlapping elements detected",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+    },
+    {
+      "id": "signal-1779295291219-915a",
+      "timestamp": "2026-05-20T16:41:31.219Z",
+      "signalType": "visual-regression-hotspot",
+      "summary": "Overlapping elements detected",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+    },
+    {
+      "id": "signal-1779295291219-49e6",
+      "timestamp": "2026-05-20T16:41:31.219Z",
+      "signalType": "visual-regression-hotspot",
+      "summary": "Clipped text candidate detected",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+    },
+    {
+      "id": "signal-1779295291219-ec1b",
+      "timestamp": "2026-05-20T16:41:31.219Z",
+      "signalType": "visual-regression-hotspot",
+      "summary": "Overlapping elements detected",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+    },
+    {
+      "id": "signal-1779295291219-a3f9",
+      "timestamp": "2026-05-20T16:41:31.219Z",
+      "signalType": "visual-regression-hotspot",
+      "summary": "Overlapping elements detected",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+    },
+    {
+      "id": "signal-1779295291219-2c9b",
+      "timestamp": "2026-05-20T16:41:31.219Z",
+      "signalType": "visual-regression-hotspot",
+      "summary": "Overlapping elements detected",
+      "route": "/my/profiles",
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612"
+    }
+  ],
+  "explorationGaps": [
+    {
+      "area": "forms",
+      "reason": "Area remained unexplored in session coverage.",
+      "recommendedPriority": "forms",
+      "lastSeenAt": "2026-05-20T16:41:31.219Z"
+    }
+  ],
+  "sessionHistory": [
+    {
+      "sessionId": "castingportal-dashboard-1779280586591-1779280715453",
+      "goalId": "castingportal-dashboard-1779280586591",
+      "environmentId": "us-staging",
+      "personaId": "us_artist_amy",
+      "startedAt": "2026-05-20T12:38:35.453Z",
+      "endedAt": "2026-05-20T12:38:38.198Z",
+      "findingCount": 24,
+      "status": "stopped"
+    },
+    {
+      "sessionId": "castingportal-dashboard-1779280593937-1779280748159",
+      "goalId": "castingportal-dashboard-1779280593937",
+      "environmentId": "us-staging",
+      "personaId": "us_artist_amy",
+      "startedAt": "2026-05-20T12:39:08.159Z",
+      "endedAt": "2026-05-20T12:39:11.004Z",
+      "findingCount": 24,
+      "status": "stopped"
+    },
+    {
+      "sessionId": "castingportal-uk-artist-live-1779294969095-1779295065814",
+      "goalId": "castingportal-uk-artist-live-1779294969095",
+      "environmentId": "uk-staging",
+      "personaId": "uk_artist_matthew",
+      "startedAt": "2026-05-20T16:37:45.803Z",
+      "endedAt": "2026-05-20T16:37:48.613Z",
+      "findingCount": 11,
+      "status": "stopped"
+    },
+    {
+      "sessionId": "castingportal-uk-staging-artist-live-1779295115077-1779295258612",
+      "goalId": "castingportal-uk-staging-artist-live-1779295115077",
+      "environmentId": "uk-staging",
+      "personaId": "uk_artist_matthew",
+      "startedAt": "2026-05-20T16:40:58.604Z",
+      "endedAt": "2026-05-20T16:41:31.191Z",
+      "findingCount": 60,
+      "status": "stopped"
+    }
+  ]
+}

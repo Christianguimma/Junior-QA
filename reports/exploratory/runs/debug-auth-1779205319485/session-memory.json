@@ -1,0 +1,19 @@
+{
+  "sessionId": "debug-auth-1779205319485",
+  "status": "stopped",
+  "stopReason": "Maximum step limit reached (1).",
+  "currentUrl": "https://uk.staging.epcastingportal.com/my/profiles",
+  "memoryNotes": [],
+  "findingsCount": 3,
+  "activeCapabilities": {
+    "accessibility": false,
+    "network": false,
+    "visual": false,
+    "security": true,
+    "tests": false,
+    "recovery": false,
+    "learning": false,
+    "keyboard": true,
+    "multiViewport": false
+  }
+}

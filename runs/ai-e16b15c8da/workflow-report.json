@@ -1,0 +1,153 @@
+{
+  "run_id": "ai-e16b15c8da",
+  "goal": "Explore login workflow and identify broken or risky paths.",
+  "started_at": "2026-05-08T14:43:46.884416Z",
+  "completed_at": "2026-05-08T14:43:51.070492Z",
+  "status": "timed_out",
+  "actions": [
+    {
+      "action": {
+        "action_type": "click",
+        "description": "Click Login Login",
+        "locators": [
+          {
+            "strategy": "text",
+            "value": "Login",
+            "role": null,
+            "name": null,
+            "confidence": 0.9,
+            "source": "dom"
+          },
+          {
+            "strategy": "text",
+            "value": "Login",
+            "role": null,
+            "name": null,
+            "confidence": 0.65,
+            "source": "dom"
+          },
+          {
+            "strategy": "css",
+            "value": "a",
+            "role": null,
+            "name": null,
+            "confidence": 0.55,
+            "source": "dom"
+          }
+        ],
+        "value": null,
+        "url": null,
+        "key": null,
+        "timeout_ms": null,
+        "expected_text": null,
+        "rationale": "Heuristic control discovery ranked actionable elements above layout containers.",
+        "risk": "low"
+      },
+      "success": true,
+      "message": "Action completed",
+      "screenshot_path": null,
+      "selector_used": {
+        "strategy": "text",
+        "value": "Login",
+        "role": null,
+        "name": null,
+        "confidence": 0.9,
+        "source": "dom"
+      },
+      "playwright_command": "locator('text:Login').click()",
+      "elapsed_ms": 841,
+      "metadata": {}
+    },
+    {
+      "action": {
+        "action_type": "click",
+        "description": "Click Login Login",
+        "locators": [
+          {
+            "strategy": "text",
+            "value": "Login",
+            "role": null,
+            "name": null,
+            "confidence": 0.9,
+            "source": "dom"
+          },
+          {
+            "strategy": "text",
+            "value": "Login",
+            "role": null,
+            "name": null,
+            "confidence": 0.9,
+            "source": "dom"
+          },
+          {
+            "strategy": "text",
+            "value": "Login",
+            "role": null,
+            "name": null,
+            "confidence": 0.65,
+            "source": "dom"
+          },
+          {
+            "strategy": "css",
+            "value": "a",
+            "role": null,
+            "name": null,
+            "confidence": 0.55,
+            "source": "dom"
+          }
+        ],
+        "value": null,
+        "url": null,
+        "key": null,
+        "timeout_ms": null,
+        "expected_text": null,
+        "rationale": "Heuristic control discovery ranked actionable elements above layout containers.",
+        "risk": "low"
+      },
+      "success": true,
+      "message": "Action completed",
+      "screenshot_path": null,
+      "selector_used": {
+        "strategy": "text",
+        "value": "Login",
+        "role": null,
+        "name": null,
+        "confidence": 0.9,
+        "source": "dom"
+      },
+      "playwright_command": "locator('text:Login').click()",
+      "elapsed_ms": 674,
+      "metadata": {}
+    }
+  ],
+  "generated_test_path": "ai-generated-tests/explore-login-workflow-and-identify-broken-or-risky-paths.generated.spec.ts",
+  "screenshots": [
+    "ai-runs/ai-e16b15c8da/screenshots/observe-001.png",
+    "ai-runs/ai-e16b15c8da/screenshots/observe-002.png"
+  ],
+  "page_summaries": [
+    "Login | Entertainment Partners - https://uk.staging.epcastingportal.com/login",
+    "Login | Entertainment Partners - https://uk.staging.epcastingportal.com/login"
+  ],
+  "detected_anomalies": [],
+  "console_errors": [],
+  "network_errors": [],
+  "failure_analysis": {
+    "summary": "Maximum action count reached before validation completed.",
+    "likely_causes": [
+      "Workflow objective was not conclusively reached",
+      "Authentication or test data prerequisite may be missing",
+      "Dynamic overlay, iframe, or canvas interaction may require OmniParser fallback"
+    ],
+    "suggested_regression_areas": [
+      "Authentication and role-based access",
+      "Approval workflow state transitions",
+      "Form validation and submission controls",
+      "Notification and confirmation messaging"
+    ],
+    "impacted_components": []
+  },
+  "metadata": {
+    "base_url": "https://uk.staging.epcastingportal.com/login"
+  }
+}

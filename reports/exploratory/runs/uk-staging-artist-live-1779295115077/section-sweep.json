@@ -1,0 +1,42 @@
+[
+  {
+    "section": "Diary",
+    "targetUrl": "https://uk.staging.epcastingportal.com/my/diary",
+    "finalUrl": "https://uk.staging.epcastingportal.com/my/diary",
+    "title": "My Diary | Entertainment Partners",
+    "status": "visited",
+    "screenshotPath": "/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/uk-staging-artist-live-1779295115077/section-sweep/01-diary.png"
+  },
+  {
+    "section": "Payments",
+    "targetUrl": "https://uk.staging.epcastingportal.com/my/payments",
+    "finalUrl": "https://uk.staging.epcastingportal.com/my/payments",
+    "title": "My Payments | Entertainment Partners",
+    "status": "visited",
+    "screenshotPath": "/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/uk-staging-artist-live-1779295115077/section-sweep/02-payments.png"
+  },
+  {
+    "section": "Schedule",
+    "targetUrl": "https://uk.staging.epcastingportal.com/my/schedule",
+    "finalUrl": "https://uk.staging.epcastingportal.com/my/schedule",
+    "title": "My Schedule | Entertainment Partners",
+    "status": "visited",
+    "screenshotPath": "/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/uk-staging-artist-live-1779295115077/section-sweep/03-schedule.png"
+  },
+  {
+    "section": "Contracts",
+    "targetUrl": "https://uk.staging.epcastingportal.com/my/contracts",
+    "finalUrl": "https://uk.staging.epcastingportal.com/my/contracts",
+    "title": "Contracts | Entertainment Partners",
+    "status": "visited",
+    "screenshotPath": "/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/uk-staging-artist-live-1779295115077/section-sweep/04-contracts.png"
+  },
+  {
+    "section": "Inbox",
+    "targetUrl": "https://uk.staging.epcastingportal.com/messages",
+    "finalUrl": "https://uk.staging.epcastingportal.com/messages",
+    "title": "Inbox | Entertainment Partners",
+    "status": "visited",
+    "screenshotPath": "/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/uk-staging-artist-live-1779295115077/section-sweep/05-inbox.png"
+  }
+]

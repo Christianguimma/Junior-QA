@@ -1,0 +1,78 @@
+{
+  "sessionId": "dashboard-1779272146437",
+  "status": "stopped",
+  "stopReason": "No safe, non-repeated exploratory action is available.",
+  "currentUrl": "https://uk.staging.epcastingportal.com/my/profiles",
+  "memoryNotes": [],
+  "findingsCount": 49,
+  "generatedTestsCount": 7,
+  "generatedTests": [
+    {
+      "id": "generated-castingportal-dashboard-1779272146437-1779272284717-successful-flow",
+      "title": "navigate to https://uk.staging.epcastingportal.com/my/profiles/dashboard flow regression test",
+      "filePath": "/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779272146437/generated-tests/castingportal-dashboard-1779272146437-01-successful-flow.generated.spec.ts",
+      "status": "draft",
+      "flowCategory": "successful-flow",
+      "confidence": "high"
+    },
+    {
+      "id": "generated-castingportal-dashboard-1779272146437-1779272284717-navigation-path",
+      "title": "navigation path regression to My Profiles | Entertainment Partners",
+      "filePath": "/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779272146437/generated-tests/castingportal-dashboard-1779272146437-02-navigation-path.generated.spec.ts",
+      "status": "draft",
+      "flowCategory": "navigation-path",
+      "confidence": "high"
+    },
+    {
+      "id": "generated-castingportal-dashboard-1779272146437-1779272284717-bug-network-failure-blocked-request-https--uk.stagin",
+      "title": "Reproduce bug: Blocked network request detected",
+      "filePath": "/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779272146437/generated-tests/castingportal-dashboard-1779272146437-03-bug-network-failure-blocked-request-https--uk.stagin.generated.spec.ts",
+      "status": "draft",
+      "flowCategory": "reproduced-bug",
+      "confidence": "high"
+    },
+    {
+      "id": "generated-castingportal-dashboard-1779272146437-1779272284717-bug-explorer-https--uk.staging.epcastingportal.com-m",
+      "title": "Reproduce bug: Functional risk detected during exploration",
+      "filePath": "/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779272146437/generated-tests/castingportal-dashboard-1779272146437-04-bug-explorer-https--uk.staging.epcastingportal.com-m.generated.spec.ts",
+      "status": "draft",
+      "flowCategory": "reproduced-bug",
+      "confidence": "high"
+    },
+    {
+      "id": "generated-castingportal-dashboard-1779272146437-1779272284717-bug-console-error-step-001-new-console-error-after-a",
+      "title": "Reproduce bug: New console error after action",
+      "filePath": "/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779272146437/generated-tests/castingportal-dashboard-1779272146437-05-bug-console-error-step-001-new-console-error-after-a.generated.spec.ts",
+      "status": "draft",
+      "flowCategory": "reproduced-bug",
+      "confidence": "high"
+    },
+    {
+      "id": "generated-castingportal-dashboard-1779272146437-1779272284717-bug-network-failure-blocked-request-https--uk.stagin",
+      "title": "Reproduce bug: Blocked network request detected",
+      "filePath": "/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779272146437/generated-tests/castingportal-dashboard-1779272146437-06-bug-network-failure-blocked-request-https--uk.stagin.generated.spec.ts",
+      "status": "draft",
+      "flowCategory": "reproduced-bug",
+      "confidence": "high"
+    },
+    {
+      "id": "generated-castingportal-dashboard-1779272146437-1779272284717-bug-network-failure-polling-loop-https--uk.staging.e",
+      "title": "Reproduce bug: Repeated polling loop detected",
+      "filePath": "/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779272146437/generated-tests/castingportal-dashboard-1779272146437-07-bug-network-failure-polling-loop-https--uk.staging.e.generated.spec.ts",
+      "status": "draft",
+      "flowCategory": "reproduced-bug",
+      "confidence": "high"
+    }
+  ],
+  "activeCapabilities": {
+    "accessibility": true,
+    "network": true,
+    "visual": true,
+    "security": false,
+    "tests": true,
+    "recovery": false,
+    "learning": false,
+    "keyboard": false,
+    "multiViewport": false
+  }
+}

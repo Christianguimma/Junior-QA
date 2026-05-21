@@ -1,0 +1,126 @@
+# Exploration action failed
+
+## Overview
+
+| Field | Value |
+| --- | --- |
+| Severity | **High** |
+| Category | Functional |
+| Reproducibility | high |
+| URL | https://auth-uat.ep.com/as/authorize?client_id=17004965-b0bd-40cb-83b7-78f29e8e83c0&response_type=code&scope=ep+openid&redirect_uri=https%3A%2F%2Fuk.staging.epcastingportal.com%2Foauth%2Fep%2Fcallback%3Fsite_id%3D1 |
+| Session ID | castingportal-dashboard-1779293615431-1779293746901 |
+| Step | #1 |
+
+## Environment & Browser
+
+| Field | Value |
+| --- | --- |
+| Environment | uk-staging |
+| Browser | chromium |
+| Viewport | [object Object] |
+| Persona | uk_artist_matthew |
+
+## Timestamps
+
+| Event | Time |
+| --- | --- |
+| Session started | 2026-05-20T16:15:46.899Z |
+| Issue discovered | 2026-05-20T16:15:57.614Z |
+
+## Summary
+
+locator.fill: Error: Input of type "checkbox" cannot be filled
+Call log:
+[2m  - waiting for locator('#rememberMe').first()[22m
+[2m    - locator resolved to <input checked value="true" id="rememberMe" type="checkbox" name="rememberMe" autocomplete="off" class="form-check-input " data-id="rememberMe-input"/>[22m
+[2m    - fill("test")[22m
+[2m  - attempting fill action[22m
+[2m    - waiting for element to be visible, enabled and editable[22m
+
+
+## Steps To Reproduce
+
+1. Open https://auth-uat.ep.com/as/authorize?client_id=17004965-b0bd-40cb-83b7-78f29e8e83c0&response_type=code&scope=ep+openid&redirect_uri=https%3A%2F%2Fuk.staging.epcastingportal.com%2Foauth%2Fep%2Fcallback%3Fsite_id%3D1
+2. Execute fill on Remember Me.
+3. Compare the before and after observations.
+
+## Expected Result
+
+The form field accepts safe test data without submitting irreversible changes.
+
+## Actual Result
+
+MCP action failed.
+
+## Video Recording
+
+Session video available: [Watch recording](/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779293615431/.playwright-artifacts-0/page@426ee51beaed304b785c7547f50d767b.webm)
+
+> Video captures the entire session from start to the point where this issue was discovered.
+
+## Screenshots
+
+- [Before screenshot](/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779293615431/evidence/visual/https-auth-uat.ep.com-as-authorize-client-id-17004965-b0bd-40cb-83b7-78f29e8e83c-desktop-current.png)
+  ![Before screenshot](/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779293615431/evidence/visual/https-auth-uat.ep.com-as-authorize-client-id-17004965-b0bd-40cb-83b7-78f29e8e83c-desktop-current.png)
+- [After screenshot](/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779293615431/evidence/visual/https-auth-uat.ep.com-as-authorize-client-id-17004965-b0bd-40cb-83b7-78f29e8e83c-desktop-current.png)
+  ![After screenshot](/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779293615431/evidence/visual/https-auth-uat.ep.com-as-authorize-client-id-17004965-b0bd-40cb-83b7-78f29e8e83c-desktop-current.png)
+
+## Evidence
+
+- [Before screenshot](/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779293615431/evidence/visual/https-auth-uat.ep.com-as-authorize-client-id-17004965-b0bd-40cb-83b7-78f29e8e83c-desktop-current.png) `screenshot`
+- [After screenshot](/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779293615431/evidence/visual/https-auth-uat.ep.com-as-authorize-client-id-17004965-b0bd-40cb-83b7-78f29e8e83c-desktop-current.png) `screenshot`
+
+## Console Logs
+
+- `ERROR` Access to XMLHttpRequest at 'https://apps.pingone.com/signals/sdk/pong.css?body=H0kaJgZiVxYYAC0DFghGOyAMKhlhICBEFChmYS0kJ289eHMnLiENIXB3NklFYB1YUxANBjAAFghGJgghJFpGAQdLPw%3D%3D&e=2' from origin 'https://auth-uat.ep.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.  
+  *at https://auth-uat.ep.com/as/authorize?client_id=17004965-b0bd-40cb-83b7-78f29e8e83c0&response_type=code&scope=ep+openid&redirect_uri=https%3A%2F%2Fuk.staging.epcastingportal.com%2Foauth%2Fep%2Fcallback%3Fsite_id%3D1:0*  
+  *2026-05-20T16:15:49.805Z*
+- `WARNING` Couldn't load preload assets:  ProgressEvent  
+  *at :11*  
+  *2026-05-20T16:15:49.814Z*
+- `ERROR` Failed to load resource: net::ERR_FAILED  
+  *at https://apps.pingone.com/signals/sdk/pong.css?body=H0kaJgZiVxYYAC0DFghGOyAMKhlhICBEFChmYS0kJ289eHMnLiENIXB3NklFYB1YUxANBjAAFghGJgghJFpGAQdLPw%3D%3D&e=2:0*  
+  *2026-05-20T16:15:49.823Z*
+- `ERROR` Failed to load resource: the server responded with a status of 403 ()  
+  *at https://auth-uat.ep.com/as/tailwindcss:0*  
+  *2026-05-20T16:15:51.048Z*
+- `ERROR` Failed to load resource: the server responded with a status of 403 ()  
+  *at https://auth-uat.ep.com/as/tw-animate-css:0*  
+  *2026-05-20T16:15:51.055Z*
+
+## Failed Network Requests
+
+- `GET` https://apps.pingone.com/signals/sdk/pong.css?body=H0kaJgZiVxYYAC0DFghGOyAMKhlhICBEFChmYS0kJ289eHMnLiENIXB3NklFYB1YUxANBjAAFghGJgghJFpGAQdLPw%3D%3D&e=2 → net::ERR_FAILED
+- `GET` https://auth-uat.ep.com/as/tailwindcss → **403** — 1284ms
+- `GET` https://auth-uat.ep.com/as/tw-animate-css → **403** — 1293ms
+
+## All Network Activity (Step Context)
+
+| Method | URL | Status |
+| --- | --- | --- |
+| GET | https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500;1,600;1,700&display=swap | 200 (1318ms) |
+| GET | https://apps.pingone.com/signals/sdk/pong.css?body=H0kaJgZiVxYYAC0DFghGOyAMKhlhICBEFChmYS0kJ289eHMnLiENIXB3NklFYB1YUxANBjAAFghGJgghJFpGAQdLPw%3D%3D&e=2 | net::ERR_FAILED |
+| GET | https://auth-uat.ep.com/as/tailwindcss | 403 (1284ms) |
+| GET | https://auth-uat.ep.com/as/tw-animate-css | 403 (1293ms) |
+
+## Suspected Cause
+
+execution-failed
+
+
+
+
+## AI Investigation Notes
+
+| Field | Value |
+| --- | --- |
+| Probable cause | execution-failed |
+| Impacted functionality | General user journey continuity |
+| Reproduction stability | high |
+| Suspected ownership | unknown |
+
+Review https://auth-uat.ep.com/as/authorize?client_id=17004965-b0bd-40cb-83b7-78f29e8e83c0&response_type=code&scope=ep+openid&redirect_uri=https%3A%2F%2Fuk.staging.epcastingportal.com%2Foauth%2Fep%2Fcallback%3Fsite_id%3D1 with focus on functional. Validate both client state and server responses before assigning ownership.
+
+## Generated Playwright Tests
+
+- None recorded.

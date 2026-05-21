@@ -1,0 +1,37 @@
+{
+  "run_id": "ai-33996bbf55",
+  "goal": "Validate the user approval workflow.",
+  "started_at": "2026-05-08T14:20:00.590854Z",
+  "completed_at": "2026-05-08T14:20:04.052986Z",
+  "status": "passed",
+  "actions": [
+    {
+      "action": {
+        "action_type": "complete",
+        "description": "Stop exploration because no safe next action is available.",
+        "locators": [],
+        "value": null,
+        "url": null,
+        "key": null,
+        "timeout_ms": null,
+        "expected_text": null,
+        "rationale": "",
+        "risk": "low"
+      },
+      "success": true,
+      "message": "Action completed",
+      "screenshot_path": null,
+      "selector_used": null,
+      "elapsed_ms": 0,
+      "metadata": {}
+    }
+  ],
+  "generated_test_path": "ai-generated-tests/validate-the-user-approval-workflow.generated.spec.ts",
+  "screenshots": [
+    "ai-runs/ai-33996bbf55/screenshots/observe-001.png"
+  ],
+  "failure_analysis": null,
+  "metadata": {
+    "base_url": "https://example.com"
+  }
+}

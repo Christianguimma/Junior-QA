@@ -1,0 +1,10 @@
+[
+  {
+    "section": "Diary",
+    "targetUrl": "https://uk.staging.epcastingportal.com/my/diary",
+    "finalUrl": "https://auth-uat.ep.com/as/authorize?client_id=17004965-b0bd-40cb-83b7-78f29e8e83c0&response_type=code&scope=ep+openid&redirect_uri=https%3A%2F%2Fuk.staging.epcastingportal.com%2Foauth%2Fep%2Fcallback%3Fsite_id%3D1",
+    "title": "Loading https://uk.staging.epcastingportal.com/login?came_from=%2Fmy%2Fdiary",
+    "status": "error",
+    "issue": "Diary navigation failed: page.goto: Timeout 45000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://uk.staging.epcastingportal.com/my/diary\", waiting until \"domcontentloaded\"\u001b[22m\n"
+  }
+]

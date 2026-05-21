@@ -1,0 +1,148 @@
+{
+  "sessionId": "castingportal-dashboard-1779297864159-1779298025054",
+  "goalId": "castingportal-dashboard-1779297864159",
+  "status": "stopped",
+  "savedAt": "2026-05-20T17:28:01.031Z",
+  "stopReason": "The same page state was observed 3 times without meaningful progress.",
+  "repeatedActionsPrevented": 0,
+  "memory": {
+    "visitedUrls": [
+      "https://uk.staging.epcastingportal.com/login?came_from=%2Fmy%2Fdiary",
+      "https://auth-uat.ep.com/as/authorize?client_id=17004965-b0bd-40cb-83b7-78f29e8e83c0&response_type=code&scope=ep+openid&redirect_uri=https%3A%2F%2Fuk.staging.epcastingportal.com%2Foauth%2Fep%2Fcallback%3Fsite_id%3D1%26came_from%3D%252Fmy%252Fdiary"
+    ],
+    "exploredPages": [
+      "Login | Entertainment Partners (https://uk.staging.epcastingportal.com/login?came_from=%2Fmy%2Fdiary)",
+      "Sign On (https://auth-uat.ep.com/as/authorize?client_id=17004965-b0bd-40cb-83b7-78f29e8e83c0&response_type=code&scope=ep+openid&redirect_uri=https%3A%2F%2Fuk.staging.epcastingportal.com%2Foauth%2Fep%2Fcallback%3Fsite_id%3D1%26came_from%3D%252Fmy%252Fdiary)"
+    ],
+    "clickedElements": [],
+    "filledForms": [
+      {
+        "formKey": "https://auth-uat.ep.com/as/authorize?client_id=17004965-b0bd-40cb-83b7-78f29e8e83c0&response_type=code&scope=ep+openid&redirect_uri=https%3A%2F%2Fuk.staging.epcastingportal.com%2Foauth%2Fep%2Fcallback%3Fsite_id%3D1%26came_from%3D%252Fmy%252Fdiary::form",
+        "url": "https://auth-uat.ep.com/as/authorize?client_id=17004965-b0bd-40cb-83b7-78f29e8e83c0&response_type=code&scope=ep+openid&redirect_uri=https%3A%2F%2Fuk.staging.epcastingportal.com%2Foauth%2Fep%2Fcallback%3Fsite_id%3D1%26came_from%3D%252Fmy%252Fdiary",
+        "fieldKeys": [
+          "https://auth-uat.ep.com/as/authorize?client_id=17004965-b0bd-40cb-83b7-78f29e8e83c0&response_type=code&scope=ep+openid&redirect_uri=https%3A%2F%2Fuk.staging.epcastingportal.com%2Foauth%2Fep%2Fcallback%3Fsite_id%3D1%26came_from%3D%252Fmy%252Fdiary::fill::#rememberme"
+        ],
+        "submitted": false,
+        "timestamp": "2026-05-20T17:27:59.311Z"
+      }
+    ],
+    "submittedForms": [],
+    "testedFilters": [],
+    "testedNavigationPaths": [
+      {
+        "fromUrl": "https://uk.staging.epcastingportal.com/login?came_from=%2Fmy%2Fdiary",
+        "toUrl": "https://auth-uat.ep.com/as/authorize?client_id=17004965-b0bd-40cb-83b7-78f29e8e83c0&response_type=code&scope=ep+openid&redirect_uri=https%3A%2F%2Fuk.staging.epcastingportal.com%2Foauth%2Fep%2Fcallback%3Fsite_id%3D1%26came_from%3D%252Fmy%252Fdiary",
+        "label": "Log In",
+        "timestamp": "2026-05-20T17:27:28.094Z"
+      }
+    ],
+    "failedActions": [
+      {
+        "signature": "fill|#rememberme|remember me|test",
+        "reason": "locator.fill: Error: Input of type \"checkbox\" cannot be filled\nCall log:\n\u001b[2m  - waiting for locator('#rememberMe').first()\u001b[22m\n\u001b[2m    - locator resolved to <input checked value=\"true\" id=\"rememberMe\" type=\"checkbox\" name=\"rememberMe\" autocomplete=\"off\" class=\"form-check-input \" data-id=\"rememberMe-input\"/>\u001b[22m\n\u001b[2m    - fill(\"test\")\u001b[22m\n\u001b[2m  - attempting fill action\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and editable\u001b[22m\n",
+        "url": "https://auth-uat.ep.com/as/authorize?client_id=17004965-b0bd-40cb-83b7-78f29e8e83c0&response_type=code&scope=ep+openid&redirect_uri=https%3A%2F%2Fuk.staging.epcastingportal.com%2Foauth%2Fep%2Fcallback%3Fsite_id%3D1%26came_from%3D%252Fmy%252Fdiary",
+        "timestamp": "2026-05-20T17:28:00.966Z"
+      }
+    ],
+    "knownBugs": [
+      "accessibility:axe-color-contrast:https:-uk.staging.epcastingportal.com-login-came-from-2fmy-2fdiary:.footer-smallprint-p",
+      "accessibility:missing-accessible-name:https:-uk.staging.epcastingportal.com-login-came-from-2fmy-2fdiary:button",
+      "accessibility:link-without-useful-text:https:-uk.staging.epcastingportal.com-login-came-from-2fmy-2fdiary:a",
+      "accessibility:missing-landmark:https:-uk.staging.epcastingportal.com-login-came-from-2fmy-2fdiary:missing-main-landmark",
+      "accessibility:duplicate-accessible-name:https:-uk.staging.epcastingportal.com-login-came-from-2fmy-2fdiary:a",
+      "accessibility:low-contrast:https:-uk.staging.epcastingportal.com-login-came-from-2fmy-2fdiary:nav",
+      "accessibility:axe-landmark-one-main:https:-uk.staging.epcastingportal.com-login-came-from-2fmy-2fdiary:html",
+      "accessibility:axe-region:https:-uk.staging.epcastingportal.com-login-came-from-2fmy-2fdiary:.alert-layer",
+      "visual-anomaly:overlapping-elements:desktop:https:-uk.staging.epcastingportal.com-login-came-from-2fmy-2fdiary:html",
+      "console-error:failed-to-load-resource:-the-server-responded-with-a-status-of-403-",
+      "network-failure:performance-degradation:https:-auth-uat.ep.com-as-authorize-client-id-17004965-b0bd-40cb-83b7-78f29e8e83c0-response-type-cod",
+      "network-failure:blocked-request:https:-auth-uat.ep.com-as-authorize-client-id-17004965-b0bd-40cb-83b7-78f29e8e83c0-response-type-code-scope-",
+      "accessibility:heading-structure:https:-auth-uat.ep.com-as-authorize-client-id-17004965-b0bd-40cb-83b7-78f29e8e83c0-response-type-code-scope-",
+      "accessibility:missing-landmark:https:-auth-uat.ep.com-as-authorize-client-id-17004965-b0bd-40cb-83b7-78f29e8e83c0-response-type-code-scope-e",
+      "accessibility:axe-html-has-lang:https:-auth-uat.ep.com-as-authorize-client-id-17004965-b0bd-40cb-83b7-78f29e8e83c0-response-type-code-scope-",
+      "accessibility:axe-region:https:-auth-uat.ep.com-as-authorize-client-id-17004965-b0bd-40cb-83b7-78f29e8e83c0-response-type-code-scope-ep-open",
+      "visual-anomaly:overlapping-elements:desktop:https:-auth-uat.ep.com-as-authorize-client-id-17004965-b0bd-40cb-83b7-78f29e8e83c0-response-type",
+      "explorer:https:-auth-uat.ep.com-as-authorize-client-id-17004965-b0bd-40cb-83b7-78f29e8e83c0-response-type-code-scope-ep-",
+      "console-error:step-001:new-console-error-after-action",
+      "console-error:access-to-xmlhttprequest-at-https:-apps.pingone.com-signals-sdk-pong.css-body-h0kajgzivxyyac0dfghgoyamkhlh",
+      "console-error:failed-to-load-resource:-net::err-failed",
+      "network-failure:auth-session-issue:https:-auth-uat.ep.com-as-authorize-client-id-17004965-b0bd-40cb-83b7-78f29e8e83c0-response-type-code-sco",
+      "loop-detected:https:-auth-uat.ep.com-as-authorize-client-id-17004965-b0bd-40cb-83b7-78f29e8e83c0-response-type-code-scop",
+      "flow-failure:step-002:exploration-action-failed"
+    ],
+    "skippedRiskyActions": [],
+    "pendingAreas": [
+      "navigation",
+      "forms",
+      "settings",
+      "console-errors",
+      "network-failures"
+    ],
+    "successfulFlows": [],
+    "generatedTestRefs": [
+      "/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779297864159/generated-tests/castingportal-dashboard-1779297864159-01-bug-network-failure-performance-degradation-https--a.generated.spec.ts",
+      "/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779297864159/generated-tests/castingportal-dashboard-1779297864159-02-bug-network-failure-blocked-request-https--auth-uat..generated.spec.ts",
+      "/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779297864159/generated-tests/castingportal-dashboard-1779297864159-03-bug-explorer-https--auth-uat.ep.com-as-authorize-cli.generated.spec.ts",
+      "/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779297864159/generated-tests/castingportal-dashboard-1779297864159-04-bug-console-error-step-001-new-console-error-after-a.generated.spec.ts",
+      "/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779297864159/generated-tests/castingportal-dashboard-1779297864159-05-bug-network-failure-auth-session-issue-https--auth-u.generated.spec.ts"
+    ],
+    "interactedElements": [
+      "https://uk.staging.epcastingportal.com/login?came_from=%2Fmy%2Fdiary::navigate::log in",
+      "Log In",
+      "https://auth-uat.ep.com/as/authorize?client_id=17004965-b0bd-40cb-83b7-78f29e8e83c0&response_type=code&scope=ep+openid&redirect_uri=https%3A%2F%2Fuk.staging.epcastingportal.com%2Foauth%2Fep%2Fcallback%3Fsite_id%3D1%26came_from%3D%252Fmy%252Fdiary::fill::#rememberme",
+      "Remember Me"
+    ],
+    "findingIds": [
+      "accessibility:axe-color-contrast:https:-uk.staging.epcastingportal.com-login-came-from-2fmy-2fdiary:.footer-smallprint-p",
+      "accessibility:missing-accessible-name:https:-uk.staging.epcastingportal.com-login-came-from-2fmy-2fdiary:button",
+      "accessibility:link-without-useful-text:https:-uk.staging.epcastingportal.com-login-came-from-2fmy-2fdiary:a",
+      "accessibility:missing-landmark:https:-uk.staging.epcastingportal.com-login-came-from-2fmy-2fdiary:missing-main-landmark",
+      "accessibility:duplicate-accessible-name:https:-uk.staging.epcastingportal.com-login-came-from-2fmy-2fdiary:a",
+      "accessibility:low-contrast:https:-uk.staging.epcastingportal.com-login-came-from-2fmy-2fdiary:nav",
+      "accessibility:axe-landmark-one-main:https:-uk.staging.epcastingportal.com-login-came-from-2fmy-2fdiary:html",
+      "accessibility:axe-region:https:-uk.staging.epcastingportal.com-login-came-from-2fmy-2fdiary:.alert-layer",
+      "visual-anomaly:overlapping-elements:desktop:https:-uk.staging.epcastingportal.com-login-came-from-2fmy-2fdiary:html",
+      "console-error:failed-to-load-resource:-the-server-responded-with-a-status-of-403-",
+      "network-failure:performance-degradation:https:-auth-uat.ep.com-as-authorize-client-id-17004965-b0bd-40cb-83b7-78f29e8e83c0-response-type-cod",
+      "network-failure:blocked-request:https:-auth-uat.ep.com-as-authorize-client-id-17004965-b0bd-40cb-83b7-78f29e8e83c0-response-type-code-scope-",
+      "accessibility:heading-structure:https:-auth-uat.ep.com-as-authorize-client-id-17004965-b0bd-40cb-83b7-78f29e8e83c0-response-type-code-scope-",
+      "accessibility:missing-landmark:https:-auth-uat.ep.com-as-authorize-client-id-17004965-b0bd-40cb-83b7-78f29e8e83c0-response-type-code-scope-e",
+      "accessibility:axe-html-has-lang:https:-auth-uat.ep.com-as-authorize-client-id-17004965-b0bd-40cb-83b7-78f29e8e83c0-response-type-code-scope-",
+      "accessibility:axe-region:https:-auth-uat.ep.com-as-authorize-client-id-17004965-b0bd-40cb-83b7-78f29e8e83c0-response-type-code-scope-ep-open",
+      "visual-anomaly:overlapping-elements:desktop:https:-auth-uat.ep.com-as-authorize-client-id-17004965-b0bd-40cb-83b7-78f29e8e83c0-response-type",
+      "explorer:https:-auth-uat.ep.com-as-authorize-client-id-17004965-b0bd-40cb-83b7-78f29e8e83c0-response-type-code-scope-ep-",
+      "console-error:step-001:new-console-error-after-action",
+      "console-error:access-to-xmlhttprequest-at-https:-apps.pingone.com-signals-sdk-pong.css-body-h0kajgzivxyyac0dfghgoyamkhlh",
+      "console-error:failed-to-load-resource:-net::err-failed",
+      "network-failure:auth-session-issue:https:-auth-uat.ep.com-as-authorize-client-id-17004965-b0bd-40cb-83b7-78f29e8e83c0-response-type-code-sco",
+      "loop-detected:https:-auth-uat.ep.com-as-authorize-client-id-17004965-b0bd-40cb-83b7-78f29e8e83c0-response-type-code-scop",
+      "flow-failure:step-002:exploration-action-failed"
+    ],
+    "notes": [
+      "The same page state was observed 3 times without meaningful progress."
+    ]
+  },
+  "coverage": {
+    "pagesVisited": 4,
+    "uniquePagesVisited": 2,
+    "interactiveElementsSeen": 7,
+    "interactiveElementsExplored": 0,
+    "explorationPercentage": 0,
+    "formsEncountered": 3,
+    "formsTested": 1,
+    "filtersTested": 0,
+    "findingsCount": 24,
+    "blockedFlows": 0,
+    "exploredAreas": [
+      "forms",
+      "navigation",
+      "console-errors",
+      "network-failures"
+    ],
+    "unexploredAreas": [
+      "settings"
+    ]
+  },
+  "findingsCount": 24,
+  "generatedTestsCount": 5
+}

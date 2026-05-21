@@ -1,0 +1,63 @@
+{
+  "sessionId": "dashboard-1779280586591",
+  "status": "stopped",
+  "stopReason": "No safe, non-repeated exploratory action is available.",
+  "currentUrl": "https://us.staging.epcastingportal.com/my/profiles",
+  "memoryNotes": [],
+  "findingsCount": 24,
+  "generatedTestsCount": 5,
+  "sectionSweep": [],
+  "generatedTests": [
+    {
+      "id": "generated-castingportal-dashboard-1779280586591-1779280715453-bug-network-failure-blocked-request-https--us.stagin",
+      "title": "Reproduce bug: Blocked network request detected",
+      "filePath": "/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779280586591/generated-tests/castingportal-dashboard-1779280586591-01-bug-network-failure-blocked-request-https--us.stagin.generated.spec.ts",
+      "status": "draft",
+      "flowCategory": "reproduced-bug",
+      "confidence": "high"
+    },
+    {
+      "id": "generated-castingportal-dashboard-1779280586591-1779280715453-bug-explorer-https--us.staging.epcastingportal.com-m",
+      "title": "Reproduce bug: Functional risk detected during exploration",
+      "filePath": "/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779280586591/generated-tests/castingportal-dashboard-1779280586591-02-bug-explorer-https--us.staging.epcastingportal.com-m.generated.spec.ts",
+      "status": "draft",
+      "flowCategory": "reproduced-bug",
+      "confidence": "high"
+    },
+    {
+      "id": "generated-castingportal-dashboard-1779280586591-1779280715453-bug-network-failure-unexpected-redirect-https--us.st",
+      "title": "Reproduce bug: Unexpected redirect detected",
+      "filePath": "/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779280586591/generated-tests/castingportal-dashboard-1779280586591-03-bug-network-failure-unexpected-redirect-https--us.st.generated.spec.ts",
+      "status": "draft",
+      "flowCategory": "reproduced-bug",
+      "confidence": "high"
+    },
+    {
+      "id": "generated-castingportal-dashboard-1779280586591-1779280715453-bug-network-failure-polling-loop-https--us.staging.e",
+      "title": "Reproduce bug: Repeated polling loop detected",
+      "filePath": "/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779280586591/generated-tests/castingportal-dashboard-1779280586591-04-bug-network-failure-polling-loop-https--us.staging.e.generated.spec.ts",
+      "status": "draft",
+      "flowCategory": "reproduced-bug",
+      "confidence": "high"
+    },
+    {
+      "id": "generated-castingportal-dashboard-1779280586591-1779280715453-bug-flow-failure-step-002-navigation-did-not-change",
+      "title": "Reproduce bug: Navigation did not change URL",
+      "filePath": "/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779280586591/generated-tests/castingportal-dashboard-1779280586591-05-bug-flow-failure-step-002-navigation-did-not-change.generated.spec.ts",
+      "status": "draft",
+      "flowCategory": "reproduced-bug",
+      "confidence": "high"
+    }
+  ],
+  "activeCapabilities": {
+    "accessibility": true,
+    "network": true,
+    "visual": true,
+    "security": false,
+    "tests": true,
+    "recovery": true,
+    "learning": true,
+    "keyboard": false,
+    "multiViewport": false
+  }
+}

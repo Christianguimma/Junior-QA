@@ -1,0 +1,21 @@
+{
+  "sessionId": "dashboard-1779205567720",
+  "status": "stopped",
+  "stopReason": "The same page state was observed 3 times without meaningful progress.",
+  "currentUrl": "https://uk.staging.epcastingportal.com/my/profiles",
+  "memoryNotes": [
+    "The same page state was observed 3 times without meaningful progress."
+  ],
+  "findingsCount": 49,
+  "activeCapabilities": {
+    "accessibility": true,
+    "network": true,
+    "visual": true,
+    "security": false,
+    "tests": true,
+    "recovery": false,
+    "learning": false,
+    "keyboard": false,
+    "multiViewport": false
+  }
+}

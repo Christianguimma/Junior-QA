@@ -1,0 +1,15 @@
+import { test, expect } from '@playwright/test';
+
+test("Reproduce bug: New console error after action", async ({ page }) => {
+  // Verified interaction history: navigate to https://uk.staging.epcastingportal.com/my/profiles
+  test.info().annotations.push({ type: 'source exploratory session', description: "castingportal-dashboard-1779273506145-1779273663595" }, { type: 'generated timestamp', description: "2026-05-20T10:41:08.018Z" }, { type: 'flow category', description: "reproduced-bug" }, { type: 'confidence', description: "high" });
+  const consoleErrors: string[] = [];
+  page.on('console', (message) => {
+    if (message.type() === 'error') consoleErrors.push(message.text());
+  });
+  await page.goto("https://uk.staging.epcastingportal.com/my/profiles", { waitUntil: "domcontentloaded" });
+  await expect(page).toHaveURL("https://uk.staging.epcastingportal.com/my/profiles");
+  await expect(page).toHaveTitle("My Profiles | Entertainment Partners");
+  await expect(page.getByText(/1 new console errors\./i).first()).toBeVisible();
+  expect(consoleErrors.some((message) => message.includes("Failed to load resource: net::ERR_FAILED"))).toBeTruthy();
+});

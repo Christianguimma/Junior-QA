@@ -1,0 +1,327 @@
+{
+  "run_id": "ai-89f6cb636b",
+  "goal": "Explore login with the email af+beta@mailinator.com and password ***",
+  "started_at": "2026-05-08T16:17:36.692145Z",
+  "completed_at": "2026-05-08T16:17:58.871008Z",
+  "status": "timed_out",
+  "actions": [
+    {
+      "action": {
+        "action_type": "click",
+        "description": "Click Log In Log In",
+        "locators": [
+          {
+            "strategy": "text",
+            "value": "Log In",
+            "role": null,
+            "name": null,
+            "confidence": 0.9,
+            "source": "dom"
+          },
+          {
+            "strategy": "text",
+            "value": "Log In",
+            "role": null,
+            "name": null,
+            "confidence": 0.9,
+            "source": "dom"
+          },
+          {
+            "strategy": "text",
+            "value": "Log In",
+            "role": null,
+            "name": null,
+            "confidence": 0.65,
+            "source": "dom"
+          },
+          {
+            "strategy": "css",
+            "value": "a",
+            "role": null,
+            "name": null,
+            "confidence": 0.55,
+            "source": "dom"
+          }
+        ],
+        "value": null,
+        "url": null,
+        "key": null,
+        "timeout_ms": null,
+        "expected_text": null,
+        "sensitive": false,
+        "rationale": "Heuristic control discovery ranked actionable elements above layout containers.",
+        "risk": "low"
+      },
+      "success": true,
+      "message": "Action completed",
+      "screenshot_path": null,
+      "selector_used": {
+        "strategy": "text",
+        "value": "Log In",
+        "role": null,
+        "name": null,
+        "confidence": 0.9,
+        "source": "dom"
+      },
+      "playwright_command": "locator('text:Log In').click()",
+      "elapsed_ms": 4099,
+      "metadata": {}
+    },
+    {
+      "action": {
+        "action_type": "fill",
+        "description": "Fill name@company.com",
+        "locators": [
+          {
+            "strategy": "placeholder",
+            "value": "name@company.com",
+            "role": null,
+            "name": null,
+            "confidence": 0.8,
+            "source": "dom"
+          },
+          {
+            "strategy": "placeholder",
+            "value": "name@company.com",
+            "role": null,
+            "name": null,
+            "confidence": 0.8,
+            "source": "dom"
+          },
+          {
+            "strategy": "css",
+            "value": "#email",
+            "role": null,
+            "name": null,
+            "confidence": 0.55,
+            "source": "dom"
+          }
+        ],
+        "value": "af+beta@mailinator.com",
+        "url": null,
+        "key": null,
+        "timeout_ms": null,
+        "expected_text": null,
+        "sensitive": false,
+        "rationale": "",
+        "risk": "low"
+      },
+      "success": true,
+      "message": "Action completed",
+      "screenshot_path": null,
+      "selector_used": {
+        "strategy": "placeholder",
+        "value": "name@company.com",
+        "role": null,
+        "name": null,
+        "confidence": 0.8,
+        "source": "dom"
+      },
+      "playwright_command": "locator('placeholder:name@company.com').fill('af+beta@mailinator.com')",
+      "elapsed_ms": 53,
+      "metadata": {}
+    },
+    {
+      "action": {
+        "action_type": "click",
+        "description": "Click Continue Continue",
+        "locators": [
+          {
+            "strategy": "text",
+            "value": "Continue",
+            "role": null,
+            "name": null,
+            "confidence": 0.9,
+            "source": "dom"
+          },
+          {
+            "strategy": "text",
+            "value": "Continue",
+            "role": null,
+            "name": null,
+            "confidence": 0.65,
+            "source": "dom"
+          },
+          {
+            "strategy": "css",
+            "value": "#btnSignon",
+            "role": null,
+            "name": null,
+            "confidence": 0.55,
+            "source": "dom"
+          }
+        ],
+        "value": null,
+        "url": null,
+        "key": null,
+        "timeout_ms": null,
+        "expected_text": null,
+        "sensitive": false,
+        "rationale": "Heuristic control discovery ranked actionable elements above layout containers.",
+        "risk": "low"
+      },
+      "success": true,
+      "message": "Action completed",
+      "screenshot_path": null,
+      "selector_used": {
+        "strategy": "text",
+        "value": "Continue",
+        "role": null,
+        "name": null,
+        "confidence": 0.9,
+        "source": "dom"
+      },
+      "playwright_command": "locator('text:Continue').click()",
+      "elapsed_ms": 2632,
+      "metadata": {}
+    },
+    {
+      "action": {
+        "action_type": "fill",
+        "description": "Fill Enter Password",
+        "locators": [
+          {
+            "strategy": "placeholder",
+            "value": "Enter Password",
+            "role": null,
+            "name": null,
+            "confidence": 0.8,
+            "source": "dom"
+          },
+          {
+            "strategy": "css",
+            "value": "#password",
+            "role": null,
+            "name": null,
+            "confidence": 0.55,
+            "source": "dom"
+          }
+        ],
+        "value": "***",
+        "url": null,
+        "key": null,
+        "timeout_ms": null,
+        "expected_text": "***",
+        "sensitive": true,
+        "rationale": "",
+        "risk": "low"
+      },
+      "success": true,
+      "message": "Action completed",
+      "screenshot_path": null,
+      "selector_used": {
+        "strategy": "placeholder",
+        "value": "Enter Password",
+        "role": null,
+        "name": null,
+        "confidence": 0.8,
+        "source": "dom"
+      },
+      "playwright_command": "locator('placeholder:Enter Password').fill('***')",
+      "elapsed_ms": 15,
+      "metadata": {}
+    },
+    {
+      "action": {
+        "action_type": "click",
+        "description": "Click Sign in Sign in",
+        "locators": [
+          {
+            "strategy": "text",
+            "value": "Sign in",
+            "role": null,
+            "name": null,
+            "confidence": 0.9,
+            "source": "dom"
+          },
+          {
+            "strategy": "text",
+            "value": "Sign in",
+            "role": null,
+            "name": null,
+            "confidence": 0.65,
+            "source": "dom"
+          },
+          {
+            "strategy": "css",
+            "value": "#btnSignon",
+            "role": null,
+            "name": null,
+            "confidence": 0.55,
+            "source": "dom"
+          }
+        ],
+        "value": null,
+        "url": null,
+        "key": null,
+        "timeout_ms": null,
+        "expected_text": null,
+        "sensitive": false,
+        "rationale": "Heuristic control discovery ranked actionable elements above layout containers.",
+        "risk": "low"
+      },
+      "success": true,
+      "message": "Action completed",
+      "screenshot_path": null,
+      "selector_used": {
+        "strategy": "text",
+        "value": "Sign in",
+        "role": null,
+        "name": null,
+        "confidence": 0.9,
+        "source": "dom"
+      },
+      "playwright_command": "locator('text:Sign in').click()",
+      "elapsed_ms": 2568,
+      "metadata": {}
+    }
+  ],
+  "generated_test_path": "ai-generated-tests/explore-login-with-the-email-af-beta-mailinator-com-and-password.generated.spec.ts",
+  "screenshots": [
+    "ai-runs/ai-89f6cb636b/screenshots/observe-001.png",
+    "ai-runs/ai-89f6cb636b/screenshots/observe-002.png",
+    "ai-runs/ai-89f6cb636b/screenshots/observe-003.png",
+    "ai-runs/ai-89f6cb636b/screenshots/observe-004.png",
+    "ai-runs/ai-89f6cb636b/screenshots/observe-005.png"
+  ],
+  "page_summaries": [
+    "Login | Entertainment Partners - https://uk.staging.epcastingportal.com/login",
+    "Sign On - https://auth-uat.ep.com/as/authorize?client_id=17004965-b0bd-40cb-83b7-78f29e8e83c0&response_type=code&scope=ep+openid&redirect_uri=https%3A%2F%2Fuk.staging.epcastingportal.com%2Foauth%2Fep%2Fcallback%3Fsite_id%3D1",
+    "Sign On - https://auth-uat.ep.com/as/authorize?client_id=17004965-b0bd-40cb-83b7-78f29e8e83c0&response_type=code&scope=ep+openid&redirect_uri=https%3A%2F%2Fuk.staging.epcastingportal.com%2Foauth%2Fep%2Fcallback%3Fsite_id%3D1",
+    "Sign On - https://auth-uat.ep.com/as/authorize?client_id=17004965-b0bd-40cb-83b7-78f29e8e83c0&response_type=code&scope=ep+openid&redirect_uri=https%3A%2F%2Fuk.staging.epcastingportal.com%2Foauth%2Fep%2Fcallback%3Fsite_id%3D1",
+    "Sign On - https://auth-uat.ep.com/as/authorize?client_id=17004965-b0bd-40cb-83b7-78f29e8e83c0&response_type=code&scope=ep+openid&redirect_uri=https%3A%2F%2Fuk.staging.epcastingportal.com%2Foauth%2Fep%2Fcallback%3Fsite_id%3D1"
+  ],
+  "detected_anomalies": [
+    "Potential overlay or busy indicator detected.",
+    "Potential overlay or busy indicator detected.",
+    "Potential overlay or busy indicator detected.",
+    "Potential overlay or busy indicator detected."
+  ],
+  "console_errors": [
+    "error: Failed to load resource: the server responded with a status of 403 ()",
+    "warning: WARNING: Too many active WebGL contexts. Oldest context will be lost.",
+    "warning: [.WebGL-0x114001e7000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+  ],
+  "network_errors": [
+    "GET https://auth-uat.ep.com/as/tailwindcss failed: net::ERR_ABORTED",
+    "GET https://auth-uat.ep.com/as/tw-animate-css failed: net::ERR_ABORTED"
+  ],
+  "failure_analysis": {
+    "summary": "Maximum action count reached before validation completed.",
+    "likely_causes": [
+      "Workflow objective was not conclusively reached",
+      "Authentication or test data prerequisite may be missing",
+      "Dynamic overlay, iframe, or canvas interaction may require OmniParser fallback"
+    ],
+    "suggested_regression_areas": [
+      "Authentication and role-based access",
+      "Approval workflow state transitions",
+      "Form validation and submission controls",
+      "Notification and confirmation messaging"
+    ],
+    "impacted_components": []
+  },
+  "metadata": {
+    "base_url": "https://uk.staging.epcastingportal.com/login"
+  }
+}

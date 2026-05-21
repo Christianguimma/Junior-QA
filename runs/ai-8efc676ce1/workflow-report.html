@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8" />
+<title>AI Workflow Report - ai-8efc676ce1</title>
+<style>body{font-family:Arial,sans-serif;margin:32px;color:#202124}table{border-collapse:collapse;width:100%}th,td{border:1px solid #d9dce1;padding:8px;vertical-align:top;font-size:13px}th{background:#f4f6f8;text-align:left}code,pre{white-space:pre-wrap;word-break:break-word}</style>
+</head><body>
+<h1>AI Workflow Report</h1>
+<p><strong>Goal:</strong> as an artist login and explore the casting portal</p>
+<p><strong>Status:</strong> timed_out | <strong>Run:</strong> ai-8efc676ce1</p>
+<p><strong>Generated test:</strong> ai-generated-tests/as-an-artist-login-and-explore-the-casting-portal.generated.spec.ts</p>
+<h2>SDET Review Summary</h2>
+<pre>{
+  &quot;environment&quot;: &quot;https://uk.staging.epcastingportal.com/login&quot;,
+  &quot;started_at&quot;: &quot;2026-05-08 16:25:22.461455+00:00&quot;,
+  &quot;completed_at&quot;: &quot;2026-05-08 16:25:36.980182+00:00&quot;,
+  &quot;status&quot;: &quot;timed_out&quot;
+}</pre>
+<h2>Action Timeline</h2>
+<table><thead><tr><th>#</th><th>Action</th><th>Description</th><th>Status</th><th>Message</th><th>Playwright Command</th><th>Selector</th><th>Screenshot</th></tr></thead><tbody><tr><td>1</td><td>click</td><td>Click Log In Log In</td><td>PASS</td><td>Action completed</td><td><code>locator(&#x27;text:Log In&#x27;).click()</code></td><td><code>{&quot;strategy&quot;: &quot;text&quot;, &quot;value&quot;: &quot;Log In&quot;, &quot;role&quot;: null, &quot;name&quot;: null, &quot;confidence&quot;: 0.9, &quot;source&quot;: &quot;dom&quot;}</code></td><td></td></tr><tr><td>2</td><td>fill</td><td>Fill name@company.com</td><td>PASS</td><td>Action completed</td><td><code>locator(&#x27;placeholder:name@company.com&#x27;).fill(&#x27;ukcasting+user1234@ep-uk.testinator.com&#x27;)</code></td><td><code>{&quot;strategy&quot;: &quot;placeholder&quot;, &quot;value&quot;: &quot;name@company.com&quot;, &quot;role&quot;: null, &quot;name&quot;: null, &quot;confidence&quot;: 0.8, &quot;source&quot;: &quot;dom&quot;}</code></td><td></td></tr><tr><td>3</td><td>click</td><td>Click Continue Continue</td><td>PASS</td><td>Action completed</td><td><code>locator(&#x27;text:Continue&#x27;).click()</code></td><td><code>{&quot;strategy&quot;: &quot;text&quot;, &quot;value&quot;: &quot;Continue&quot;, &quot;role&quot;: null, &quot;name&quot;: null, &quot;confidence&quot;: 0.9, &quot;source&quot;: &quot;dom&quot;}</code></td><td></td></tr></tbody></table>
+<h2>Page Summaries</h2><pre>[
+  &quot;Login | Entertainment Partners - https://uk.staging.epcastingportal.com/login&quot;,
+  &quot;Sign On - https://auth-uat.ep.com/as/authorize?client_id=17004965-b0bd-40cb-83b7-78f29e8e83c0&amp;response_type=code&amp;scope=ep+openid&amp;redirect_uri=https%3A%2F%2Fuk.staging.epcastingportal.com%2Foauth%2Fep%2Fcallback%3Fsite_id%3D1&quot;,
+  &quot;Sign On - https://auth-uat.ep.com/as/authorize?client_id=17004965-b0bd-40cb-83b7-78f29e8e83c0&amp;response_type=code&amp;scope=ep+openid&amp;redirect_uri=https%3A%2F%2Fuk.staging.epcastingportal.com%2Foauth%2Fep%2Fcallback%3Fsite_id%3D1&quot;
+]</pre>
+<h2>Detected Anomalies</h2><pre>[
+  &quot;Potential overlay or busy indicator detected.&quot;
+]</pre>
+<h2>Console Errors</h2><pre>[
+  &quot;error: Failed to load resource: the server responded with a status of 403 ()&quot;,
+  &quot;warning: WARNING: Too many active WebGL contexts. Oldest context will be lost.&quot;,
+  &quot;warning: [.WebGL-0x10c001ed000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels&quot;
+]</pre>
+<h2>Network Errors</h2><pre>[
+  &quot;GET https://auth-uat.ep.com/as/tailwindcss failed: net::ERR_ABORTED&quot;,
+  &quot;GET https://auth-uat.ep.com/as/tw-animate-css failed: net::ERR_ABORTED&quot;
+]</pre>
+<h2>Failure Analysis and Regression Suggestions</h2><pre>{
+  &quot;summary&quot;: &quot;Maximum action count reached before validation completed.&quot;,
+  &quot;likely_causes&quot;: [
+    &quot;Workflow objective was not conclusively reached&quot;,
+    &quot;Authentication or test data prerequisite may be missing&quot;,
+    &quot;Dynamic overlay, iframe, or canvas interaction may require OmniParser fallback&quot;
+  ],
+  &quot;suggested_regression_areas&quot;: [
+    &quot;Authentication and role-based access&quot;,
+    &quot;Approval workflow state transitions&quot;,
+    &quot;Form validation and submission controls&quot;,
+    &quot;Notification and confirmation messaging&quot;
+  ],
+  &quot;impacted_components&quot;: []
+}</pre>
+</body></html>

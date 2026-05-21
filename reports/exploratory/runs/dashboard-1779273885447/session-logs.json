@@ -1,0 +1,18 @@
+[
+  "[PLAN] Goal plan: 4 capabilities active — Accessibility audit (WCAG 2.1), Visual capture & screenshot replay, Network & API monitoring, Playwright test generation",
+  "[AUTH] Credentials: ✓ resolved for uk_artist_matthew on uk-staging",
+  "[2026-05-20T10:44:45.452Z] [RUNNER] Spawning exploration worker. Target: https://uk.staging.epcastingportal.com",
+  "[2026-05-20T10:44:45.452Z] [BROWSER] Opening headed Chromium window for live exploration",
+  "[2026-05-20T10:44:45.452Z] [GOAL] Log in as a UK artist and explore all navigation sections using mcp and playwright agents — Diary, Payments, Schedule, C",
+  "[2026-05-20T10:44:45.457Z] [AI] Provider: ollama — model: llama3",
+  "[2026-05-20T10:44:45.648Z] [GOAL] # Autonomous Exploration Directive  ## Primary Objective Log in as a UK artist and explore all navigation sections using mcp and playwright agents — Diary, Payments, Schedule, Contracts, Inbox — check\n[CAPABILITIES] ♿ Accessibility · 📸 Screenshots · 📡 Network · 🧪 Test generation\nCURRENT_ACTION:Initialising exploration for https://uk.staging.epcastingportal.com\nCURRENT_URL:https://uk.staging.epcastingportal.com",
+  "[2026-05-20T10:44:47.150Z] Running 1 test using 1 worker",
+  "[2026-05-20T10:44:47.741Z] \u001b[1A\u001b[2K[1/1] [chromium] › tests/exploratory/live-browser-exploration.harness.spec.ts:149:5 › live browser exploration harness",
+  "[2026-05-20T10:44:49.818Z] \u001b[1A\u001b[2K",
+  "[2026-05-20T10:44:49.818Z] [chromium] › tests/exploratory/live-browser-exploration.harness.spec.ts:149:5 › live browser exploration harness\nCURRENT_URL:https://uk.staging.epcastingportal.com/login\n\n\u001b[1A\u001b[2KCURRENT_ACTION:Page loaded — checking for login\n\n\u001b[1A\u001b[2KCURRENT_ACTION:Logging in as ukcasting+user1234@ep-uk.testinator.com",
+  "[2026-05-20T10:46:27.374Z] \u001b[1A\u001b[2K",
+  "[2026-05-20T10:46:27.374Z] CURRENT_URL:https://auth-uat.ep.com/as/authorize?client_id=17004965-b0bd-40cb-83b7-78f29e8e83c0&response_type=code&scope=ep+openid&redirect_uri=https%3A%2F%2Fuk.staging.epcastingportal.com%2Foauth%2Fep%2Fcallback%3Fsite_id%3D1",
+  "[2026-05-20T10:46:43.552Z] \u001b[1A\u001b[2K",
+  "[2026-05-20T10:46:43.552Z] CURRENT_URL:https://auth-uat.ep.com/as/authorize?client_id=17004965-b0bd-40cb-83b7-78f29e8e83c0&response_type=code&scope=ep+openid&redirect_uri=https%3A%2F%2Fuk.staging.epcastingportal.com%2Foauth%2Fep%2Fcallback%3Fsite_id%3D1",
+  "[2026-05-20T10:47:28.083Z] [RUNNER] Process exited with code null"
+]

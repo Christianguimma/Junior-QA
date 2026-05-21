@@ -1,0 +1,14 @@
+{
+  "sessionId": "dashboard-1779273096644",
+  "goalId": "castingportal-dashboard-1779273096644",
+  "status": "failed",
+  "savedAt": "2026-05-20T10:33:54.739Z",
+  "stopReason": "Playwright channel closed while the test was ending after a slow authenticated setup.",
+  "currentUrl": "https://uk.staging.epcastingportal.com",
+  "memoryNotes": [
+    "Playwright channel closed while the test was ending after a slow authenticated setup."
+  ],
+  "findingsCount": 0,
+  "generatedTestsCount": 0,
+  "generatedTests": []
+}

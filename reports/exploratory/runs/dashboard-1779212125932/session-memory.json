@@ -1,0 +1,21 @@
+{
+  "sessionId": "dashboard-1779212125932",
+  "status": "stopped",
+  "stopReason": "No safe, non-repeated exploratory action is available.",
+  "currentUrl": "https://uk.staging.epcastingportal.com/login",
+  "memoryNotes": [],
+  "findingsCount": 2,
+  "generatedTestsCount": 0,
+  "generatedTests": [],
+  "activeCapabilities": {
+    "accessibility": true,
+    "network": true,
+    "visual": true,
+    "security": false,
+    "tests": true,
+    "recovery": false,
+    "learning": false,
+    "keyboard": false,
+    "multiViewport": false
+  }
+}

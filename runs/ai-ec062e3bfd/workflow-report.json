@@ -1,0 +1,37 @@
+{
+  "run_id": "ai-ec062e3bfd",
+  "goal": "login as a production accountant and inspect voucher workflow",
+  "started_at": "2026-05-08T16:48:38.760408Z",
+  "completed_at": "2026-05-08T16:48:38.761467Z",
+  "status": "blocked",
+  "actions": [],
+  "generated_test_path": "ai-generated-tests/login-as-a-production-accountant-and-inspect-voucher-workflow.generated.spec.ts",
+  "screenshots": [],
+  "page_summaries": [],
+  "detected_anomalies": [],
+  "console_errors": [],
+  "network_errors": [],
+  "failure_analysis": {
+    "summary": "Missing credentials for requested role: production accountant. Configure the role user and passKey in the existing framework credential resources.",
+    "likely_causes": [
+      "Workflow objective was not conclusively reached",
+      "Authentication or test data prerequisite may be missing",
+      "Dynamic overlay, iframe, or canvas interaction may require OmniParser fallback"
+    ],
+    "suggested_regression_areas": [
+      "Role-based authentication setup",
+      "Credential passKey configuration",
+      "Environment-specific user mapping"
+    ],
+    "impacted_components": []
+  },
+  "metadata": {
+    "base_url": "https://uk.staging.epcastingportal.com/login",
+    "requested_role": "production accountant",
+    "authenticated_role": null,
+    "credential_source": null,
+    "credential_country": null,
+    "credential_username": "***",
+    "credential_pass_key": "***"
+  }
+}

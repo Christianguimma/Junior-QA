@@ -1,0 +1,16 @@
+{
+  "sessionId": "debug-uk-artist-1779203506328",
+  "status": "stopped",
+  "findingsCount": 13,
+  "activeCapabilities": {
+    "accessibility": false,
+    "network": true,
+    "visual": false,
+    "security": true,
+    "tests": false,
+    "recovery": false,
+    "learning": false,
+    "keyboard": true,
+    "multiViewport": false
+  }
+}

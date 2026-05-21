@@ -1,0 +1,20 @@
+[
+  "[PLAN] Goal plan: 4 capabilities active — Accessibility audit (WCAG 2.1), Visual capture & screenshot replay, Network & API monitoring, Playwright test generation",
+  "[AUTH] Credentials: ✓ resolved for uk_artist_matthew on uk-staging",
+  "[2026-05-19T17:56:45.593Z] [RUNNER] Spawning exploration worker. Target: https://uk.staging.epcastingportal.com",
+  "[2026-05-19T17:56:45.593Z] [BROWSER] Opening headed Chromium window for live exploration",
+  "[2026-05-19T17:56:45.593Z] [GOAL] Log in as a UK artist and explore all navigation sections — Diary, Payments, Schedule, Contracts, Inbox — checking for e",
+  "[2026-05-19T17:56:45.599Z] [AI] Provider: gemini — model: gemini-2.0-flash",
+  "[2026-05-19T17:56:45.969Z] [GOAL] # Autonomous Exploration Directive  ## Primary Objective Log in as a UK artist and explore all navigation sections — Diary, Payments, Schedule, Contracts, Inbox — checking for errors, broken links, an\n[CAPABILITIES] ♿ Accessibility · 📸 Screenshots · 📡 Network · 🧪 Test generation\nCURRENT_ACTION:Initialising exploration for https://uk.staging.epcastingportal.com\nCURRENT_URL:https://uk.staging.epcastingportal.com",
+  "[2026-05-19T17:56:51.335Z] Running 1 test using 1 worker",
+  "[2026-05-19T17:56:53.087Z] \u001b[1A\u001b[2K[1/1] [chromium] › tests/exploratory/live-browser-exploration.harness.spec.ts:149:5 › live browser exploration harness",
+  "[2026-05-19T17:57:05.736Z] \u001b[1A\u001b[2K",
+  "[2026-05-19T17:57:05.765Z] [chromium] › tests/exploratory/live-browser-exploration.harness.spec.ts:149:5 › live browser exploration harness\nCURRENT_URL:https://uk.staging.epcastingportal.com/login\n\n\u001b[1A\u001b[2KCURRENT_ACTION:Page loaded — checking for login\n\n\u001b[1A\u001b[2KCURRENT_ACTION:Logging in as ukcasting+user1234@ep-uk.testinator.com",
+  "[2026-05-19T17:57:09.358Z] \u001b[1A\u001b[2K[AUTH] Login form not found on this page — proceeding without authentication",
+  "[2026-05-19T17:57:09.365Z] \u001b[1A\u001b[2KCURRENT_ACTION:Waiting for page to stabilise…",
+  "[2026-05-19T17:57:10.389Z] \u001b[1A\u001b[2K",
+  "[2026-05-19T17:57:10.410Z] 1) [chromium] › tests/exploratory/live-browser-exploration.harness.spec.ts:149:5 › live browser exploration harness \n\n    Error: page.waitForTimeout: Target page, context or browser has been closed\n\n      307 |   await page.waitForLoadState('networkidle', { timeout: 20000 }).catch(() => undefined);\n      308 |   // Extra wait so client-side routing finishes\n    > 309 |   await page.waitForTimeout(2000);\n          |              ^\n      310 |   console.log(`CURRENT_URL:${page.url()}`);\n      311 |   console.log(`CURRENT_ACTION:Starting exploration at ${page.url()}`);\n      312 |\n        at /Users/christian/Desktop/qa-automation/castingportal/ai_agent/tests/exploratory/live-browser-exploration.harness.spec.ts:309:14\n\n    attachment #1: video (video/webm) ──────────────────────────────────────────────────────────────\n    reports/exploratory/runs/dashboard-1779213405585/exploratory-live-browser-e-513f4-browser-exploration-harness-chromium/video.webm\n    ────────────────────────────────────────────────────────────────────────────────────────────────\n\n    Error Context: reports/exploratory/runs/dashboard-1779213405585/exploratory-live-browser-e-513f4-browser-exploration-harness-chromium/error-context.md",
+  "[2026-05-19T17:57:10.775Z] \u001b[1A\u001b[2K",
+  "[2026-05-19T17:57:10.777Z] 1 failed\n    [chromium] › tests/exploratory/live-browser-exploration.harness.spec.ts:149:5 › live browser exploration harness",
+  "[2026-05-19T17:57:11.570Z] [RUNNER] Process exited with code 1"
+]

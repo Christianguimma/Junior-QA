@@ -1,0 +1,21 @@
+{
+  "sessionId": "debug-auth-1779205182245",
+  "status": "failed",
+  "stopReason": "page.evaluate: Execution context was destroyed, most likely because of a navigation",
+  "currentUrl": "https://auth-uat.ep.com/as/authorize?client_id=17004965-b0bd-40cb-83b7-78f29e8e83c0&response_type=code&scope=ep+openid&redirect_uri=https%3A%2F%2Fuk.staging.epcastingportal.com%2Foauth%2Fep%2Fcallback%3Fsite_id%3D1",
+  "memoryNotes": [
+    "page.evaluate: Execution context was destroyed, most likely because of a navigation"
+  ],
+  "findingsCount": 0,
+  "activeCapabilities": {
+    "accessibility": false,
+    "network": false,
+    "visual": false,
+    "security": true,
+    "tests": false,
+    "recovery": false,
+    "learning": false,
+    "keyboard": true,
+    "multiViewport": false
+  }
+}

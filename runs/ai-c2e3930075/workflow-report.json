@@ -1,0 +1,264 @@
+{
+  "run_id": "ai-c2e3930075",
+  "goal": "Validate the user approval workflow.",
+  "started_at": "2026-05-08T14:32:37.885060Z",
+  "completed_at": "2026-05-08T14:32:40.695203Z",
+  "status": "failed",
+  "actions": [
+    {
+      "action": {
+        "action_type": "click",
+        "description": "Click faq login faq login",
+        "locators": [
+          {
+            "strategy": "role",
+            "value": "navigation",
+            "role": "navigation",
+            "name": "FAQ Login",
+            "confidence": 0.9,
+            "source": "accessibility"
+          },
+          {
+            "strategy": "text",
+            "value": "FAQ Login",
+            "role": null,
+            "name": null,
+            "confidence": 0.65,
+            "source": "dom"
+          },
+          {
+            "strategy": "css",
+            "value": "nav",
+            "role": null,
+            "name": null,
+            "confidence": 0.55,
+            "source": "dom"
+          }
+        ],
+        "value": null,
+        "url": null,
+        "key": null,
+        "timeout_ms": null,
+        "expected_text": null,
+        "rationale": "Heuristic control discovery.",
+        "risk": "low"
+      },
+      "success": false,
+      "message": "'Locator' object is not callable",
+      "screenshot_path": "ai-runs/ai-c2e3930075/screenshots/failure-1778250760223.png",
+      "selector_used": null,
+      "elapsed_ms": 38,
+      "metadata": {}
+    },
+    {
+      "action": {
+        "action_type": "click",
+        "description": "Click faq login faq login",
+        "locators": [
+          {
+            "strategy": "role",
+            "value": "navigation",
+            "role": "navigation",
+            "name": "FAQ Login",
+            "confidence": 0.9,
+            "source": "accessibility"
+          },
+          {
+            "strategy": "text",
+            "value": "FAQ Login",
+            "role": null,
+            "name": null,
+            "confidence": 0.65,
+            "source": "dom"
+          },
+          {
+            "strategy": "css",
+            "value": "nav",
+            "role": null,
+            "name": null,
+            "confidence": 0.55,
+            "source": "dom"
+          }
+        ],
+        "value": null,
+        "url": null,
+        "key": null,
+        "timeout_ms": null,
+        "expected_text": null,
+        "rationale": "Heuristic control discovery.",
+        "risk": "low"
+      },
+      "success": false,
+      "message": "'Locator' object is not callable",
+      "screenshot_path": "ai-runs/ai-c2e3930075/screenshots/failure-1778250760324.png",
+      "selector_used": null,
+      "elapsed_ms": 38,
+      "metadata": {}
+    },
+    {
+      "action": {
+        "action_type": "click",
+        "description": "Click faq login faq login",
+        "locators": [
+          {
+            "strategy": "role",
+            "value": "navigation",
+            "role": "navigation",
+            "name": "FAQ Login",
+            "confidence": 0.9,
+            "source": "accessibility"
+          },
+          {
+            "strategy": "text",
+            "value": "FAQ Login",
+            "role": null,
+            "name": null,
+            "confidence": 0.65,
+            "source": "dom"
+          },
+          {
+            "strategy": "css",
+            "value": "nav",
+            "role": null,
+            "name": null,
+            "confidence": 0.55,
+            "source": "dom"
+          }
+        ],
+        "value": null,
+        "url": null,
+        "key": null,
+        "timeout_ms": null,
+        "expected_text": null,
+        "rationale": "Heuristic control discovery.",
+        "risk": "low"
+      },
+      "success": false,
+      "message": "'Locator' object is not callable",
+      "screenshot_path": "ai-runs/ai-c2e3930075/screenshots/failure-1778250760434.png",
+      "selector_used": null,
+      "elapsed_ms": 79,
+      "metadata": {}
+    },
+    {
+      "action": {
+        "action_type": "click",
+        "description": "Click faq login faq login",
+        "locators": [
+          {
+            "strategy": "role",
+            "value": "navigation",
+            "role": "navigation",
+            "name": "FAQ Login",
+            "confidence": 0.9,
+            "source": "accessibility"
+          },
+          {
+            "strategy": "text",
+            "value": "FAQ Login",
+            "role": null,
+            "name": null,
+            "confidence": 0.65,
+            "source": "dom"
+          },
+          {
+            "strategy": "css",
+            "value": "nav",
+            "role": null,
+            "name": null,
+            "confidence": 0.55,
+            "source": "dom"
+          }
+        ],
+        "value": null,
+        "url": null,
+        "key": null,
+        "timeout_ms": null,
+        "expected_text": null,
+        "rationale": "Heuristic control discovery.",
+        "risk": "low"
+      },
+      "success": false,
+      "message": "'Locator' object is not callable",
+      "screenshot_path": "ai-runs/ai-c2e3930075/screenshots/failure-1778250760583.png",
+      "selector_used": null,
+      "elapsed_ms": 27,
+      "metadata": {}
+    },
+    {
+      "action": {
+        "action_type": "click",
+        "description": "Click faq login faq login",
+        "locators": [
+          {
+            "strategy": "role",
+            "value": "navigation",
+            "role": "navigation",
+            "name": "FAQ Login",
+            "confidence": 0.9,
+            "source": "accessibility"
+          },
+          {
+            "strategy": "text",
+            "value": "FAQ Login",
+            "role": null,
+            "name": null,
+            "confidence": 0.65,
+            "source": "dom"
+          },
+          {
+            "strategy": "css",
+            "value": "nav",
+            "role": null,
+            "name": null,
+            "confidence": 0.55,
+            "source": "dom"
+          }
+        ],
+        "value": null,
+        "url": null,
+        "key": null,
+        "timeout_ms": null,
+        "expected_text": null,
+        "rationale": "Heuristic control discovery.",
+        "risk": "low"
+      },
+      "success": false,
+      "message": "'Locator' object is not callable",
+      "screenshot_path": "ai-runs/ai-c2e3930075/screenshots/failure-1778250760658.png",
+      "selector_used": null,
+      "elapsed_ms": 36,
+      "metadata": {}
+    }
+  ],
+  "generated_test_path": "ai-generated-tests/validate-the-user-approval-workflow.generated.spec.ts",
+  "screenshots": [
+    "ai-runs/ai-c2e3930075/screenshots/observe-001.png",
+    "ai-runs/ai-c2e3930075/screenshots/observe-002.png",
+    "ai-runs/ai-c2e3930075/screenshots/observe-003.png",
+    "ai-runs/ai-c2e3930075/screenshots/observe-004.png",
+    "ai-runs/ai-c2e3930075/screenshots/observe-005.png"
+  ],
+  "failure_analysis": {
+    "summary": "Maximum consecutive failure limit reached.",
+    "likely_causes": [
+      "Selector drift or inaccessible control",
+      "Authentication or test data prerequisite may be missing",
+      "Dynamic overlay, iframe, or canvas interaction may require OmniParser fallback"
+    ],
+    "suggested_regression_areas": [
+      "Authentication and role-based access",
+      "Approval workflow state transitions",
+      "Form validation and submission controls",
+      "Notification and confirmation messaging"
+    ],
+    "impacted_components": [
+      "FAQ Login",
+      "nav",
+      "navigation"
+    ]
+  },
+  "metadata": {
+    "base_url": "https://uk.staging.epcastingportal.com/login"
+  }
+}

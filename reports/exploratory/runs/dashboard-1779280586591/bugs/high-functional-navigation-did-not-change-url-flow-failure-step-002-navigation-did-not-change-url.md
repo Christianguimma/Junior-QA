@@ -1,0 +1,140 @@
+# Navigation did not change URL
+
+## Overview
+
+| Field | Value |
+| --- | --- |
+| Severity | **High** |
+| Category | Functional |
+| Reproducibility | high |
+| URL | https://us.staging.epcastingportal.com/my/profiles |
+| Session ID | castingportal-dashboard-1779280586591-1779280715453 |
+| Step | #2 |
+
+## Environment & Browser
+
+| Field | Value |
+| --- | --- |
+| Environment | us-staging |
+| Browser | chromium |
+| Viewport | [object Object] |
+| Persona | us_artist_amy |
+
+## Timestamps
+
+| Event | Time |
+| --- | --- |
+| Session started | 2026-05-20T12:38:35.453Z |
+| Issue discovered | 2026-05-20T12:38:37.103Z |
+
+## Summary
+
+The navigate action completed but the after-observation URL did not change.
+
+## Steps To Reproduce
+
+1. Open https://us.staging.epcastingportal.com/my/profiles
+2. Execute navigate on Dashboard.
+3. Compare the before and after observations.
+
+## Expected Result
+
+The action navigates or reveals a user-relevant area without performing destructive work.
+
+## Actual Result
+
+navigate executed by MCP client.
+
+## Video Recording
+
+Session video available: [Watch recording](/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779280586591/.playwright-artifacts-0/page@c4a0fdd6af501777329e05c013312841.webm)
+
+> Video captures the entire session from start to the point where this issue was discovered.
+
+## Screenshots
+
+- [Before screenshot](/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779280586591/evidence/visual/https-us.staging.epcastingportal.com-my-profiles-desktop-current.png)
+  ![Before screenshot](/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779280586591/evidence/visual/https-us.staging.epcastingportal.com-my-profiles-desktop-current.png)
+- [After screenshot](/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779280586591/evidence/visual/https-us.staging.epcastingportal.com-my-profiles-desktop-current.png)
+  ![After screenshot](/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779280586591/evidence/visual/https-us.staging.epcastingportal.com-my-profiles-desktop-current.png)
+
+## Evidence
+
+- [Before screenshot](/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779280586591/evidence/visual/https-us.staging.epcastingportal.com-my-profiles-desktop-current.png) `screenshot`
+- [After screenshot](/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779280586591/evidence/visual/https-us.staging.epcastingportal.com-my-profiles-desktop-current.png) `screenshot`
+
+## Console Logs
+
+- `WARNING` Couldn't load preload assets:  ProgressEvent  
+  *at :11*  
+  *2026-05-20T12:38:36.427Z*
+- `ERROR` Failed to load resource: net::ERR_FAILED  
+  *at https://js.epcastingportal.com/ce42bc3d1ad3b31eb7a24801eed3fc21/js/lib_doNothing_ts-lib_modal_tsx-views_profile_index_js-node_modules_scriptjs_dist_script_js.css:0*  
+  *2026-05-20T12:38:36.427Z*
+- `WARNING` Couldn't load preload assets:  ProgressEvent  
+  *at :11*  
+  *2026-05-20T12:38:36.752Z*
+- `ERROR` Failed to load resource: net::ERR_FAILED  
+  *at https://js.epcastingportal.com/ce42bc3d1ad3b31eb7a24801eed3fc21/js/lib_doNothing_ts-lib_modal_tsx-views_profile_index_js-node_modules_scriptjs_dist_script_js.css:0*  
+  *2026-05-20T12:38:36.753Z*
+- `ERROR` Failed to load resource: net::ERR_FAILED  
+  *at https://js.epcastingportal.com/ce42bc3d1ad3b31eb7a24801eed3fc21/js/views_profile_containers_MyProfilesPage_tsx.css:0*  
+  *2026-05-20T12:38:36.781Z*
+
+## Failed Network Requests
+
+- `GET` https://js.epcastingportal.com/ce42bc3d1ad3b31eb7a24801eed3fc21/js/lib_doNothing_ts-lib_modal_tsx-views_profile_index_js-node_modules_scriptjs_dist_script_js.css → net::ERR_FAILED
+- `GET` https://js.epcastingportal.com/ce42bc3d1ad3b31eb7a24801eed3fc21/js/views_profile_containers_MyProfilesPage_tsx.css → net::ERR_FAILED
+- `GET` https://js.epcastingportal.com/ce42bc3d1ad3b31eb7a24801eed3fc21/js/lib_doNothing_ts-lib_modal_tsx-views_profile_index_js-node_modules_scriptjs_dist_script_js.css → net::ERR_FAILED
+- `GET` https://js.epcastingportal.com/ce42bc3d1ad3b31eb7a24801eed3fc21/js/views_profile_containers_MyProfilesPage_tsx.css → net::ERR_FAILED
+
+## All Network Activity (Step Context)
+
+| Method | URL | Status |
+| --- | --- | --- |
+| GET | https://us.staging.epcastingportal.com/my/profiles | 200 (281ms) |
+| GET | https://www.google-analytics.com/analytics.js | 200 (1ms) |
+| GET | https://js.sentry-cdn.com/e3467ef5969f43819a562b48df716530.min.js | 200 |
+| GET | https://css.epcastingportal.com/1.0.14/index.css | 200 |
+| GET | https://js.epcastingportal.com/ce42bc3d1ad3b31eb7a24801eed3fc21/js/theme/pop/main.css | 200 |
+| GET | https://css.epcastingportal.com/basscss/basscss.min.css | 200 |
+| GET | https://js.epcastingportal.com/ce42bc3d1ad3b31eb7a24801eed3fc21/js/theme/entertainment-partners/styleGuideOverrides.css | 200 |
+| GET | https://css.epcastingportal.com/fonts/Roboto/index.css | 200 |
+| GET | https://css.epcastingportal.com/fonts/Mulish/index.css | 200 |
+| GET | https://css.epcastingportal.com/MaterialIcons/MaterialIcons.css | 200 |
+| GET | https://css.epcastingportal.com/font-awesome/v5.6.3/all.css | 200 |
+| GET | https://js.epcastingportal.com/ce42bc3d1ad3b31eb7a24801eed3fc21/js/main.css | 200 |
+| GET | https://static.us.staging.epcastingportal.com/us/pop/images/logo.png | 200 |
+| GET | https://js.epcastingportal.com/ce42bc3d1ad3b31eb7a24801eed3fc21/js/main.js | 200 |
+| GET | https://css.epcastingportal.com/fonts/Mulish/1Ptvg83HX_SGhgqk3wotYKNnBQ.woff2 | 200 (2ms) |
+| GET | https://js.epcastingportal.com/ce42bc3d1ad3b31eb7a24801eed3fc21/js/vendors-node_modules_react-redux_dist_react-redux_mjs.js | 200 (3ms) |
+| GET | https://js.epcastingportal.com/ce42bc3d1ad3b31eb7a24801eed3fc21/js/vendors-node_modules_reduxjs_toolkit_dist_redux-toolkit_modern_mjs.js | 200 (2ms) |
+| GET | https://js.epcastingportal.com/ce42bc3d1ad3b31eb7a24801eed3fc21/js/vendors-node_modules_redux-devtools-extension_index_js-node_modules_redux-saga_dist_redux-sag-376652.js | 200 (7ms) |
+| GET | https://js.epcastingportal.com/ce42bc3d1ad3b31eb7a24801eed3fc21/js/modules_crud_reducers_index_js.js | 200 (7ms) |
+| GET | https://js.epcastingportal.com/ce42bc3d1ad3b31eb7a24801eed3fc21/js/store_index_js.js | 200 (6ms) |
+
+## Suspected Cause
+
+Navigation may have been intercepted, blocked, or routed to the same page.
+
+
+
+
+## AI Investigation Notes
+
+| Field | Value |
+| --- | --- |
+| Probable cause | Navigation may have been intercepted, blocked, or routed to the same page. |
+| Impacted functionality | General user journey continuity |
+| Reproduction stability | high |
+| Suspected ownership | unknown |
+
+Review https://us.staging.epcastingportal.com/my/profiles with focus on functional. Validate both client state and server responses before assigning ownership.
+
+## Generated Playwright Tests
+
+- /Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779280586591/generated-tests/castingportal-dashboard-1779280586591-01-bug-network-failure-blocked-request-https--us.stagin.generated.spec.ts (draft, confidence: high)
+- /Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779280586591/generated-tests/castingportal-dashboard-1779280586591-02-bug-explorer-https--us.staging.epcastingportal.com-m.generated.spec.ts (draft, confidence: high)
+- /Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779280586591/generated-tests/castingportal-dashboard-1779280586591-03-bug-network-failure-unexpected-redirect-https--us.st.generated.spec.ts (draft, confidence: high)
+- /Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779280586591/generated-tests/castingportal-dashboard-1779280586591-04-bug-network-failure-polling-loop-https--us.staging.e.generated.spec.ts (draft, confidence: high)
+- /Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779280586591/generated-tests/castingportal-dashboard-1779280586591-05-bug-flow-failure-step-002-navigation-did-not-change.generated.spec.ts (draft, confidence: high)

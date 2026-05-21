@@ -1,0 +1,133 @@
+# Missing accessible name
+
+## Overview
+
+| Field | Value |
+| --- | --- |
+| Severity | **Medium** |
+| Category | Accessibility |
+| Reproducibility | high |
+| URL | https://auth-uat.ep.com/as/authorize?client_id=17004965-b0bd-40cb-83b7-78f29e8e83c0&response_type=code&scope=ep+openid&redirect_uri=https%3A%2F%2Fuk.staging.epcastingportal.com%2Foauth%2Fep%2Fcallback%3Fsite_id%3D1 |
+| Session ID | castingportal-debug-uk-artist-1779203506328-1779203559048 |
+| Step | #1 |
+
+## Environment & Browser
+
+| Field | Value |
+| --- | --- |
+| Environment | local |
+| Browser | chromium |
+| Viewport | [object Object] |
+| Persona | uk_artist_matthew |
+
+## Timestamps
+
+| Event | Time |
+| --- | --- |
+| Session started | 2026-05-19T15:12:39.047Z |
+| Issue discovered | 2026-05-19T15:12:40.800Z |
+
+## Summary
+
+Visible button has no meaningful accessible name.
+
+## Steps To Reproduce
+
+1. Open https://auth-uat.ep.com/as/authorize?client_id=17004965-b0bd-40cb-83b7-78f29e8e83c0&response_type=code&scope=ep+openid&redirect_uri=https%3A%2F%2Fuk.staging.epcastingportal.com%2Foauth%2Fep%2Fcallback%3Fsite_id%3D1
+2. Inspect #btnSignon.
+
+## Expected Result
+
+The control meets WCAG expectations for name, role, value, keyboard access, and visual presentation.
+
+## Actual Result
+
+Visible button has no meaningful accessible name.
+
+## Video Recording
+
+- No video recording available for this session.
+  Enable **Screenshot capture** in the Command Center → Advanced Settings to record sessions.
+
+## Screenshots
+
+- [Screenshot](/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/debug-uk-artist-1779203506328/evidence/001-standalone-https-auth-uat.ep.com-as-authorize-client-id-17004965-b0bd-40cb-83b7-78f29e8e83c.png)
+  ![Screenshot](/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/debug-uk-artist-1779203506328/evidence/001-standalone-https-auth-uat.ep.com-as-authorize-client-id-17004965-b0bd-40cb-83b7-78f29e8e83c.png)
+- [Before screenshot](/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/debug-uk-artist-1779203506328/evidence/001-standalone-https-auth-uat.ep.com-as-authorize-client-id-17004965-b0bd-40cb-83b7-78f29e8e83c.png)
+  ![Before screenshot](/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/debug-uk-artist-1779203506328/evidence/001-standalone-https-auth-uat.ep.com-as-authorize-client-id-17004965-b0bd-40cb-83b7-78f29e8e83c.png)
+- [After screenshot](/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/debug-uk-artist-1779203506328/evidence/001-standalone-https-auth-uat.ep.com-as-authorize-client-id-17004965-b0bd-40cb-83b7-78f29e8e83c.png)
+  ![After screenshot](/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/debug-uk-artist-1779203506328/evidence/001-standalone-https-auth-uat.ep.com-as-authorize-client-id-17004965-b0bd-40cb-83b7-78f29e8e83c.png)
+
+## Evidence
+
+- [Screenshot](/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/debug-uk-artist-1779203506328/evidence/001-standalone-https-auth-uat.ep.com-as-authorize-client-id-17004965-b0bd-40cb-83b7-78f29e8e83c.png) `screenshot`
+- [Before screenshot](/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/debug-uk-artist-1779203506328/evidence/001-standalone-https-auth-uat.ep.com-as-authorize-client-id-17004965-b0bd-40cb-83b7-78f29e8e83c.png) `screenshot`
+- [After screenshot](/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/debug-uk-artist-1779203506328/evidence/001-standalone-https-auth-uat.ep.com-as-authorize-client-id-17004965-b0bd-40cb-83b7-78f29e8e83c.png) `screenshot`
+
+## Console Logs
+
+- `ERROR` Access to XMLHttpRequest at 'https://apps.pingone.com/signals/sdk/pong.css?body=H0kaJgZiVxYYAC0DFghGOyAMKhlhICBEFChmYS0kJ289eHMnLiENIXB3NklFYB1YUxANBjAAFghGJgghJFpGAQdLPw%3D%3D&e=2' from origin 'https://auth-uat.ep.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.  
+  *at https://auth-uat.ep.com/as/authorize?client_id=17004965-b0bd-40cb-83b7-78f29e8e83c0&response_type=code&scope=ep+openid&redirect_uri=https%3A%2F%2Fuk.staging.epcastingportal.com%2Foauth%2Fep%2Fcallback%3Fsite_id%3D1:0*  
+  *2026-05-19T15:12:39.262Z*
+- `WARNING` Couldn't load preload assets:  ProgressEvent  
+  *at :11*  
+  *2026-05-19T15:12:39.262Z*
+- `ERROR` Failed to load resource: net::ERR_FAILED  
+  *at https://apps.pingone.com/signals/sdk/pong.css?body=H0kaJgZiVxYYAC0DFghGOyAMKhlhICBEFChmYS0kJ289eHMnLiENIXB3NklFYB1YUxANBjAAFghGJgghJFpGAQdLPw%3D%3D&e=2:0*  
+  *2026-05-19T15:12:39.263Z*
+- `DEBUG` apiRoot=https://auth-uat.ep.com was provided  
+  *at https://assets.pingone.com/davinci/latest/davinci.js:5*  
+  *2026-05-19T15:12:40.838Z*
+- `DEBUG` Set daVinciBaseUrl=https://auth-uat.ep.com/davinci  
+  *at https://assets.pingone.com/davinci/latest/davinci.js:5*  
+  *2026-05-19T15:12:40.839Z*
+- `DEBUG` Fetching apiPath=https://auth-uat.ep.com/davinci/connections/867ed4363b2bc21c860085ad2baa817d/capabilities/customHTMLTemplate  
+  *at https://assets.pingone.com/davinci/latest/davinci.js:5*  
+  *2026-05-19T15:12:40.839Z*
+
+## Failed Network Requests
+
+- `GET` https://apps.pingone.com/signals/sdk/pong.css?body=H0kaJgZiVxYYAC0DFghGOyAMKhlhICBEFChmYS0kJ289eHMnLiENIXB3NklFYB1YUxANBjAAFghGJgghJFpGAQdLPw%3D%3D&e=2 → net::ERR_FAILED
+
+## All Network Activity (Step Context)
+
+| Method | URL | Status |
+| --- | --- | --- |
+| GET | https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500;1,600;1,700&display=swap | 200 (50ms) |
+| GET | https://apps.pingone.com/signals/sdk/pong.css?body=H0kaJgZiVxYYAC0DFghGOyAMKhlhICBEFChmYS0kJ289eHMnLiENIXB3NklFYB1YUxANBjAAFghGJgghJFpGAQdLPw%3D%3D&e=2 | net::ERR_FAILED |
+| POST | https://auth-uat.ep.com/davinci/connections/867ed4363b2bc21c860085ad2baa817d/capabilities/customHTMLTemplate | ? |
+
+## Suspected Cause
+
+Provide visible text, aria-label, aria-labelledby, or an associated label element.
+
+
+
+## Accessibility Details
+
+| Field | Value |
+| --- | --- |
+| WCAG reference | WCAG 2.2 4.1.2 Name, Role, Value |
+| Issue type | missing-accessible-name |
+| Affected selector | #btnSignon |
+| Affected role | button |
+| Affected name |  |
+
+### Recommendation
+
+Provide visible text, aria-label, aria-labelledby, or an associated label element.
+
+## AI Investigation Notes
+
+| Field | Value |
+| --- | --- |
+| Probable cause | Accessible name, role, label, or keyboard semantics are likely incomplete. |
+| Impacted functionality | Inclusive access to core UI workflows |
+| Reproduction stability | high |
+| Suspected ownership | frontend |
+
+Review https://auth-uat.ep.com/as/authorize?client_id=17004965-b0bd-40cb-83b7-78f29e8e83c0&response_type=code&scope=ep+openid&redirect_uri=https%3A%2F%2Fuk.staging.epcastingportal.com%2Foauth%2Fep%2Fcallback%3Fsite_id%3D1 with focus on accessibility. Reproduce in browser with DOM/state inspection and component ownership mapping. Suggested fix direction: Provide visible text, aria-label, aria-labelledby, or an associated label element.
+
+## Generated Playwright Tests
+
+- None recorded.

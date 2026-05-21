@@ -1,0 +1,24 @@
+{
+  "sessionId": "dashboard-1779293615431",
+  "status": "stopped",
+  "stopReason": "The same page state was observed 4 times without meaningful progress.",
+  "currentUrl": "https://auth-uat.ep.com/as/authorize?client_id=17004965-b0bd-40cb-83b7-78f29e8e83c0&response_type=code&scope=ep+openid&redirect_uri=https%3A%2F%2Fuk.staging.epcastingportal.com%2Foauth%2Fep%2Fcallback%3Fsite_id%3D1",
+  "memoryNotes": [
+    "The same page state was observed 4 times without meaningful progress."
+  ],
+  "findingsCount": 17,
+  "generatedTestsCount": 0,
+  "sectionSweep": [],
+  "generatedTests": [],
+  "activeCapabilities": {
+    "accessibility": true,
+    "network": true,
+    "visual": true,
+    "security": false,
+    "tests": true,
+    "recovery": false,
+    "learning": false,
+    "keyboard": false,
+    "multiViewport": false
+  }
+}

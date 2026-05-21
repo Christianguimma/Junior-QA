@@ -1,0 +1,163 @@
+# <ul> and <ol> must only directly contain <li>, <script> or <template> elements
+
+## Overview
+
+| Field | Value |
+| --- | --- |
+| Severity | **High** |
+| Category | Accessibility |
+| Reproducibility | high |
+| URL | https://uk.staging.epcastingportal.com/my/profiles# |
+| Session ID | castingportal-dashboard-1779272146437-1779272284717 |
+| Step | #2 |
+
+## Environment & Browser
+
+| Field | Value |
+| --- | --- |
+| Environment | uk-staging |
+| Browser | chromium |
+| Viewport | [object Object] |
+| Persona | uk_artist_matthew |
+
+## Timestamps
+
+| Event | Time |
+| --- | --- |
+| Session started | 2026-05-20T10:18:04.717Z |
+| Issue discovered | 2026-05-20T10:18:06.803Z |
+
+## Summary
+
+Fix all of the following:
+  List element has direct children that are not allowed: [role=presentation]
+
+## Steps To Reproduce
+
+1. Open https://uk.staging.epcastingportal.com/my/profiles#
+2. Inspect .nav-tabs.
+
+## Expected Result
+
+The control meets WCAG expectations for name, role, value, keyboard access, and visual presentation.
+
+## Actual Result
+
+Fix all of the following:
+  List element has direct children that are not allowed: [role=presentation]
+
+## Video Recording
+
+Session video available: [Watch recording](/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779272146437/.playwright-artifacts-0/page@526d3b40857d07365e31a976d16c4e6f.webm)
+
+> Video captures the entire session from start to the point where this issue was discovered.
+
+## Screenshots
+
+- [Screenshot](/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779272146437/evidence/visual/https-uk.staging.epcastingportal.com-my-profiles-desktop-current.png)
+  ![Screenshot](/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779272146437/evidence/visual/https-uk.staging.epcastingportal.com-my-profiles-desktop-current.png)
+- [Before screenshot](/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779272146437/evidence/visual/https-uk.staging.epcastingportal.com-my-profiles-desktop-current.png)
+  ![Before screenshot](/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779272146437/evidence/visual/https-uk.staging.epcastingportal.com-my-profiles-desktop-current.png)
+- [After screenshot](/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779272146437/evidence/visual/https-uk.staging.epcastingportal.com-my-profiles-desktop-current.png)
+  ![After screenshot](/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779272146437/evidence/visual/https-uk.staging.epcastingportal.com-my-profiles-desktop-current.png)
+
+## Evidence
+
+- [Screenshot](/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779272146437/evidence/visual/https-uk.staging.epcastingportal.com-my-profiles-desktop-current.png) `screenshot`
+- [Before screenshot](/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779272146437/evidence/visual/https-uk.staging.epcastingportal.com-my-profiles-desktop-current.png) `screenshot`
+- [After screenshot](/Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779272146437/evidence/visual/https-uk.staging.epcastingportal.com-my-profiles-desktop-current.png) `screenshot`
+
+## Console Logs
+
+- `WARNING` Couldn't load preload assets:  ProgressEvent  
+  *at :11*  
+  *2026-05-20T10:18:05.059Z*
+- `ERROR` Failed to load resource: net::ERR_FAILED  
+  *at https://js.epcastingportal.com/5027fa0a46f0665d1a254e14b7920913/js/views_casting_portal_my_application_hub_index_ts-components_MissingFieldsList_css-components_-d620a1.css:0*  
+  *2026-05-20T10:18:05.060Z*
+- `WARNING` Couldn't load preload assets:  ProgressEvent  
+  *at :11*  
+  *2026-05-20T10:18:05.850Z*
+- `ERROR` Failed to load resource: net::ERR_FAILED  
+  *at https://js.epcastingportal.com/5027fa0a46f0665d1a254e14b7920913/js/lib_doNothing_ts-lib_modal_tsx-views_profile_index_js-node_modules_scriptjs_dist_script_js.css:0*  
+  *2026-05-20T10:18:05.851Z*
+- `WARNING` Couldn't load preload assets:  ProgressEvent  
+  *at :11*  
+  *2026-05-20T10:18:06.268Z*
+- `ERROR` Failed to load resource: net::ERR_FAILED  
+  *at https://js.epcastingportal.com/5027fa0a46f0665d1a254e14b7920913/js/lib_doNothing_ts-lib_modal_tsx-views_profile_index_js-node_modules_scriptjs_dist_script_js.css:0*  
+  *2026-05-20T10:18:06.268Z*
+
+## Failed Network Requests
+
+- `GET` https://js.epcastingportal.com/5027fa0a46f0665d1a254e14b7920913/js/views_casting_portal_my_application_hub_index_ts-components_MissingFieldsList_css-components_-d620a1.css → net::ERR_FAILED
+- `GET` https://js.epcastingportal.com/5027fa0a46f0665d1a254e14b7920913/js/lib_doNothing_ts-lib_modal_tsx-views_profile_index_js-node_modules_scriptjs_dist_script_js.css → net::ERR_FAILED
+- `GET` https://js.epcastingportal.com/5027fa0a46f0665d1a254e14b7920913/js/views_profile_containers_MyProfilesPage_tsx.css → net::ERR_FAILED
+- `GET` https://js.epcastingportal.com/5027fa0a46f0665d1a254e14b7920913/js/lib_doNothing_ts-lib_modal_tsx-views_profile_index_js-node_modules_scriptjs_dist_script_js.css → net::ERR_FAILED
+- `GET` https://js.epcastingportal.com/5027fa0a46f0665d1a254e14b7920913/js/views_profile_containers_MyProfilesPage_tsx.css → net::ERR_FAILED
+
+## All Network Activity (Step Context)
+
+| Method | URL | Status |
+| --- | --- | --- |
+| GET | https://js.epcastingportal.com/5027fa0a46f0665d1a254e14b7920913/js/views_casting_portal_my_application_hub_index_ts-components_MissingFieldsList_css-components_-d620a1.css | net::ERR_FAILED |
+| GET | https://uk.staging.epcastingportal.com/my/profiles | 200 (122ms) |
+| GET | https://www.google-analytics.com/analytics.js | 200 |
+| GET | https://js.sentry-cdn.com/e3467ef5969f43819a562b48df716530.min.js | 200 |
+| GET | https://css.epcastingportal.com/1.0.14/index.css | 200 |
+| GET | https://js.epcastingportal.com/5027fa0a46f0665d1a254e14b7920913/js/theme/pop/main.css | 200 |
+| GET | https://css.epcastingportal.com/basscss/basscss.min.css | 200 |
+| GET | https://js.epcastingportal.com/5027fa0a46f0665d1a254e14b7920913/js/theme/entertainment-partners/styleGuideOverrides.css | 200 |
+| GET | https://css.epcastingportal.com/fonts/Roboto/index.css | 200 |
+| GET | https://css.epcastingportal.com/fonts/Mulish/index.css | 200 |
+| GET | https://css.epcastingportal.com/MaterialIcons/MaterialIcons.css | 200 |
+| GET | https://css.epcastingportal.com/font-awesome/v5.6.3/all.css | 200 |
+| GET | https://js.epcastingportal.com/5027fa0a46f0665d1a254e14b7920913/js/main.css | 200 |
+| GET | https://static.uk.staging.epcastingportal.com/uk/pop/images/logo.png | 200 |
+| GET | https://js.epcastingportal.com/5027fa0a46f0665d1a254e14b7920913/js/main.js | 200 |
+| GET | https://css.epcastingportal.com/fonts/Mulish/1Ptvg83HX_SGhgqk3wotYKNnBQ.woff2 | 200 |
+| GET | https://css.epcastingportal.com/font-awesome/webfonts/fa-solid-900.woff2 | 200 |
+| GET | https://js.epcastingportal.com/5027fa0a46f0665d1a254e14b7920913/js/vendors-node_modules_react-redux_dist_react-redux_mjs.js | 200 |
+| GET | https://js.epcastingportal.com/5027fa0a46f0665d1a254e14b7920913/js/vendors-node_modules_reduxjs_toolkit_dist_redux-toolkit_modern_mjs.js | 200 |
+| GET | https://js.epcastingportal.com/5027fa0a46f0665d1a254e14b7920913/js/vendors-node_modules_redux-devtools-extension_index_js-node_modules_redux-saga_dist_redux-sag-376652.js | 200 |
+
+## Suspected Cause
+
+<ul> and <ol> must only directly contain <li>, <script> or <template> elements
+
+
+
+## Accessibility Details
+
+| Field | Value |
+| --- | --- |
+| WCAG reference | wcag2a |
+| Issue type | axe-list |
+| Affected selector | .nav-tabs |
+| Affected role |  |
+| Affected name |  |
+
+### Recommendation
+
+<ul> and <ol> must only directly contain <li>, <script> or <template> elements
+
+## AI Investigation Notes
+
+| Field | Value |
+| --- | --- |
+| Probable cause | Accessible name, role, label, or keyboard semantics are likely incomplete. |
+| Impacted functionality | Inclusive access to core UI workflows |
+| Reproduction stability | high |
+| Suspected ownership | frontend |
+
+Review https://uk.staging.epcastingportal.com/my/profiles# with focus on accessibility. Reproduce in browser with DOM/state inspection and component ownership mapping. Suggested fix direction: <ul> and <ol> must only directly contain <li>, <script> or <template> elements
+
+## Generated Playwright Tests
+
+- /Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779272146437/generated-tests/castingportal-dashboard-1779272146437-01-successful-flow.generated.spec.ts (draft, confidence: high)
+- /Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779272146437/generated-tests/castingportal-dashboard-1779272146437-02-navigation-path.generated.spec.ts (draft, confidence: high)
+- /Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779272146437/generated-tests/castingportal-dashboard-1779272146437-03-bug-network-failure-blocked-request-https--uk.stagin.generated.spec.ts (draft, confidence: high)
+- /Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779272146437/generated-tests/castingportal-dashboard-1779272146437-04-bug-explorer-https--uk.staging.epcastingportal.com-m.generated.spec.ts (draft, confidence: high)
+- /Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779272146437/generated-tests/castingportal-dashboard-1779272146437-05-bug-console-error-step-001-new-console-error-after-a.generated.spec.ts (draft, confidence: high)
+- /Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779272146437/generated-tests/castingportal-dashboard-1779272146437-06-bug-network-failure-blocked-request-https--uk.stagin.generated.spec.ts (draft, confidence: high)
+- /Users/christian/Desktop/qa-automation/castingportal/ai_agent/reports/exploratory/runs/dashboard-1779272146437/generated-tests/castingportal-dashboard-1779272146437-07-bug-network-failure-polling-loop-https--uk.staging.e.generated.spec.ts (draft, confidence: high)
